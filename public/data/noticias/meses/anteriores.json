@@ -1,6 +1,6 @@
 {
  "mes": "anteriores",
- "materias": 720,
+ "materias": 728,
  "itens": [
   {
    "title": "Repasses da mineração ultrapassam R$ 1 bilhão em novembro — Agência Nacional de Mineração - www.gov.br",
@@ -777,6 +777,21 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b06e71e3629492ea22c483e54430d11&url=https%3a%2f%2fg1.globo.com%2fgo%2fgoias%2fnoticia%2f2025%2f11%2f11%2fterras-raras-estados-unidos-financiam-projeto-em-goias-com-ate-u-465-milhoes.ghtml&c=9751971250887887700&mkt=en-us",
    "published_at": "2025-11-11T04:43:00+00:00",
    "first_seen": "2026-11-25T13:48:15.084957+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Terras raras: Estados Unidos financiam projeto em Goiás com até U$ 465 milhões",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c2039a2494653aacea6c8c6adbb65&url=https%3a%2f%2fg1.globo.com%2fgo%2fgoias%2fnoticia%2f2025%2f11%2f11%2fterras-raras-estados-unidos-financiam-projeto-em-goias-com-ate-u-465-milhoes.ghtml&c=9751971250887887700&mkt=en-us",
+   "published_at": "2025-11-11T04:43:00+00:00",
+   "first_seen": "2026-11-29T12:53:13.329412+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,
@@ -2260,6 +2275,21 @@
    ]
   },
   {
+   "title": "Mali to sell $107M in gold from Barrick to fund mine restart - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONUs5VVZMWFdZY3hHN0M5S0x0R1BNWmJfSlRkZWJPUFQzR180RmxtVU1RMEFSZ2R0clRROXNKUDBxc2lnN3N6VWxJQUQ4ZVRwV3JFcV9NLWl1REZCd3UwTllVaERvWmJyTm9DOVpjV1hrVllLUzVPTFJoSFF2cXNucUotTFhIa2paTWdZa2l4RFRIelJ1WHRrMEFiSnUybGdveV92SDlSUQ?oc=5",
+   "published_at": "2025-07-08T07:00:00+00:00",
+   "first_seen": "2026-11-29T12:53:16.734129+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
    "title": "Terras raras ameaçam assentamentos no Nordeste e em Goiás, incluindo área que conserva o mais antigo pau-brasil do país - Observatório da Mineração",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNHBwTHBhT3ZYc0dNcXZqdTcwdS1tSHYzbUZ2UjFIemRvU2xKS0EwT2FPZlRQRTZ4LVAxRDg1RjBBTENGaU54a1FOUVhaMHlQazZ2TU0yVk5YN3pIanJTNnBUa0VDWkppV09sbFlJMEtvQkVPSElWLXREdk9FODlMdkZxVW5rUm9qLWtKTm9naUR3TVFkanA2bzllNy1oY0plNXE4YjNlSHdjQW4zLWVNM3RrZW83NnR3YjZucGZldkt4Z0J0TU03TDRNa2J6MHpwZGJKeVdwMmhEN1BKNlIzMTE4dkxERFNSSmZtRFZYbw?oc=5",
    "published_at": "2025-07-02T16:38:06+00:00",
@@ -2781,6 +2811,21 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0acb817bb7424e905067f0addd47fc&url=https%3a%2f%2fwww.thestar.com%2fglobenewswire%2faura-minerals-agrees-to-acquire-the-minera-o-serra-grande-gold-mine-in-goi-s%2farticle_05149c3e-5765-56ae-a3c2-60f6ddc416cb.html&c=15653285175594871912&mkt=en-us",
    "published_at": "2025-06-02T04:01:00+00:00",
    "first_seen": "2026-11-28T12:39:29.318984+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Aura Minerals Agrees to Acquire the Mineração Serra Grande Gold Mine in Goiás, Brazil",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c2039a2494653aacea6c8c6adbb65&url=https%3a%2f%2fwww.thestar.com%2fglobenewswire%2faura-minerals-agrees-to-acquire-the-minera-o-serra-grande-gold-mine-in-goi-s%2farticle_05149c3e-5765-56ae-a3c2-60f6ddc416cb.html&c=15653285175594871912&mkt=en-us",
+   "published_at": "2025-06-02T04:01:00+00:00",
+   "first_seen": "2026-11-29T12:53:13.332677+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,
@@ -4838,6 +4883,34 @@
    "substancias": []
   },
   {
+   "title": "Aura Minerals Agrees to Acquire the Mineração Serra Grande Gold Mine in Goiás, Brazil",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c2039a2494653aacea6c8c6adbb65&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2faura-minerals-agrees-acquire-minera-110000961.html&c=16821160229421033576&mkt=en-us",
+   "published_at": "2025-06-01T17:00:00+00:00",
+   "first_seen": "2026-11-29T12:53:13.328188+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "AngloGold Ashanti Agrees to the Sale of the Mineração Serra Grande Mine",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c2039a2494653aacea6c8c6adbb65&url=https%3a%2f%2fwww.businesswire.com%2fnews%2fhome%2f20250602105815%2fen%2fAngloGold-Ashanti-Agrees-to-the-Sale-of-the-Minerao-Serra-Grande-Mine&c=1923846645354061380&mkt=en-us",
+   "published_at": "2025-06-01T17:00:00+00:00",
+   "first_seen": "2026-11-29T12:53:13.330187+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
    "title": "Serpro e ANM lançam Plataforma de Gestão de Recursos Minerais — Agência Nacional de Mineração - www.gov.br",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVXh2UXZtMGZONEhMemRheHBaaGZkSU4tQXN1SUNoRW9sejN0amhTOTVpVmUxeUxwUGpFa1Z6cFVfdm9FSXRMVXpEMTZqY3hBQnhUOGZMeWNqX1ZGQXUxMkVDV1o2WGpaY2p6WU1jTm12cUVZTUxsZUt2amQxYzlmWnFlRVRRU0E2SEdVRzdzU1BQakFsV2FkOWtIaXZQVnZDSTAwOUlFSnY2SHVT?oc=5",
    "published_at": "2025-05-29T07:00:00+00:00",
@@ -5841,6 +5914,19 @@
    "substancias": []
   },
   {
+   "title": "Ukraine halts production at Pokrovsk coal mine as Russia closes in - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPenVrbWkxb3h4SmxsZS0zU3QxbWtRclNzbG5tcERPZlZlcTFOODBmLTlqOTZFbUc1LVE0Yy1XMTJ3T201QkQ0QTBfSW4xeHpORzR4dE9EdmhNNmcya1owV2N5U3d5WEtWTGF2LXlTRjFrUVNnMDA0RnhyUE9SZTNlSEgtT1owanU5eF9QX09BOVE5TWtwSWx6djh3?oc=5",
+   "published_at": "2025-01-13T22:25:16+00:00",
+   "first_seen": "2026-11-29T12:53:16.735587+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
    "title": "Serra Verde, de Goiás, acelera produção de terras raras em desafio à China - InvestNews - InvestNews",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdFhETmpzOEJXZTRvTGpQT0tRRHJ6UjFDVEp2a1lNUTdLNFl0b2M1UVlYZkdGVkQxWlRETXpXeWxjUFF3Qzd2SkpmWmFnT1ZkUWhJU0NvZ3VOa1gzZG9UUWFiUXNjZWpVanNWNnBYbnctR1ZCWmp4WG93VW9FalpkN0FNeVVaRUg5VEtaOVY0X3FPMXEwRmlZdjZIaTlEMW9k0gGmAUFVX3lxTE8weTEtWEJZeWRWMmJxR2czZ2VTS3FvdTByVFVhU0EtampWQ18yRy1PQ2s2ajNlVmFyVFlEVnNzVWZXQ1J3ME1PVzdiVWdxTklOMlc4S3doVjQtblh4WE5GSmxiU3g0Wm5WTTctZ0VaYk9icnRxVy1jQVlwZVY2cXAzMkcweEVXVzlaS01JWGRJd0NrazVBcllmcFNYYm9RRGpMczUxWlE?oc=5",
    "published_at": "2025-01-02T08:00:00+00:00",
@@ -6295,6 +6381,21 @@
    ]
   },
   {
+   "title": "As preocupações em torno da exploração no ‘Vale do Lítio’ - Nexo Jornal",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaTQya1M0cnBUbEgwWXNJdWpjczE0T1dJTXI0QnRKYXplR001MHZMOWg2ODlRU1NjdUU4VGtRYWxhTnRKRUI2NW9vbEJFaklFMFB2cWRIdmJWeUNyalFtTGpOeG0yT3A1QURnZ1ZjNG5FbmtlN1pGWEh0VlB3ZDI3N1N3ZDItd0tjbmI2NGZWa3ZSZ2ZqNzVLVlYwYnVGOF9WdzJScktDSQ?oc=5",
+   "published_at": "2024-07-06T07:00:00+00:00",
+   "first_seen": "2026-11-29T12:53:14.401147+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · lítio no Brasil",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "litio"
+   ]
+  },
+  {
    "title": "ANM, Ibama e ICMBio assinam Acordo de Cooperação Técnica — Agência Nacional de Mineração - www.gov.br",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdkR1bzl0aTEwVFRVZGZaaGVTTmROQ09PUzY1enkzLTVTSjNsYWVIUjNzSmZHME5vSDZBa1hlSlRzZzUzc2ZUcXpQXzhJczFmSzRjajZwU09icGgzZjlnbUdUNHB6Y1lGeHJ4LXNaYXVPMHZ6X2lKT0tfRWxNblhLcFFmYkZ4OFRiSko3enk3NUtkTGJoVHoxQQ?oc=5",
    "published_at": "2024-07-05T07:00:00+00:00",
@@ -6746,6 +6847,21 @@
    "escopo": "nacional",
    "tema": "mineracao",
    "substancias": []
+  },
+  {
+   "title": "Henrique Prata vale ouro e será uma honra para Goiás se gerir o Cora - Jornal Opção",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ2ZhYnRWbEhPM29tUjdNcUFid0U3SXNZU2FvY0VXX1Z6TUZzU0pzdDhMUFF6Y0tEWmxZY0N1SDJEWllvNEFURTNEY2Z1aVJacEprUEZhcjZOMVFSQzZ0dWxBZURsalpJYk9ScmRfczh5YXYxVU5lbGxlc014TWhISHB4MERaVEVORUl4b0NCOWVoWmQwTWZKZE9pTzdrbnE2alFKNDE4NEc3eHJqOW5QLW50a2Z2YTVvbFBvVy1zUzFDUQ?oc=5",
+   "published_at": "2024-02-01T08:00:00+00:00",
+   "first_seen": "2026-11-29T12:53:13.022693+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineradoras em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
   },
   {
    "title": "Mineradoras podem ter sonegado R$ 35 bilhões em CFEM nos últimos cinco anos - Observatório da Mineração",
