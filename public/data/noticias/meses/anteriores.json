@@ -1,6 +1,6 @@
 {
  "mes": "anteriores",
- "materias": 728,
+ "materias": 734,
  "itens": [
   {
    "title": "Repasses da mineração ultrapassam R$ 1 bilhão em novembro — Agência Nacional de Mineração - www.gov.br",
@@ -57,6 +57,19 @@
    "substancias": [
     "terras_raras"
    ]
+  },
+  {
+   "title": "MPF garante suspensão de requerimentos de mineração no Território Kalunga (GO) - Ministério Público Federal",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2hnREowZUdxQWxHUTJIVlRfd3ljWEVETEZMY2tQSHFDbXM0XzhuUVNfbWZ3QWlfZmkwZFYyaVBDeTZBQktjeVFKcnpXUEVidTRJYnh1T0U1S2VPaW1tUkI3eS1MdVV2S0x2RnAwTGN6eGxrUkZaNXBtaGU4XzVYdExJdnczSksxU3ZLTmw0UmpIVzRFLTBrZ0RtVkpqUF9TWFFGbFFTY2pYYzdCWWdKOTN0d0tWNUIwR1ZzejMycURrNUFTd3Rn?oc=5",
+   "published_at": "2025-11-19T08:00:00+00:00",
+   "first_seen": "2026-11-30T14:48:56.642690+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
   },
   {
    "title": "SAL-GEMA NO NORTE CAPIXABA: Empresa aguarda aprovação da ANM para requerer outorga para exploração em Conceição da Barra - TC Online",
@@ -792,6 +805,21 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c2039a2494653aacea6c8c6adbb65&url=https%3a%2f%2fg1.globo.com%2fgo%2fgoias%2fnoticia%2f2025%2f11%2f11%2fterras-raras-estados-unidos-financiam-projeto-em-goias-com-ate-u-465-milhoes.ghtml&c=9751971250887887700&mkt=en-us",
    "published_at": "2025-11-11T04:43:00+00:00",
    "first_seen": "2026-11-29T12:53:13.329412+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Terras raras: Estados Unidos financiam projeto em Goiás com até U$ 465 milhões",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d8cdb50764cf78f06119d7064812d&url=https%3a%2f%2fg1.globo.com%2fgo%2fgoias%2fnoticia%2f2025%2f11%2f11%2fterras-raras-estados-unidos-financiam-projeto-em-goias-com-ate-u-465-milhoes.ghtml&c=9751971250887887700&mkt=en-us",
+   "published_at": "2025-11-11T04:43:00+00:00",
+   "first_seen": "2026-11-30T14:48:59.404630+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,
@@ -2826,6 +2854,21 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c2039a2494653aacea6c8c6adbb65&url=https%3a%2f%2fwww.thestar.com%2fglobenewswire%2faura-minerals-agrees-to-acquire-the-minera-o-serra-grande-gold-mine-in-goi-s%2farticle_05149c3e-5765-56ae-a3c2-60f6ddc416cb.html&c=15653285175594871912&mkt=en-us",
    "published_at": "2025-06-02T04:01:00+00:00",
    "first_seen": "2026-11-29T12:53:13.332677+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Aura Minerals Agrees to Acquire the Mineração Serra Grande Gold Mine in Goiás, Brazil",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d8cdb50764cf78f06119d7064812d&url=https%3a%2f%2fwww.thestar.com%2fglobenewswire%2faura-minerals-agrees-to-acquire-the-minera-o-serra-grande-gold-mine-in-goi-s%2farticle_05149c3e-5765-56ae-a3c2-60f6ddc416cb.html&c=15653285175594871912&mkt=en-us",
+   "published_at": "2025-06-02T04:01:00+00:00",
+   "first_seen": "2026-11-30T14:48:59.407086+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,
@@ -4902,6 +4945,34 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c2039a2494653aacea6c8c6adbb65&url=https%3a%2f%2fwww.businesswire.com%2fnews%2fhome%2f20250602105815%2fen%2fAngloGold-Ashanti-Agrees-to-the-Sale-of-the-Minerao-Serra-Grande-Mine&c=1923846645354061380&mkt=en-us",
    "published_at": "2025-06-01T17:00:00+00:00",
    "first_seen": "2026-11-29T12:53:13.330187+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Aura Minerals Agrees to Acquire the Mineração Serra Grande Gold Mine in Goiás, Brazil",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d8cdb50764cf78f06119d7064812d&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2faura-minerals-agrees-acquire-minera-110000961.html&c=16821160229421033576&mkt=en-us",
+   "published_at": "2025-06-01T17:00:00+00:00",
+   "first_seen": "2026-11-30T14:48:59.403935+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "AngloGold Ashanti Agrees to the Sale of the Mineração Serra Grande Mine",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d8cdb50764cf78f06119d7064812d&url=https%3a%2f%2fwww.businesswire.com%2fnews%2fhome%2f20250602105815%2fen%2fAngloGold-Ashanti-Agrees-to-the-Sale-of-the-Minerao-Serra-Grande-Mine&c=1923846645354061380&mkt=en-us",
+   "published_at": "2025-06-01T17:00:00+00:00",
+   "first_seen": "2026-11-30T14:48:59.405033+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -8829,6 +8900,19 @@
    "setorial": 1,
    "fonte": "Busca · ANM (site oficial)",
    "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Governo Federal entrega 96 quilômetros em importante rodovia para mineração e agropecuária de Goiás - www.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNREtCYkdKcDJFYnJ4d29BQWpMQmRQNFB2d3VtVDZ2N2JWblRjU1VLLWZzV21najBaME01NTl3Xy1ySER2WXc2eF9ORFRCM29YWUxoTXF5VFlKVDl0TUhEc0lHUTgtcGRBSDlkNXNheGFSOGgwQ3lVdmtzQWhvcm9Uak84eDc2Tld1R1I1TTRwZHZacHhtMVpGX3kzdnZKN3h4ckZlWFMyUDcwbTVBVDNjR2dUQ0dfY0s5dVRzelJJSjQyVm0yNW1ZeXo5R1htZW5DUEY2MG9rdXFNS0lhTUhGRGREZ0pXdlc2ZjJZYlBwa0s0UWM?oc=5",
+   "published_at": "2021-09-06T07:00:00+00:00",
+   "first_seen": "2026-11-30T14:48:56.643375+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
    "tema": "mineracao",
    "substancias": []
   },
