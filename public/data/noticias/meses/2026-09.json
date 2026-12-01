@@ -1,6 +1,6 @@
 {
  "mes": "2026-09",
- "materias": 1197,
+ "materias": 1199,
  "itens": [
   {
    "title": "Copper system larger than previously thought a welcome surprise for AZ9",
@@ -2090,6 +2090,19 @@
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUGpBU0Y4SlB4Vm1oQ1pLdTdxUXI2UkxWZ19INXF3OFlFT2h3ckNSaTBsMlB6UnpBVVM5WVNMU21zTHh3RnFSaVQ0bXBQYVRPeTU1R3NsNGRUbXl6emRrdk84RWVITkJnVVdqNWIxSGtMSjh3ak1mNGpsM2JZNlhjaVdtRWFrdnBZbmlMOXNBNXZDdFp1ZWs0dVg2M3BXaVRlUEZqV2J1Wmh0blhNRzc4bjFSNlUwWVR2cHN1S0Jmc05leXpvMWd6d0hoQlV5cU5sbDNrd3d0MUw4Uy1wd1NMZVREdUJXX0xoYUwwVXBmS0l5SlNTMl8ybWdB?oc=5",
    "published_at": "2026-09-29T07:00:00+00:00",
    "first_seen": "2026-10-31T10:08:13.499033+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · CFEM",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Disponível lista provisória de municípios afetados pela mineração - AMM | Associação Mineira de Municípios",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNmNxWDVfRm51VzZ0dm11TVFvZm5GM01HOURhaGpZRjdUYVJhbnAwSm9xNmFqdmtsZU8xeG44ZFlDdF9tS0k0clFtQ2lHNnQtdDdlWTBWa0pZLURXbmF0eXZCWVYtMFh3NENyYkowUWxCQzlQU3BsX1NaX2c3Z0FnMlVWa1ZWLTduXzNsT0hnaHdJNzRHWGhDSmVacU9NYVNu?oc=5",
+   "published_at": "2026-09-29T07:00:00+00:00",
+   "first_seen": "2026-12-01T22:10:29.479252+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -16994,6 +17007,19 @@
    "substancias": [
     "litio"
    ]
+  },
+  {
+   "title": "Aluminium producers offer Japanese buyers lower Q4 premiums, sources say - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzNxTUI2V2NLNjZNM0RqZXlKVmM4X1lqUnRfOFJsOEtWRmpEVFlVc3hzZU9jQ2pnM1NpT1lTcmtVWGl0VDBSNkNmLVlXYjhuWEcxYTRmRUp2cHlFYjJ6ZzdHWEhWWTVLMzYxM1pMMmVfUzB6V2RzUHkyM0V1eWNtZ29vX1VzOHBMMkxsbElWTXRJdzZzblVpRnRzaXJybXhC?oc=5",
+   "published_at": "2026-09-02T14:23:33+00:00",
+   "first_seen": "2026-12-01T22:10:31.244076+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": []
   },
   {
    "title": "China’s biggest lithium mine loses licence",
