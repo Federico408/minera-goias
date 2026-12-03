@@ -1,6 +1,6 @@
 {
  "mes": "2026-08",
- "materias": 326,
+ "materias": 327,
  "itens": [
   {
    "title": "Lithium miners post big profits as battery storage demand surges",
@@ -3597,11 +3597,11 @@
    "title": "Mineração Maracá / Lundin Mining - Brasil Mineral",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE82V1dOZDJyTFc3b0FkZWRlOHdmSzlqR3liWHJpMlpFUUhLeEwzaDU5TjQ5cUx2LWItQTQydnUwWUQ1V29Gc0RFTUtQWE53ZXRPTlN1WnhxbmhuNGtYV1N5ZEphZFNnUU1SRl84N1IwZUFMZw?oc=5",
    "published_at": "2026-08-11T03:33:17+00:00",
-   "first_seen": "2026-09-20T04:02:42.941459+00:00",
+   "first_seen": "2026-12-03T03:22:48.539520+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
+   "fonte": "Busca · Niquelândia, Barro Alto e Alto Horizonte",
    "escopo": "regional",
    "tema": "mineracao",
    "substancias": []
@@ -3620,6 +3620,19 @@
    "substancias": [
     "terras_raras"
    ]
+  },
+  {
+   "title": "BRIGADISTAS MIRINS – Lundin Mining ensina crianças sobre prevenção de incêndios e primeiros socorros em Alto Horizonte - Excelência Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSkdCODh6VTlVZ0k3cUkydll2cnVCWUpmcVRNZXRFWEFnRnBEb3dhUnpYYWc4aFFNeG5qVUFubXJaTU5lRFZ6OWsxZ0xmVlFjcGtUTVFUOG0wNExLQWFtbFZnMUd2aUxvVFlUaUhrcXd6VzFFaHV6WTJOS0NIRkU0eURLVWJEMVBiY0hTUDJXQU9IZUpxOUtLZGJyZGVLN1ZYWUxtSEhXXy0tSGx3dEJYQWNsa3hTcEhWamhKQXdvNUFuU2hCaXZfUEo1SXk3VFd3akd3R3d0QlZVV0pwc1cyWVg0N0MzUE5oTHNlaWg0bGxCVG5o?oc=5",
+   "published_at": "2026-08-10T07:00:00+00:00",
+   "first_seen": "2026-12-03T03:22:48.541516+00:00",
+   "regional": 1,
+   "regiao_termo": "alto horizonte",
+   "setorial": 1,
+   "fonte": "Busca · Niquelândia, Barro Alto e Alto Horizonte",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
   },
   {
    "title": "Goiás aprova política para mineração sustentável e terras raras - Portal BE News",

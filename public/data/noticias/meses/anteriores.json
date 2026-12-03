@@ -1,6 +1,6 @@
 {
  "mes": "anteriores",
- "materias": 915,
+ "materias": 923,
  "itens": [
   {
    "title": "Royalties da mineração injetam R$ 112 milhões em Estados e Municípios limítrofes e afetados - www.gov.br",
@@ -100,6 +100,21 @@
    "escopo": "nacional",
    "tema": "mineracao",
    "substancias": []
+  },
+  {
+   "title": "OURO | Equinox Gold vende operações brasileiras para CMOC por US$ 1,015 bilhão - Brasil Mineral",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbGh4T3dJSy1zbzZZbXJaN01fM2FDeTgzVXFBWFZlZjFVbnRFaTNBdUVpcHJYWXU2MFpJYTV1TmRoSjByMm8wSlVpcnkzdjZIVko0UkdWeVQzSUdKdWNCQnAtTXdDcGRGUVlRTnFfR25WS1dzX19xUUp0QW1LUmxDVjBRanVrQ2taTFBtZkZWUjJkSWRBaUVvb1h4aXVJWGRPZ193VUt0UnFlVDQ?oc=5",
+   "published_at": "2025-12-14T08:00:00+00:00",
+   "first_seen": "2026-12-03T03:22:49.017192+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Catalão e Ouvidor",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
   },
   {
    "title": "Exploração de lítio amplia contaminação do solo e da água em Minas Gerais - Revista Pesquisa FAPESP",
@@ -397,6 +412,21 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f45d4d5a74b528302a58b31b5c61c&url=https%3a%2f%2fwww.manilatimes.net%2f2025%2f12%2f02%2ftmt-newswire%2fglobenewswire%2faura-minerals-closes-the-acquisition-of-the-mineraco-serra-grande-gold-mine-in-goias-brazil-msg%2f2234800&c=7213622858798506164&mkt=en-us",
    "published_at": "2025-12-01T15:59:00+00:00",
    "first_seen": "2026-12-01T22:10:28.373648+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Aura Minerals Closes the Acquisition of the Mineração Serra Grande Gold Mine in Goias, Brazil (\"MSG”)",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10e08989294b79a40567363fe92dff&url=https%3a%2f%2fwww.manilatimes.net%2f2025%2f12%2f02%2ftmt-newswire%2fglobenewswire%2faura-minerals-closes-the-acquisition-of-the-mineraco-serra-grande-gold-mine-in-goias-brazil-msg%2f2234800&c=7213622858798506164&mkt=en-us",
+   "published_at": "2025-12-01T15:59:00+00:00",
+   "first_seen": "2026-12-03T03:22:50.191557+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,
@@ -1654,6 +1684,21 @@
   },
   {
    "title": "Aura Minerals Closes the Acquisition of the Mineração Serra Grande Gold Mine in Goias, Brazil (“MSG”)",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10e08989294b79a40567363fe92dff&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2faura-minerals-closes-acquisition-minera-232700698.html&c=17845271592282636787&mkt=en-us",
+   "published_at": "2025-12-01T15:26:00+00:00",
+   "first_seen": "2026-12-03T03:22:50.185229+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Aura Minerals Closes the Acquisition of the Mineração Serra Grande Gold Mine in Goias, Brazil (“MSG”)",
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6aaee72e402a4acfa6f97ce0d1b37450&url=https%3a%2f%2fmarkets.ft.com%2fdata%2fannounce%2fdetail%3fdockey%3d1330-9594894en-4HJNEMM8HHMEHMC6IV01MR4HK5&c=4254408736067141706&mkt=en-us",
    "published_at": "2025-12-01T14:27:00+00:00",
    "first_seen": "2026-09-19T19:49:02.792053+00:00",
@@ -2617,6 +2662,21 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f45d4d5a74b528302a58b31b5c61c&url=https%3a%2f%2fmarkets.ft.com%2fdata%2fannounce%2ffull%3fdockey%3d1330-9594894en-4HJNEMM8HHMEHMC6IV01MR4HK5&c=11836662598279198746&mkt=en-us",
    "published_at": "2025-12-01T14:27:00+00:00",
    "first_seen": "2026-12-01T22:10:28.371654+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Aura Minerals Closes the Acquisition of the Mineração Serra Grande Gold Mine in Goias, Brazil (“MSG”)",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10e08989294b79a40567363fe92dff&url=https%3a%2f%2fmarkets.ft.com%2fdata%2fannounce%2fdetail%3fdockey%3d1330-9594894en-4HJNEMM8HHMEHMC6IV01MR4HK5&c=4254408736067141706&mkt=en-us",
+   "published_at": "2025-12-01T14:27:00+00:00",
+   "first_seen": "2026-12-03T03:22:50.189004+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,
@@ -4087,6 +4147,19 @@
    ]
   },
   {
+   "title": "Veja quanto os municípios de Goiás recebem de royalties da mineração - Jornal Opção",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZHJMeVlrdHc2dmRmV1cxMHpCZE5TRFFWNjNPcVpuWi1MZUx4aDhjMmZJWnJBaGhqUmdIbzVYYTBQLWtGeXIzTldYdkFMb1RVLXZLWTgzTFZLdGNMckFwNFMxUElQQ0JXdzVZOGJnM1IyaWNJdkNwUzh4aVhQdnBxTWEzeFNWandyNTdCSmUyQVdqNlFCTjdOWk1tdDBjMUhRUmRvbWZPOWFIWlRQc21KeFBYODZBa2pLbF9FSlBMRzVjdw?oc=5",
+   "published_at": "2025-09-17T07:00:00+00:00",
+   "first_seen": "2026-12-03T03:22:49.018750+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Catalão e Ouvidor",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
    "title": "Rare earth rush endangers rural communities and conservation areas in Brazil - news - Mongabay",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQThSWF9lV3piY0RELWl4Ml9ZN0IwRktDOEVIVU5JRWl0Yms3cmJWN3JsNE1ySDU1YU5TenJhd2hFR0FiZUFJOFZnZjVtcHNleFlTOU9vT05Ub2xSbUZlLWYyY0tTM0JoS0x6Q0hqcUxsZzJfSFJoRUxramF1OURhdHpucmZWZGtXLWFmbjJtRVNtczhBR2FjUmRqaTlYdVJmcnNGMXN3b2c0SjRiQjJyWdIBtgFBVV95cUxPLU0tQWlweXVrN1gxTkNrN0ZncjRoRXhtQUZaVlo3NGhPYmJGS1YtLXBKZ2Z0VE5aM1pNNjVzSzlCX25MTzlNcWczcXBGYXhVMkRGZHFZN1d5SzI4ekJubnlWdDVPVEg1OFhidHJ3M0w0RXk5eDY2RUlXSDhyLVJpc0cycVU0UXMzVU5kMlhTaFY1TVN6SGpqNDhodFM5Q1padEppYnFkZGFpbl9lV0pYM2NPZWxFZw?oc=5",
    "published_at": "2025-09-15T07:00:00+00:00",
@@ -5524,6 +5597,21 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f45d4d5a74b528302a58b31b5c61c&url=https%3a%2f%2fwww.thestar.com%2fglobenewswire%2faura-minerals-agrees-to-acquire-the-minera-o-serra-grande-gold-mine-in-goi-s%2farticle_05149c3e-5765-56ae-a3c2-60f6ddc416cb.html&c=15653285175594871912&mkt=en-us",
    "published_at": "2025-06-02T04:01:00+00:00",
    "first_seen": "2026-12-01T22:10:28.372686+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Aura Minerals Agrees to Acquire the Mineração Serra Grande Gold Mine in Goiás, Brazil",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10e08989294b79a40567363fe92dff&url=https%3a%2f%2fwww.thestar.com%2fglobenewswire%2faura-minerals-agrees-to-acquire-the-minera-o-serra-grande-gold-mine-in-goi-s%2farticle_05149c3e-5765-56ae-a3c2-60f6ddc416cb.html&c=15653285175594871912&mkt=en-us",
+   "published_at": "2025-06-02T04:01:00+00:00",
+   "first_seen": "2026-12-03T03:22:50.190303+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,
@@ -7656,6 +7744,34 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f45d4d5a74b528302a58b31b5c61c&url=https%3a%2f%2fwww.businesswire.com%2fnews%2fhome%2f20250602105815%2fen%2fAngloGold-Ashanti-Agrees-to-the-Sale-of-the-Minerao-Serra-Grande-Mine&c=1923846645354061380&mkt=en-us",
    "published_at": "2025-06-01T17:00:00+00:00",
    "first_seen": "2026-12-01T22:10:28.369996+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Aura Minerals Agrees to Acquire the Mineração Serra Grande Gold Mine in Goiás, Brazil",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10e08989294b79a40567363fe92dff&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2faura-minerals-agrees-acquire-minera-110000961.html&c=16821160229421033576&mkt=en-us",
+   "published_at": "2025-06-01T17:00:00+00:00",
+   "first_seen": "2026-12-03T03:22:50.186547+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "AngloGold Ashanti Agrees to the Sale of the Mineração Serra Grande Mine",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10e08989294b79a40567363fe92dff&url=https%3a%2f%2fwww.businesswire.com%2fnews%2fhome%2f20250602105815%2fen%2fAngloGold-Ashanti-Agrees-to-the-Sale-of-the-Minerao-Serra-Grande-Mine&c=1923846645354061380&mkt=en-us",
+   "published_at": "2025-06-01T17:00:00+00:00",
+   "first_seen": "2026-12-03T03:22:50.187820+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,

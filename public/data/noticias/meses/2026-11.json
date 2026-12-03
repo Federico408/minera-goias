@@ -1,6 +1,6 @@
 {
  "mes": "2026-11",
- "materias": 1982,
+ "materias": 1983,
  "itens": [
   {
    "title": "From moving rocks to moving ions: Axel REE’s bid to reshape rare earths mining in Brazil - Proactive financial news",
@@ -467,6 +467,21 @@
    "escopo": "setorial",
    "tema": "mineracao",
    "substancias": []
+  },
+  {
+   "title": "Apesar da crise, Mianmar possui minas ricas em minérios e terras raras, aponta pesquisador - Tribuna do Sertão",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdmh6U0Q5Zk45UlhmQ1RnVEZqWlIxZ1NRR0FKTm5zZmphbFJ0bEd1c29rSHF6SWxJbURWNXQ4NUlOX2dvRmJtREhodUJyUVpUQUpfQ1ozcTRJeWN1VjhrbnM3bFFpZENMRDBWbUR5QzlabzZyXzdTcE9ZT3Y3TVZHMGFPc1dTTTBOSDF2M0pxTzgtUXNEb2hqWWZhZ3FQMDh6VHdPTjNKUk1wMENzWkxXWHhNUGpOaGoyZVVNS3hMUTJXY2dXaHh5MEphWHBoaEFWTzVRblBaZGRQa0VPQ3pOZzZB?oc=5",
+   "published_at": "2026-11-30T15:40:00+00:00",
+   "first_seen": "2026-12-03T03:22:50.693590+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · terras raras",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
   },
   {
    "title": "St. Barbara to challenge decision over Nova Scotia gold project",
