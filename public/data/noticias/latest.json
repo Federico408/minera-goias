@@ -23,7 +23,7 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-03T03:22:55.357245+00:00",
+ "atualizado_em": "2026-12-04T04:56:41.129252+00:00",
  "ultima_execucao": "partial",
  "itens": [
   {
@@ -37,6 +37,21 @@
    "fonte": "Jornal Opção",
    "escopo": "regional",
    "tema": "geral",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "O Supremo Tribunal Federal (STF) rejeitou uma ação que tentava barrar a venda da mineradora Serra Verde, localizada em Minaçu, no Norte de Goiás, para a empresa norte-americana USA Rare Earth. A negociação é avaliada em aproximadamente R$ 14 - Instagram",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2LXZkX0RKeXF4S0Vrdi1CeDViWmlUMHhmal91RWlYeFk3Z1M5dmtuNkpJZVhRaHFraE9ndm9RT0RJS2hmNm9uZTB5WU90SEZBMXc?oc=5",
+   "published_at": "2026-12-02T18:32:47+00:00",
+   "first_seen": "2026-12-04T04:56:35.774301+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Mara Rosa e Serra Verde",
+   "escopo": "regional",
+   "tema": "mineracao",
    "substancias": [
     "terras_raras"
    ]
@@ -99,6 +114,21 @@
    "tema": "mineracao",
    "substancias": [
     "terras_raras"
+   ]
+  },
+  {
+   "title": "Aura Minerals encontra 142 gramas de ouro por tonelada em Mato Grosso e mira produção de 80 mil onças em Goiás - Cidades e Minerais",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONjJfUFY3TzZuZF9JQmdzajYzU25lWnliODJNa0tMME1DVklmclNLelQ3OWhOZ1VSS3NwWTJkSFRGZXdTNS1DcnhDMVlRME0tNmg4M2tFUUV2Z3RMdFM1TDQ5SjhhQ0tfcndVMG5XTVVoQzh3a01GY2J6UGZrcUxHWEFUU0w5LXMwb2VzRjdZXzdzcjYxWmc?oc=5",
+   "published_at": "2026-12-01T08:56:00+00:00",
+   "first_seen": "2026-12-04T04:56:34.179103+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
    ]
   },
   {
@@ -2594,52 +2624,22 @@
    "escopo": "regional",
    "tema": "mineracao",
    "substancias": []
-  },
-  {
-   "title": "Mina de terras raras em Goiás é vendida aos EUA por R$ 14 bilhões - daqui.opopular.com.br",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYkJXZl9fcVhOREFrUXAzcmF1V1BDT2NSUU5qcS10eUl1a0NJQndGYmZIaUxvNWxyaDFoSEFacVNXc2hhaTVTOTZFY3IwT2h1eHFVNFozNVhsYUpYU0VCcFR3QVNheTJYZDZvSHhFZE94YmJ4bDhnenM5R2dFLTgzbWgwcm5RZldQdHk3SGdIaDBFZjc1T0JTQXUzcE1PWTlvLU9aZUJJcGtEX3hadHdZ?oc=5",
-   "published_at": "2026-09-02T07:00:00+00:00",
-   "first_seen": "2026-09-23T04:07:27.102597+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Já é lei: Goiás terá incentivos para mineração de terras raras - Tribuna do Planalto",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPckVkbjVMTVNLbGFnTWtIYzdEdVdvSEh6NjhrOVQ4NERNRk5tYlRCQVlyNDV1enZuRlpKVlJCN0NNM3pCYU9OelNUc3d1R3lpcS03OFA2aFFZYldCTU9jcXJnaFBzZ3BfOWxaYXdtelh2SURLb21GRy1sX1FtSzY5Ri1oeXJTdnZTMXJKei01WXdVZWpWYzJmcXRnWQ?oc=5",
-   "published_at": "2026-09-01T07:00:00+00:00",
-   "first_seen": "2026-09-23T04:07:27.093555+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
   }
  ],
  "tendencias": [],
- "total": 7122,
- "regionais": 951,
- "setoriais": 7122,
- "regionais_setoriais": 951,
+ "total": 7224,
+ "regionais": 958,
+ "setoriais": 7224,
+ "regionais_setoriais": 958,
  "fontes_vivas": 61,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2207,
-  "ouro": 1562,
-  "cobre": 727,
-  "litio": 532,
-  "niquel": 195,
-  "uranio": 121,
+  "terras_raras": 2252,
+  "ouro": 1591,
+  "cobre": 741,
+  "litio": 535,
+  "niquel": 198,
+  "uranio": 122,
   "niobio": 56,
   "fosfato": 47,
   "energia_eletrica": 10
@@ -2647,40 +2647,40 @@
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 183,
-   "novas": 117,
-   "regionais": 5,
-   "setoriais": 183,
-   "regionais_setoriais": 5
+   "materias": 272,
+   "novas": 89,
+   "regionais": 7,
+   "setoriais": 272,
+   "regionais_setoriais": 7
   },
   {
    "mes": "2026-11",
-   "materias": 1983,
-   "novas": 1,
+   "materias": 1987,
+   "novas": 4,
    "regionais": 100,
-   "setoriais": 1983,
+   "setoriais": 1987,
    "regionais_setoriais": 100
   },
   {
    "mes": "2026-10",
    "materias": 1763,
-   "novas": 1,
+   "novas": 0,
    "regionais": 32,
    "setoriais": 1763,
    "regionais_setoriais": 32
   },
   {
    "mes": "2026-09",
-   "materias": 1199,
-   "novas": 0,
+   "materias": 1200,
+   "novas": 1,
    "regionais": 43,
-   "setoriais": 1199,
+   "setoriais": 1200,
    "regionais_setoriais": 43
   },
   {
    "mes": "2026-08",
    "materias": 327,
-   "novas": 1,
+   "novas": 0,
    "regionais": 79,
    "setoriais": 327,
    "regionais_setoriais": 79
@@ -2712,7 +2712,7 @@
   {
    "mes": "2026-04",
    "materias": 179,
-   "novas": 1,
+   "novas": 0,
    "regionais": 55,
    "setoriais": 179,
    "regionais_setoriais": 55
@@ -2743,14 +2743,14 @@
   },
   {
    "mes": "anteriores",
-   "materias": 923,
+   "materias": 931,
    "novas": 8,
-   "regionais": 450,
-   "setoriais": 923,
-   "regionais_setoriais": 450
+   "regionais": 455,
+   "setoriais": 931,
+   "regionais_setoriais": 455
   }
  ],
- "descartadas": 24622,
+ "descartadas": 24982,
  "veiculos": 55,
  "coleta_desde": "2026-09",
  "janela": "2026-01"
