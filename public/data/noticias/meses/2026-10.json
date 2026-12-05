@@ -1,6 +1,6 @@
 {
  "mes": "2026-10",
- "materias": 1763,
+ "materias": 1764,
  "itens": [
   {
    "title": "Moradores de Caetité, na Bahia, veem a mina de ferro da Bamin, a ferrovia Fiol e o Porto Sul a caminho da portuguesa Mota-Engil, mas a troca depende de o TCU aceitar mudar o contrato e de R$ 7 bilhões da Vale",
@@ -15498,6 +15498,21 @@
    "fonte": "Investing.com · commodities",
    "escopo": "internacional",
    "tema": "geral",
+   "substancias": [
+    "cobre"
+   ]
+  },
+  {
+   "title": "Aurubis raises 2027 European copper premium to record $347 a ton, sources say - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS3l5SjNwVEl4NVp3R1F6TWNhRGxzZV9pQnE4djZjUUh1UVN5Wng4akdQSXhSN2Z5aC1MZ1BYZWUwYlRkd2hYR1ZvR2dISkdEZmpTRXJNeTFuRXA2STRkTDdNQ1BKR205TUN2bzEyWWVSTkFzZDRpR08wbHFNZVVINHNtaC1YNVFzQk9Qc3FkZmItMzFramVFWkZHVGJwRFNRb2JpQ0RR?oc=5",
+   "published_at": "2026-10-14T07:00:00+00:00",
+   "first_seen": "2026-12-05T12:51:55.248140+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
    "substancias": [
     "cobre"
    ]

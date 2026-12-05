@@ -23,9 +23,37 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-04T04:56:41.129252+00:00",
+ "atualizado_em": "2026-12-05T12:51:57.041575+00:00",
  "ultima_execucao": "partial",
  "itens": [
+  {
+   "title": "Combate ao garimpo ilegal termina com cinco pessoas capturadas em Goiás (GO) - R7",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTJoMEJhSnZvNkdBZ1dPeWkxWDNPR3VEMTFlLVVLazV3c2RxTVNNcjVGR2JGelpmT2l6YUkyYUc1bUNrVHRRcmgzVlQ4eGZ4REtLYmx2S0VjODJDdnNENHNfWHN5WW5WbHp2Vm9wOWJKcWJxRERLdG9rRkxTMFBsNWY0NUV5T3RlTmh0NzRyb3duUTBuMUxMWHBfOXJyN29tcWJpZkdITUVtaFdMVnJIWEZaTnpJTEJtSEVicEVRUTM?oc=5",
+   "published_at": "2026-12-04T23:50:48+00:00",
+   "first_seen": "2026-12-05T12:51:49.412212+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Goiás cria secretaria para centralizar política de terras-raras - Poder360",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSHJGZjNBMVhpQlc5Z0dlcWNFRWZrSUpXbHU0U2ZJNnREQnBuUmlGeklmWHV4aGoyWmtnbmhIaExJM2RBZzBTNFdvUTljQ240YW15RDduVnNQVHBBek1YTUdvUjRyVWxVVjNFTERscjJaRHp4cXBVN1gxMk01aUVpaktWNlJ3N1ZzWFRNNnVIUTJOYmpJcWh3dTVXVXhuaFRqS2pVR3J2dw?oc=5",
+   "published_at": "2026-12-04T23:12:38+00:00",
+   "first_seen": "2026-12-05T12:51:49.411600+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
   {
    "title": "Serra Verde prevê alcançar produção de 6,4 mil toneladas de terras raras por ano em Minaçu até 2027",
    "link": "https://www.jornalopcao.com.br/ultimas-noticias/serra-verde-preve-alcancar-producao-de-64-mil-toneladas-de-terras-raras-por-ano-em-minacu-ate-2027-901882/",
@@ -2598,81 +2626,55 @@
    "escopo": "regional",
    "tema": "mineracao",
    "substancias": []
-  },
-  {
-   "title": "Goiás e União terão papéis distintos no marco dos minerais críticos: “São etapas diferentes”; entenda as diferenças - Jornal Opção",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNdVdPYkhHWUFKb19Pek1jSEtFeFJBRlEwNmlJVlZJVEJPMUZJeHY3LW5KRUVBZFZWdkNUZENhV0RTLTZ3UXFCVWhFRVpKZHV4b1A5U2Nycjl5eUxWQ1VwWUV1TDNJcHo1YmFncm90N3kzc1dneFp1S0VfdmxRV285VFBObnRvN2xqaF8wdGE2ZC1pLXJzT1JyVHBDemNncVRsdDAxRVdrMTBvT09qaVFESlZMZUhVR1NFUkN0a2dHa3Iyc3RkYmEzVi1MWmdYVXFwUWFCOGhWWmZnUXJ2NWtfa1lmbVozR19EUW5yNzFlRUxJZG5nNWtXbGN0MTMwc0cyRFM1ZnFDWmdZOGdjdlJSWmdNS3gxLThFSXhwZFBfaHlndw?oc=5",
-   "published_at": "2026-09-03T07:00:00+00:00",
-   "first_seen": "2026-09-23T04:07:27.094860+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "Senado aprova política nacional para minerais críticos e estratégicos que impacta negociação sobre jazida de Goiás - Diário de Goiás",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWC1Oa1hiRDFRbklDenFacG5FOWRWQVZUQVlNTkJVZFY0VkxOdjdSOXdpbHhfQ0Q5WFBYSWNjMmtLcnJsWTQ0VU5xX1MydThCV0lvbXZiV29yRXNtcjk4ZXZzdnV4a3Y1ODhzM1EzVEtpT2FGcWlaS0NKVjhubHpvWm9KbVhwTnAzYXpIWF9FenlFdmhNcHJmRXl1WG16X1hEanZsM1FaLW1DZFJTWnpmNmxYVElvRlRXa2stNmJYYnpJTmRGQXhidng5R2FuSE4wYzdlcTlSaENGQWt2UVBjMkx2OE5Ndw?oc=5",
-   "published_at": "2026-09-03T07:00:00+00:00",
-   "first_seen": "2026-10-09T11:05:31.597291+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
   }
  ],
  "tendencias": [],
- "total": 7224,
- "regionais": 958,
- "setoriais": 7224,
- "regionais_setoriais": 958,
+ "total": 7323,
+ "regionais": 965,
+ "setoriais": 7323,
+ "regionais_setoriais": 965,
  "fontes_vivas": 61,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2252,
-  "ouro": 1591,
-  "cobre": 741,
-  "litio": 535,
-  "niquel": 198,
-  "uranio": 122,
-  "niobio": 56,
-  "fosfato": 47,
+  "terras_raras": 2286,
+  "ouro": 1615,
+  "cobre": 752,
+  "litio": 538,
+  "niquel": 199,
+  "uranio": 123,
+  "niobio": 57,
+  "fosfato": 48,
   "energia_eletrica": 10
  },
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 272,
+   "materias": 361,
    "novas": 89,
-   "regionais": 7,
-   "setoriais": 272,
-   "regionais_setoriais": 7
+   "regionais": 9,
+   "setoriais": 361,
+   "regionais_setoriais": 9
   },
   {
    "mes": "2026-11",
-   "materias": 1987,
-   "novas": 4,
+   "materias": 1989,
+   "novas": 2,
    "regionais": 100,
-   "setoriais": 1987,
+   "setoriais": 1989,
    "regionais_setoriais": 100
   },
   {
    "mes": "2026-10",
-   "materias": 1763,
-   "novas": 0,
+   "materias": 1764,
+   "novas": 1,
    "regionais": 32,
-   "setoriais": 1763,
+   "setoriais": 1764,
    "regionais_setoriais": 32
   },
   {
    "mes": "2026-09",
    "materias": 1200,
-   "novas": 1,
+   "novas": 0,
    "regionais": 43,
    "setoriais": 1200,
    "regionais_setoriais": 43
@@ -2743,14 +2745,14 @@
   },
   {
    "mes": "anteriores",
-   "materias": 931,
-   "novas": 8,
-   "regionais": 455,
-   "setoriais": 931,
-   "regionais_setoriais": 455
+   "materias": 938,
+   "novas": 7,
+   "regionais": 460,
+   "setoriais": 938,
+   "regionais_setoriais": 460
   }
  ],
- "descartadas": 24982,
+ "descartadas": 25316,
  "veiculos": 55,
  "coleta_desde": "2026-09",
  "janela": "2026-01"

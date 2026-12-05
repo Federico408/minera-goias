@@ -1,6 +1,6 @@
 {
  "mes": "2026-11",
- "materias": 1987,
+ "materias": 1989,
  "itens": [
   {
    "title": "From moving rocks to moving ions: Axel REE’s bid to reshape rare earths mining in Brazil - Proactive financial news",
@@ -374,6 +374,21 @@
    "link": "https://revistaminerios.com.br/canadense-adquire-mina-de-ouro-da-bemisa-no-para-por-us-135-milhoes/",
    "published_at": "2026-11-30T18:07:33+00:00",
    "first_seen": "2026-12-01T22:09:34.267985+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Revista Minérios",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Canadense adquire mina de ouro da Bemisa no Pará por US$ 135 milhões",
+   "link": "https://revistaminerios.com.br/aquisicao-de-mina-de-ouro/",
+   "published_at": "2026-11-30T18:07:33+00:00",
+   "first_seen": "2026-12-05T12:51:19.009263+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -18019,6 +18034,21 @@
    "setorial": 1,
    "fonte": "Busca · terras raras",
    "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Terras raras: EUA começam a comprar minerais do Brasil - Jornal Universo On-line",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOandZU3ZXYmY1VW0wZ0hTNzVSMFdsMnVfQW5KbDM1ejlfZW5SYTVocm0tcHZYamlFVUFxaXdtbXRubFc5V0g2Z0RrVUptWDlrMjVJX1BVTVZXSmlabTZBbXlsbUNhZ2hwWExYZUEzY2lwZTFWSmlOZXNIYTEwM01OcUNVSDRreE5GanJsQW5tWmNJSzVr?oc=5",
+   "published_at": "2026-11-12T08:21:52+00:00",
+   "first_seen": "2026-12-05T12:51:51.418076+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Mara Rosa e Serra Verde",
+   "escopo": "regional",
    "tema": "mineracao",
    "substancias": [
     "terras_raras"
