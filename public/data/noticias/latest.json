@@ -23,9 +23,82 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-05T12:51:57.041575+00:00",
+ "atualizado_em": "2026-12-06T12:50:00.427154+00:00",
  "ultima_execucao": "partial",
  "itens": [
+  {
+   "title": "Mina no interior de Goiás fecha contrato de fornecimento por 15 anos e quer ampliar produção de minerais usados em carros elétricos",
+   "link": "https://portal6.com.br/2026/12/06/mina-no-interior-de-goias-fecha-contrato-de-fornecimento-por-15-anos-e-quer-ampliar-producao-de-minerais-usados-em-carros-eletricos/",
+   "published_at": "2026-12-06T12:40:38+00:00",
+   "first_seen": "2026-12-06T12:49:36.462892+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Portal 6 · Anápolis",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": []
+  },
+  {
+   "title": "Goiás tem 16 pedidos para pesquisar terras raras à espera de autorização",
+   "link": "https://diariodegoias.com.br/goias-tem-16-pedidos-para-pesquisar-terras-raras-a-espera-de-autorizacao/556677/",
+   "published_at": "2026-12-06T10:26:23+00:00",
+   "first_seen": "2026-12-06T12:49:36.629453+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Diário de Goiás",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Goiás tem 16 pedidos para pesquisar terras raras à espera de autorização - Diário de Goiás",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR1lPSlg2cmhmbTcxc0lOVzFYYWdqR2EtMnFiMDU1UFQ1VFpIZVBLUmE3RXI2eUdjSlFzMHNFQXpMUXRQUThld1pINUV4TW9xaGd3eUk4cVFOSWNnRWo2dDNjWHI1dk51Y01XZHRPVUxrUHlQREpTM3VzZHV0anRsOTlhcVNFQ1U4WjRPcmpoZFpUa0xtQ3dyeExQWkwwaTZ0T1B2THlkSXBYMTU3WVE?oc=5",
+   "published_at": "2026-12-06T10:26:23+00:00",
+   "first_seen": "2026-12-06T12:49:53.597135+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Presidente da Codego, Luiz Antônio Oliveira articula expansão industrial, defende beneficiamento de terras raras e projeta Goiás para além dos incentivos fiscais",
+   "link": "https://www.jornalopcao.com.br/entrevista/presidente-da-codego-luiz-antonio-oliveira-articula-expansao-industrial-defende-beneficiamento-de-terras-raras-e-projeta-goias-para-alem-dos-incentivos-fiscais-902404/",
+   "published_at": "2026-12-06T00:00:10+00:00",
+   "first_seen": "2026-12-06T12:49:33.874082+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Jornal Opção",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Presidente da Codego, Luiz Antônio Oliveira articula expansão industrial, defende beneficiamento de terras raras e projeta Goiás para além dos incentivos fiscais - Jornal Opção",
+   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNMkNMTmNJb0hNb0ZybWxWaUxMSnpzWm52MFdzc0RpclRwdmJCYzZUYUJSNTVRSzhYamI4a2dNUmpkaElvRzl5MEppdjcyQVZqeVh2Qzg1djFzMHVJSHQ0NlRCSzdCS28tYVhhc001RVZCM0lIWTV0X1NGQW0xM2plWTBLYnJQNXhKWGFyRmM3WDJVbVhULTVoY0xCb2tULXZkT3d1X3lHUzE5WGYwYS1vZlh3T1NIY05Wck9qR1ltbmVGTER5QmpCV3B0allUbDNSYmh1UXgyLWJoQkxpOTlMSXVOMDkweVNOblF1NFJjUkxtYWNkdTBSNVVHRG1aX2J2YzF2LTZJUW9ZSkszb2wxZEIzMnljTTNoUTdNYkw3TWlpc3RvUXNQMTlIV0U5c1NMVG1z?oc=5",
+   "published_at": "2026-12-06T00:00:00+00:00",
+   "first_seen": "2026-12-06T12:49:56.564428+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · terras raras",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
   {
    "title": "Combate ao garimpo ilegal termina com cinco pessoas capturadas em Goiás (GO) - R7",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTJoMEJhSnZvNkdBZ1dPeWkxWDNPR3VEMTFlLVVLazV3c2RxTVNNcjVGR2JGelpmT2l6YUkyYUc1bUNrVHRRcmgzVlQ4eGZ4REtLYmx2S0VjODJDdnNENHNfWHN5WW5WbHp2Vm9wOWJKcWJxRERLdG9rRkxTMFBsNWY0NUV5T3RlTmh0NzRyb3duUTBuMUxMWHBfOXJyN29tcWJpZkdITUVtaFdMVnJIWEZaTnpJTEJtSEVicEVRUTM?oc=5",
@@ -183,6 +256,21 @@
    "regiao_termo": "goias",
    "setorial": 1,
    "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Terras raras: STF mantém venda de mineradora de Goiás a empresa dos Estados Unidos",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1559f344024a37933cbc18db709279&url=https%3a%2f%2fg1.globo.com%2fgo%2fgoias%2fnoticia%2f2026%2f11%2f30%2fterras-raras-stf-rejeita-acao-contra-a-venda-de-mineradora-de-goias-a-empresa-dos-estados-unidos.ghtml&c=16277239194215121457&mkt=en-us",
+   "published_at": "2026-11-30T13:56:00+00:00",
+   "first_seen": "2026-12-06T12:49:56.143452+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
    "escopo": "regional",
    "tema": "mineracao",
    "substancias": [
@@ -2540,107 +2628,21 @@
    "substancias": [
     "terras_raras"
    ]
-  },
-  {
-   "title": "Porto da Flórida pode abrir nova rota para minerais críticos de Goiás e do Brasil aos EUA - Jornal Opção",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNXFrLXhBUnlJcTNKTHYzbXJHdWw2Y241Nk8zVEl5Q3Vub0FkdzVaT2tMSEdGMDF2OUNOT1VlbW5oYVRKME1BbGhmanRpaV93X0t3eFo5djh1VTU1bURBaTRLb1ViTkwxRXNxUUhkV0x6dW8zTkRkR09RS2gwR1l3TlhheTZmSjhiaWxNV01jZktlVFlnTFhtSHNLNkZvaDctTlNjNnd0aEx2RXRoa25tczVnOGRnSzRVMy1TakRiMF9vYkcyWlpGd25ESU1rZ2Z4NEJvQ2V3ZERXMmljLUE?oc=5",
-   "published_at": "2026-09-05T07:00:00+00:00",
-   "first_seen": "2026-09-23T04:07:27.101589+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "Boulos acusa Caiado de “vender mina” de terras raras de Goiás para os EUA - gynnoticias.com.br",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRUJhaFJzcDUzS3c3cVJaWHk3Ty1tWEVaUEl6VmF4V2tsZ2prSlk0dEFKb2h4WGd5ODFWUndDb1hacTkzVldQZFhtcVpPc1ZaR2xuVzhYT0IxQ0hXTW9vdHc5N0lpUnNNWjBhQkNGRmVjLW9UQ0hxNEFUX1pnTzdBaVlOOUsyMEIxSHR3U0Y2U2R0NDMtNnliRGdLMzMwY2JuNGZvZE1YMnBna1d1U1N6LVJtNjJycnM?oc=5",
-   "published_at": "2026-09-04T12:03:00+00:00",
-   "first_seen": "2026-09-30T04:08:40.362698+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Empresa dos EUA conclui aquisição de mina de terras raras em Goiás antes de lei entrar em vigor - Agência eixos",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTlJxZWk0Sm5MOGdPY0JPU29RNWg1cl9CUm1mdWUtMmJKQ1Vkb2tFSE9kUjNERGlnTVdFRF9aWGtPbFk2UDZfYUtVS2VhT0xVWjlWUVoybTJKZjRBdEMtMjhwWXhpRVFRdi0zS01yWGdnRVJlVkNYN211cDNzWVoyVWFjTmFmb0swa1JaLVV1LWtlWXNVckxxUFFEWUh5M0EyOUQzQ01aMm1DT3poWllXNkkxZE1WUUFJU29nN3NzaVY0Q3ZpU3c?oc=5",
-   "published_at": "2026-09-04T07:00:00+00:00",
-   "first_seen": "2026-09-23T04:07:27.088456+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "USA Rare Earth conclui compra da Serra Verde, em Goiás - Poder360",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYW5EQ0Nhc1pmOGZ6bEtpZWlNSTRVNEFRY092QkZsb1NfSF9uc2taZDQ1alNpUFRFWVBjVjF1TXVCeFh1TDJSbXBPS29vZ29fRFB0Yktmank1UnRtdEo5U0tnN0JBRnNJZk01cFlZVGZkY3czbUg5WU8zT1NGdnZTZDZOZ0NULUU0ck1mM1p6ZUpfaTRkcHNuTm9nSE5qZw?oc=5",
-   "published_at": "2026-09-04T07:00:00+00:00",
-   "first_seen": "2026-09-23T04:07:29.247196+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · Mara Rosa e Serra Verde",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Lei de terras raras em Goiás gera tensão entre mineração e proteção do território Kalunga - O Hoje",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX0NCc0tUN3htNk13SDBfOXBKQXlWQVJUZjYxaGczNVNuSXlLc3l3Szh0STNxV0gtUzh2MFd2SWhQaGthYi1ySUNMMHlXWEJTYWtRcXJTRVV5ZElZMnFRaXVvSEdqMlhKTWl3QVItYU5vbmpjMkxaR3RTQ2dWbzREYjhRdVlqbUtlNFYxMTRyOV9ZaXR1SkRTY1hhUU82djNvbTNFTVFtSHg1cWtrRjd6d1lCSnhsdmg1SEtr?oc=5",
-   "published_at": "2026-09-04T07:00:00+00:00",
-   "first_seen": "2026-10-22T09:06:50.421591+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Nova política de minerais críticos pode colocar Goiás no centro de uma indústria bilionária - folhadegoias.info",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT2t5YjZCNldtcDd3NWFtSXVBaUoxVEtTQm1PdnhzejdqU1lLb25HalRYNWplQkI4ak1wWmEtTThEMW95MHNKTVAzMGVKbFh2OXBvYi1ZdktqUW1kT1RWQzc5Nl9vWWNRdE1zUnpfUUxkLXZyM3AxYXZzTXpzY0ZOOEZpaEt4VjRKR01pYTRUVGFLN29teW5qaDEzdlRvLW0xTmt5SlpyV0ZKbUlEcHBWaVEwb2paVHJQTnhZb0tnTQ?oc=5",
-   "published_at": "2026-09-03T21:08:58+00:00",
-   "first_seen": "2026-09-23T04:07:27.119666+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
   }
  ],
  "tendencias": [],
- "total": 7323,
- "regionais": 965,
- "setoriais": 7323,
- "regionais_setoriais": 965,
- "fontes_vivas": 61,
+ "total": 7355,
+ "regionais": 975,
+ "setoriais": 7355,
+ "regionais_setoriais": 975,
+ "fontes_vivas": 62,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2286,
-  "ouro": 1615,
-  "cobre": 752,
+  "terras_raras": 2306,
+  "ouro": 1620,
+  "cobre": 753,
   "litio": 538,
-  "niquel": 199,
+  "niquel": 200,
   "uranio": 123,
   "niobio": 57,
   "fosfato": 48,
@@ -2649,42 +2651,42 @@
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 361,
-   "novas": 89,
-   "regionais": 9,
-   "setoriais": 361,
-   "regionais_setoriais": 9
+   "materias": 384,
+   "novas": 23,
+   "regionais": 14,
+   "setoriais": 384,
+   "regionais_setoriais": 14
   },
   {
    "mes": "2026-11",
-   "materias": 1989,
-   "novas": 2,
-   "regionais": 100,
-   "setoriais": 1989,
-   "regionais_setoriais": 100
+   "materias": 1990,
+   "novas": 1,
+   "regionais": 101,
+   "setoriais": 1990,
+   "regionais_setoriais": 101
   },
   {
    "mes": "2026-10",
    "materias": 1764,
-   "novas": 1,
+   "novas": 0,
    "regionais": 32,
    "setoriais": 1764,
    "regionais_setoriais": 32
   },
   {
    "mes": "2026-09",
-   "materias": 1200,
-   "novas": 0,
+   "materias": 1201,
+   "novas": 1,
    "regionais": 43,
-   "setoriais": 1200,
+   "setoriais": 1201,
    "regionais_setoriais": 43
   },
   {
    "mes": "2026-08",
-   "materias": 327,
-   "novas": 0,
+   "materias": 328,
+   "novas": 1,
    "regionais": 79,
-   "setoriais": 327,
+   "setoriais": 328,
    "regionais_setoriais": 79
   },
   {
@@ -2745,15 +2747,15 @@
   },
   {
    "mes": "anteriores",
-   "materias": 938,
-   "novas": 7,
-   "regionais": 460,
-   "setoriais": 938,
-   "regionais_setoriais": 460
+   "materias": 944,
+   "novas": 6,
+   "regionais": 464,
+   "setoriais": 944,
+   "regionais_setoriais": 464
   }
  ],
- "descartadas": 25316,
- "veiculos": 55,
+ "descartadas": 25526,
+ "veiculos": 56,
  "coleta_desde": "2026-09",
  "janela": "2026-01"
 }

@@ -1,6 +1,6 @@
 {
  "mes": "2026-11",
- "materias": 1989,
+ "materias": 1990,
  "itens": [
   {
    "title": "From moving rocks to moving ions: Axel REE’s bid to reshape rare earths mining in Brazil - Proactive financial news",
@@ -670,6 +670,21 @@
    "tema": "geral",
    "substancias": [
     "ouro"
+   ]
+  },
+  {
+   "title": "Terras raras: STF mantém venda de mineradora de Goiás a empresa dos Estados Unidos",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1559f344024a37933cbc18db709279&url=https%3a%2f%2fg1.globo.com%2fgo%2fgoias%2fnoticia%2f2026%2f11%2f30%2fterras-raras-stf-rejeita-acao-contra-a-venda-de-mineradora-de-goias-a-empresa-dos-estados-unidos.ghtml&c=16277239194215121457&mkt=en-us",
+   "published_at": "2026-11-30T13:56:00+00:00",
+   "first_seen": "2026-12-06T12:49:56.143452+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
    ]
   },
   {
