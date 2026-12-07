@@ -1,6 +1,6 @@
 {
  "mes": "2026-02",
- "materias": 54,
+ "materias": 55,
  "itens": [
   {
    "title": "Influência chinesa continua causando turbulências no segmento de níquel - BNamericas",
@@ -159,6 +159,19 @@
    "substancias": [
     "terras_raras"
    ]
+  },
+  {
+   "title": "India, Brazil sign mining pact as Modi targets $20 billion trade in five years - Latest news from Azerbaijan",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNnNxQTViaGMtbTBoRzZjRmJIWURfRzFXMDEwa2plUzdqcVNrb0lNdGtBc3BOdHhUUF93RzlaYW84T0xrU0VzM1dOcDNEdERzaXBySVJxQ25VUnpaVVpScG04U19oZ3dEWU1sOWRqQ1d2eHZ4WFgyLVVZRV9KMjhvc2s3bE1HQzFNSWlEVDM3RGdiV091cVF5MzhVOXFtQQ?oc=5",
+   "published_at": "2026-02-21T08:00:00+00:00",
+   "first_seen": "2026-12-07T14:34:22.171537+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": []
   },
   {
    "title": "Alerta: mensagens que simulam cobranças a regulados são tentativa de golpe — Agência Nacional de Mineração - www.gov.br",
