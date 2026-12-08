@@ -1,6 +1,6 @@
 {
  "mes": "2026-08",
- "materias": 328,
+ "materias": 330,
  "itens": [
   {
    "title": "Lithium miners post big profits as battery storage demand surges",
@@ -400,6 +400,21 @@
    "escopo": "nacional",
    "tema": "mineracao",
    "substancias": []
+  },
+  {
+   "title": "Brasil abre mão de barrar negócio bilionário com terras raras - Brasil Fora da Caverna",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRldnY1BnZzlWakEyUnpVU054SE9Ha1F4OGZnRXAzbENxZm05NlRaMUU1Tlk2MmFybk8zMnNpcWpWa1o2WnkwSjhpeWh0YUtfeGJZQkRzUWNKUzg1dEIxWDYwQ3ZndFhweE9uMEFtblZzTlJweWJMTGlHUDY1ZjllcVJXNE9JNFQ1bS1lNU1WUWY5RGtyZENJWlMyOC1wQQ?oc=5",
+   "published_at": "2026-08-30T07:00:00+00:00",
+   "first_seen": "2026-12-08T15:06:55.569172+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Mara Rosa e Serra Verde",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
   },
   {
    "title": "Terras raras: enquanto a União demorou, Goiás fez a lição de casa - Jornal Opção",
@@ -3982,6 +3997,21 @@
    "tema": "mineracao",
    "substancias": [
     "terras_raras"
+   ]
+  },
+  {
+   "title": "Congo bans copper and cobalt concentrates exports, official order says - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX1VwbDVSOUZpVDN5Xzl1WjhFd25Gbm1uT014c0RKeDNWVmh4Z0lzV015ZWdSN3E1LTRKNkRvMjdUZVZFQXNNbDE5enhvWVVyd1FXMTRNaURQYTJLcFpjMDM2U1V0a21BTUZsU0ZsN0N0SnlHQ3pELUxMZUtjTEp6aEVmYjE4YklVQUVmd0llV1pQOEl4VDdQc1BTTzhmQQ?oc=5",
+   "published_at": "2026-08-06T07:00:00+00:00",
+   "first_seen": "2026-12-08T15:06:59.933177+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": [
+    "cobre"
    ]
   },
   {

@@ -1,6 +1,6 @@
 {
  "mes": "2026-10",
- "materias": 1764,
+ "materias": 1766,
  "itens": [
   {
    "title": "Moradores de Caetité, na Bahia, veem a mina de ferro da Bamin, a ferrovia Fiol e o Porto Sul a caminho da portuguesa Mota-Engil, mas a troca depende de o TCU aceitar mudar o contrato e de R$ 7 bilhões da Vale",
@@ -8125,6 +8125,21 @@
    "escopo": "setorial",
    "tema": "mineracao",
    "substancias": []
+  },
+  {
+   "title": "Nickel Industries says Indonesia cuts coming as Chinese producers weigh steep reductions - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDY2em1TSGVoal9ETnRhQk5yekxFOHFVakxKYTRtdWluRDY3dmNmUmtNeEcwTEdoTm8wZXFZdmI2azBleUozeHRCVlJhOW9aakNjdGJaU1NHZkJoc2JuLVNvZWJ2QkxvQ3oybVJMRTVobWFFTkRjLUEwNWkzMVNnTWYxX0tDMDRjcUd1UU10OWlmREt4Y2hDX2lockxpaHE0a05iNUNvMHZJcVVEckRuTXgyWUZldlE?oc=5",
+   "published_at": "2026-10-22T07:00:00+00:00",
+   "first_seen": "2026-12-08T15:06:59.931890+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": [
+    "niquel"
+   ]
   },
   {
    "title": "Mineradora australiana descobre terras raras em MG - Correio do Povo Penedo",
@@ -25369,6 +25384,19 @@
    "substancias": [
     "litio"
    ]
+  },
+  {
+   "title": "ANM cobra mais de R$ 38 milhões da AMG Brasil por compensação da exploração mineral em Nazareno - G1",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb2ZRVWJ0MmdZMGttM3JodTRGNkdBbDdrcndiS0F0Q05NSjBtWHV6VE1obHQzY0NsdE9ycktaQ255RFNLaWlnejRuMEVHVEdCQzFsWkhiTDdxN0loLWFyZXJwZ3J6dGNlTC1kUWU0MkZyWG9jWUdxaERKbFdYeGNSVkQ4N012Q1dnYzBmcTZETW56S1dWaEFLYVNHcUJoaVVZTVZ6Q0txTmtvcUdRWFBRWUgyVlQwWE5aZnRBTjlvWHhXWGhmaWpRNmVRYmh5TFJvdmFzanowVEp0WmxlMzZUaWUwcVBWSmNnU09WZw?oc=5",
+   "published_at": "2026-10-01T07:00:00+00:00",
+   "first_seen": "2026-12-08T15:06:58.064389+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · CFEM",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": []
   },
   {
    "title": "Aura puts its Tiris uranium build team in place as BFS nears",

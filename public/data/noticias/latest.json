@@ -23,9 +23,24 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-07T14:34:23.876533+00:00",
+ "atualizado_em": "2026-12-08T15:07:01.357149+00:00",
  "ultima_execucao": "partial",
  "itens": [
+  {
+   "title": "Goiás tem 16 pedidos para pesquisar terras raras à espera de autorização - POSITIVA FM",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVEVVN0o5TEx4d3FSV0lrWGN4MXdMeVBoRDZFc1JrSTExb3RLLXVkV3hRYmNHNTBvcC1VVFpYc3ZwdHMtVW12dnlGTDRJbE55SkMxdDlYWThmX3RCdTcxUTF0cnE0OTQxbzhzX3UzSzYtZHlqaGFPbmY5b3JUemlBZlJxclkzN2I0M3hqdmZyTlo2SmtKLXZvVlN4Wko2bEx1WmhiMU5MdjZKSTg4d0FGTGc4MA?oc=5",
+   "published_at": "2026-12-07T12:11:00+00:00",
+   "first_seen": "2026-12-08T15:06:56.937555+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · terras raras",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
   {
    "title": "Governo de Goiás autua mineradora Aclara por irregularidades em licenciamento ambiental - boca.com.br",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQy1ZTm5HSHFadEczblRDVzR6cm93czRXT0pyRUZ6U1VYRDNBNHdOdmVHMmlIMHJPYUptdTZaNE4xNUFwZXN4aWl4eEZYcXNGVXNRc2l3ZDQ3eW1MT0t1TU9BTWY5QTBScEt4Tnk2OTlmMnhKSzV2RmtuVldkS0lfWFdwQkdERjNEZ3JMblJaVngtallXdzdwRnQ5NA?oc=5",
@@ -2613,35 +2628,22 @@
    "escopo": "regional",
    "tema": "mineracao",
    "substancias": []
-  },
-  {
-   "title": "Relatório da ANM levanta hipótese de drenagem ácida em mina da Lundin em Goiás, mas vistoria de três órgãos não coletou amostras - Observatório da Mineração",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTzk0bnczeE55Z1lMbjBib1Vha2pFUEFFcGhMLVdMZWxMYzh4WlVieTZDVi1hY2twUGxsaFMzdjQtWnZxaUFOM2lIbGNRWVdsOXNhd2p0MVg3LU5zT1hHZ3JVN1pldHdqVTlBWGp3VG43dExZSG9WRTFVQTY1eFczd29kRWNlZlJoMG16VFBXaEtWZ2pjY3VicEI0THk5dG0ySDNLWlFCRXFEOTZmUldqXzVZVlhwQWhkdHliZmRSYkplOGk3UlBWSk5hUHRQTFJRTFdkXzlGQnp2X2tJMHNLSmdMUlRTcHpLQkRPTXUxZF8wM0xEU05WMklUZw?oc=5",
-   "published_at": "2026-09-08T12:01:58+00:00",
-   "first_seen": "2026-10-14T09:13:33.688133+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
   }
  ],
  "tendencias": [],
- "total": 7398,
- "regionais": 982,
- "setoriais": 7398,
- "regionais_setoriais": 982,
+ "total": 7507,
+ "regionais": 988,
+ "setoriais": 7507,
+ "regionais_setoriais": 988,
  "fontes_vivas": 62,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2317,
-  "ouro": 1637,
-  "cobre": 757,
-  "litio": 538,
-  "niquel": 200,
-  "uranio": 123,
+  "terras_raras": 2334,
+  "ouro": 1668,
+  "cobre": 772,
+  "litio": 541,
+  "niquel": 203,
+  "uranio": 131,
   "niobio": 57,
   "fosfato": 48,
   "energia_eletrica": 10
@@ -2649,42 +2651,42 @@
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 417,
-   "novas": 33,
-   "regionais": 16,
-   "setoriais": 417,
-   "regionais_setoriais": 16
+   "materias": 515,
+   "novas": 98,
+   "regionais": 17,
+   "setoriais": 515,
+   "regionais_setoriais": 17
   },
   {
    "mes": "2026-11",
-   "materias": 1991,
+   "materias": 1992,
    "novas": 1,
    "regionais": 101,
-   "setoriais": 1991,
+   "setoriais": 1992,
    "regionais_setoriais": 101
   },
   {
    "mes": "2026-10",
-   "materias": 1764,
-   "novas": 0,
+   "materias": 1766,
+   "novas": 2,
    "regionais": 32,
-   "setoriais": 1764,
+   "setoriais": 1766,
    "regionais_setoriais": 32
   },
   {
    "mes": "2026-09",
    "materias": 1202,
-   "novas": 1,
+   "novas": 0,
    "regionais": 43,
    "setoriais": 1202,
    "regionais_setoriais": 43
   },
   {
    "mes": "2026-08",
-   "materias": 328,
-   "novas": 0,
+   "materias": 330,
+   "novas": 2,
    "regionais": 79,
-   "setoriais": 328,
+   "setoriais": 330,
    "regionais_setoriais": 79
   },
   {
@@ -2698,7 +2700,7 @@
   {
    "mes": "2026-06",
    "materias": 87,
-   "novas": 1,
+   "novas": 0,
    "regionais": 16,
    "setoriais": 87,
    "regionais_setoriais": 16
@@ -2730,7 +2732,7 @@
   {
    "mes": "2026-02",
    "materias": 55,
-   "novas": 1,
+   "novas": 0,
    "regionais": 6,
    "setoriais": 55,
    "regionais_setoriais": 6
@@ -2745,14 +2747,14 @@
   },
   {
    "mes": "anteriores",
-   "materias": 950,
+   "materias": 956,
    "novas": 6,
-   "regionais": 468,
-   "setoriais": 950,
-   "regionais_setoriais": 468
+   "regionais": 473,
+   "setoriais": 956,
+   "regionais_setoriais": 473
   }
  ],
- "descartadas": 25806,
+ "descartadas": 26184,
  "veiculos": 56,
  "coleta_desde": "2026-09",
  "janela": "2026-01"
