@@ -1,6 +1,6 @@
 {
  "mes": "2026-11",
- "materias": 1992,
+ "materias": 1993,
  "itens": [
   {
    "title": "From moving rocks to moving ions: Axel REE’s bid to reshape rare earths mining in Brazil - Proactive financial news",
@@ -9566,6 +9566,21 @@
    "setorial": 1,
    "fonte": "Busca · rare earth Brazil",
    "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Tocantins tem 78 processos de pesquisa por terras raras em 17 municípios - G1",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdmt0bThKS0t0TklmVU1kVFdCRFVfdkRXYWpVQUxfR2Y0MEhvRzZfR3hxSkNrM1lhd0FGN2V5cE9KUVg3S3JNbmtCN3djVGJ4Y0gtX2VZR2NxUmkyRHRiaGExRnVfSjB1eDdJUkdEaVVSVDRhZjNDWmVYWjVFVzlHV25qQmNoZEpXZmxwTDBLLXd0ZFloUWFvZzZOcUxUVmFoQTBFaEV2dktUZ21FLWNPSnVJNm91Z0w2WlAySzRDdjZNMFZYMUhBNmFOUQ?oc=5",
+   "published_at": "2026-11-20T08:00:00+00:00",
+   "first_seen": "2026-12-09T17:34:42.896503+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · terras raras",
+   "escopo": "nacional",
    "tema": "mineracao",
    "substancias": [
     "terras_raras"
