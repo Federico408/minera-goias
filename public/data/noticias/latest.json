@@ -23,9 +23,96 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-09T17:34:48.300741+00:00",
+ "atualizado_em": "2026-12-10T19:09:10.395688+00:00",
  "ultima_execucao": "partial",
  "itens": [
+  {
+   "title": "PM desarticula maior estrutura de garimpo ilegal já identificada em Goiás, com área equivalente a 990 campos de futebol",
+   "link": "https://diariodegoias.com.br/pm-desarticula-maior-estrutura-de-garimpo-ilegal-ja-identificada-em-goias-com-area-equivalente-a-990-campos-de-futebol/557121/",
+   "published_at": "2026-12-10T18:53:00+00:00",
+   "first_seen": "2026-12-10T19:08:41.288722+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Diário de Goiás",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": []
+  },
+  {
+   "title": "PMGO desarticula garimpo ilegal com apreensões superiores a R$ 3 milhões – Secretaria de Segurança Pública - Goias.GOV",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmdCWWJrREQxblFHNGM2TzlqRDFpX3RIbUFUc1FoSnUtWEV3d2VQOXN6c2gzYUFkd3dsZ1hGVnllUTl1MXhCMWNNZWZhY1VRMHliSHlPV1ltbHFjV1lLYWRvdVhUODNvRDdfaXhlZVhjbVk4UlQ3QVhDZXFwRVFXc3hiQlMtanFHTWp0V2VvT2hZeklYYUlSYjFEci02ZWdyTk43NDNB?oc=5",
+   "published_at": "2026-12-10T16:22:03+00:00",
+   "first_seen": "2026-12-10T19:09:02.464585+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Garimpo ilegal em Niquelândia utilizava mercúrio e cianeto no processamento de ouro - ojornalismo",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZEJ4WlNjTy10b0ZkZmZfZFdaeko2blFCZVY3ZkN2aWgzUHlKdmRzWjkzV3FaWGV5NTBLa3BlZkNwalg4NElzcG5ySktJWXBVNTVqX0R6X1Rxcm12OE02aC04MHNja2hSLTlEN2w3UHNQV1BxMGVCNS1mWVJrQUh0b015OVhrTzRLbF9IMXh6a2pRMzVVV0w5SFV6eFdBN0V1Q2JnMG5sWERCRWF6dmVRcFozR0lJTV96QWRaU2pnOHNDSlFC?oc=5",
+   "published_at": "2026-12-10T13:48:45+00:00",
+   "first_seen": "2026-12-10T19:09:03.416796+00:00",
+   "regional": 1,
+   "regiao_termo": "niquelandia",
+   "setorial": 1,
+   "fonte": "Busca · Niquelândia, Barro Alto e Alto Horizonte",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Contrato de mina de terras raras em Goiás exige aval dos EUA para vendas em caso de guerra - Revista Fórum",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY3ZER3dCaFhYTkJobmR1M0Z1TkY5TFdOVHF2cUVFeG0tXzhZMVBMRXJUdzZNUTREd2JySUwtRlhZSXR0TC1EMkt3X2I2OXh4ZW5sOHJqUl9UMlN3Vzg0c1ZlTkNEVEVWcDhxa3pvZ3lPQTVSTHhqcDZERkN2Q0trSVcxWVZsYzlDbmNFNmNENXF1QjV6cU11T0xMaXF0SElkNS04b2FldWJia2oydERSbDRFTWxKZmNsMmJyRHdFdkFyTHBvbThIUXdHbzlULW85cjNz?oc=5",
+   "published_at": "2026-12-10T10:28:08+00:00",
+   "first_seen": "2026-12-10T19:09:05.632011+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · terras raras",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Operação contra garimpo ilegal prende seis pessoas, apreende R$ 3 milhões e descobre uso de cianeto",
+   "link": "https://g1.globo.com/go/goias/noticia/2026/12/09/operacao-contra-garimpo-ilegal-prende-seis-pessoas-apreende-r-3-milhoes-e-descobre-uso-de-cianeto.ghtml",
+   "published_at": "2026-12-09T20:07:26+00:00",
+   "first_seen": "2026-12-10T19:08:38.293092+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "G1 Goiás",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "ouro",
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "GARIMPO ILEGAL – PM Ambiental e Graer desmantelam exploração de ouro e prendem 7 na zona rural de Niquelândia - Excelência Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSV9iSGYyRE1YeXZIem92MlZXWDRlYlBFYmQzNVAwX1JUbnpvbkVzUF9LSmtfbDVqTmFPSHBzeUNsb2xUMEtMZV9aTzViaDYtV3g3U0FYOE1RUmFCMmpveVlNMDd5QTU0NjJfeno5R2pGQ1FLMGI2bVFYZWNyZ19NMmxNX283Z05Kd1gzOFhmX19yYzh2REQ4MHdhYzZzTWlkOUhLYjBzUWFaUnY3TkdVWXNIS3RfZ0dPaFJZV3U5MUVfVnNVMng5dmlhWXkxRjJBakNoUDdvWVRxT2ZBcEZWY19pZTR6TVhx?oc=5",
+   "published_at": "2026-12-09T19:06:10+00:00",
+   "first_seen": "2026-12-10T19:09:03.418782+00:00",
+   "regional": 1,
+   "regiao_termo": "niquelandia",
+   "setorial": 1,
+   "fonte": "Busca · Niquelândia, Barro Alto e Alto Horizonte",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
   {
    "title": "Garimpo ilegal em Niquelândia tinha dois laboratórios de ouro com mercúrio e cianeto - GYN Noticias",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOXJTS3JMU3FlRlExUkcxcHBhcWp0cXhOdVhaRUt1MGFYcGgzRlBnOXlsMGpzWUhfMFpLX2JUNm94UXg2ekJZUk9SUHAtUC1BSW5sX01LN21fOERidjNLS3NBcW5WN2kwemFRUVJzY0FfZDdqc2cwZkxZWl95alF3WERONnJmNFdvNU9VYVJseWo0WEtOZVZMTnNDa1RmSDZ5OC1LdlkxMFpCSXdyc1AtVzAxUDNQcXBpeGxpYlBWV3pRR3JxbmZB?oc=5",
@@ -2106,6 +2193,21 @@
    ]
   },
   {
+   "title": "Terras raras ganham espaço no debate eleitoral; entenda por que Goiás é estratégico para a exploração do minério no Brasil - educativaipora.com.br",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTlBPdkkyd3ZuVGY2UEZab3hONnR5TGdOM1B6NFBmYnRyaWlPMW1iNzMwR0ttQ3VoWnlIYUhaZ05ZNzQ4SVRTTkhhM3VDOHE3MlcyNS11WDlXaXd4cmw4S2RYdUh6Y3V0X0VDaFB0TDd0amJjTXkzYjc5R2FGdlg0dUVzSjg3MEhKeV9LeHBvUFJueFJYeXJOSDVqU1gyNW5LRmhuMjdGVHdRVmo3THZ2a1VEa1p1UWNSUnNTb0RxSHlNMUZya1dfOEI2a2x3WGl2SmlSR3NOTmR2ZFl0cXYwamlCbGV5dGJHdU56OWVRaVBqUQ?oc=5",
+   "published_at": "2026-10-23T07:00:00+00:00",
+   "first_seen": "2026-12-10T19:09:04.373199+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Mara Rosa e Serra Verde",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
    "title": "ANM determina interdição da lavra do processo 861.162/2009, da Pilar de Goiás Desenvolvimento Mineral - atlaspublico.com.br",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXVOb1dsUVVKaWg2b0RCNndDUXJmaWhHODhTenRDaU4xdDZXRXkxUkZ1MkkzQUV6dG1EZ2hnbUZzV0JxQ082OHczeTBZdUd0Ty14ejFiV3Joa1ZKaXZydVV3N3RZYjhlWXZ0VU9DaGswN1BNbU5JU3hJVnJJVjhxQWV6U05yOVdYWHQySVFxQXV5LXBIWldpeXROVm1KZjVEQkI0?oc=5",
    "published_at": "2026-10-23T05:52:26+00:00",
@@ -2529,162 +2631,65 @@
    "substancias": [
     "terras_raras"
    ]
-  },
-  {
-   "title": "“Não podemos perder o boom”: Daniel anuncia Secretaria de Minas e Energia e mira avanço das terras raras em Goiás - Jornal Opção",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMW1CY1NKMC1fQnF2aGNjOW1rd2Z0a2dlazZfc3F4b2tKaUxJQUtWVkdUN3IzYUt0ME1SU3RfcHZFS2VBQzFWSkxCZkRmOGY4ZHN2YWpCMXpVRkRFejBodTFtRFVuTUxjb1V4WVI3MlFVM29UbFhfT0VocENvMVlqb2VYUWc1NjJiSDIzQ0Z0SkZhalJ1TzBWajY4aUZoVEo2Vml5V3FETFphQlJhclpybGVlTGhBWGhYX3ZOSkptS2xTYzBBYmxXWEF0eWkyUXUyOVV4QlB0M3FYSmhXQTNtOFB4ZEtwTXFWR3pzT2JtZ1JGTk1nS2FmYml3?oc=5",
-   "published_at": "2026-09-23T20:46:00+00:00",
-   "first_seen": "2026-09-24T04:07:21.391664+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Terras raras e novos projetos movimentam debate sobre mineração em Goiás - Zelo - Portal de Noticias",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNXlibkdwZVktRUZMUi1Md0lYX2pMVGQ4WWZ6bGJSbGdNZnpHRndwSGtJcWFRQ2JNSFNOUC1yMnhlSG9wM0hGWVk4bExHQTNDWHB2QW5Ba2ZxOS1HY2xMdHl6b294d1A3NVlXNHpHbVJyRWx3RlhnX3NwdW1Wd09ZRWhTM0VvNDg0cVp1b3FTMmRqMXVHdlc2bEwxVlF3VGdaMEE?oc=5",
-   "published_at": "2026-09-23T20:33:00+00:00",
-   "first_seen": "2026-09-24T04:07:21.387322+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Goiás Mineral destaca efeitos positivos da mineração e desafio da diversificação econômica",
-   "link": "https://minerabrasil.com.br/goias-mineral-destaca-efeitos-positivos-da-mineracao-e-desafio-da-diversificacao-economica/2026/09/23/",
-   "published_at": "2026-09-23T19:57:52+00:00",
-   "first_seen": "2026-09-24T04:06:44.781037+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Minera Brasil",
-   "escopo": "setorial",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "MPF aciona mineradora e Agência Nacional de Mineração por risco de erosão e contaminação em mina de Goiás - A Redação",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM2pqQ2JvNEN0Q2cxejJZaEl2bllDcmVZMDJxRTU5ak1sMzNBLWFhMjhNRi0wZ2hJRmlBMk5ka3VRcXdtQ3Y3Z0VXand3OGd5WDlqdlBJMFpGNmpUcXZjc1hTU2NLQy03a0lYQlEzOTVmTTFJSGkwZUJfZkRxdHg1Wk10WmNIRklybkVQcTIxUUlKV0V0T2dKeFJ6UFZTMS1WQWQycEVZemNvY0Q3MTdrbTlUS3VCTERHTV9zbzQxUVE3SW1rTDFKenBB?oc=5",
-   "published_at": "2026-09-23T19:55:19+00:00",
-   "first_seen": "2026-09-24T04:07:21.388082+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "MPF aciona mineradora e ANM por risco de resíduos da Mina Chapada atingirem córregos em Goiás",
-   "link": "https://www.jornalopcao.com.br/ultimas-noticias/mpf-aciona-mineradora-e-anm-por-risco-de-residuos-da-mina-chapada-atingirem-corregos-em-goias-871120/",
-   "published_at": "2026-09-23T19:54:47+00:00",
-   "first_seen": "2026-09-24T04:06:55.240023+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Jornal Opção",
-   "escopo": "regional",
-   "tema": "geral",
-   "substancias": []
-  },
-  {
-   "title": "MPF aciona mineradora e ANM por risco de resíduos da Mina Chapada atingirem córregos em Goiás - Jornal Opção",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUWh4UlVGdy1oYjVMcllNQ0VtUG9DU3RTSENrR2JzX19rcEtwZU5LUjdtUUFSSkV0clU4NVVyV1c2N2hjdjFGWEcxSVpEUU5xVGdfaWtRZm9pNkc2YUtwZms1RHljaXBGdkJZY1otRlJUc2VfOEF4bFV2eHkyd2JpRWtNYjFvTDBXOG9DQnM0dUtnaVdXX0x4NUZzTmlOdnc2dUYxVUo2dmtxSExscWRXNkJ6eDRGYkFoNERGNEtOYzJQZnB0QjI1OGs1akliZHg5OGZBOENEU1ZPc25BZ1VhaE10VQ?oc=5",
-   "published_at": "2026-09-23T19:54:00+00:00",
-   "first_seen": "2026-09-24T04:07:21.392401+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "Palestra: Terras Raras: O que são e para que servem? - UFG - Universidade Federal de Goiás",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrQnRTemtZMFh2SDhqSzZlSlNTcENJS1lvR0VEZkJyOGxBYllFeFBYXzBlMW9sOE4tbUo4Z1dqX1NwdU5DclNmWS1vWG5xelllMkMwRTVWSzFsQ0JvcEJpczFqTDBBc3lUNV9PMTQ0dkJ2Q2pBQXBWSk1Wdks?oc=5",
-   "published_at": "2026-09-23T19:37:00+00:00",
-   "first_seen": "2026-09-24T04:07:24.277245+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · terras raras",
-   "escopo": "nacional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
   }
  ],
  "tendencias": [],
- "total": 7629,
- "regionais": 1004,
- "setoriais": 7629,
- "regionais_setoriais": 1004,
+ "total": 7727,
+ "regionais": 1016,
+ "setoriais": 7727,
+ "regionais_setoriais": 1016,
  "fontes_vivas": 62,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2357,
-  "ouro": 1700,
-  "cobre": 790,
-  "litio": 546,
-  "niquel": 204,
-  "uranio": 131,
-  "niobio": 57,
-  "fosfato": 51,
+  "terras_raras": 2375,
+  "ouro": 1729,
+  "cobre": 804,
+  "litio": 552,
+  "niquel": 206,
+  "uranio": 132,
+  "niobio": 58,
+  "fosfato": 52,
   "energia_eletrica": 10
  },
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 627,
-   "novas": 112,
-   "regionais": 28,
-   "setoriais": 627,
-   "regionais_setoriais": 28
+   "materias": 711,
+   "novas": 84,
+   "regionais": 34,
+   "setoriais": 711,
+   "regionais_setoriais": 34
   },
   {
    "mes": "2026-11",
    "materias": 1993,
-   "novas": 1,
+   "novas": 0,
    "regionais": 101,
    "setoriais": 1993,
    "regionais_setoriais": 101
   },
   {
    "mes": "2026-10",
-   "materias": 1767,
-   "novas": 1,
-   "regionais": 33,
-   "setoriais": 1767,
-   "regionais_setoriais": 33
+   "materias": 1769,
+   "novas": 2,
+   "regionais": 34,
+   "setoriais": 1769,
+   "regionais_setoriais": 34
   },
   {
    "mes": "2026-09",
-   "materias": 1202,
-   "novas": 0,
+   "materias": 1204,
+   "novas": 2,
    "regionais": 43,
-   "setoriais": 1202,
+   "setoriais": 1204,
    "regionais_setoriais": 43
   },
   {
    "mes": "2026-08",
-   "materias": 331,
+   "materias": 332,
    "novas": 1,
    "regionais": 79,
-   "setoriais": 331,
+   "setoriais": 332,
    "regionais_setoriais": 79
   },
   {
@@ -2705,26 +2710,26 @@
   },
   {
    "mes": "2026-05",
-   "materias": 218,
+   "materias": 219,
    "novas": 1,
-   "regionais": 131,
-   "setoriais": 218,
-   "regionais_setoriais": 131
+   "regionais": 132,
+   "setoriais": 219,
+   "regionais_setoriais": 132
   },
   {
    "mes": "2026-04",
-   "materias": 180,
-   "novas": 1,
+   "materias": 182,
+   "novas": 2,
    "regionais": 55,
-   "setoriais": 180,
+   "setoriais": 182,
    "regionais_setoriais": 55
   },
   {
    "mes": "2026-03",
-   "materias": 61,
-   "novas": 0,
+   "materias": 62,
+   "novas": 1,
    "regionais": 20,
-   "setoriais": 61,
+   "setoriais": 62,
    "regionais_setoriais": 20
   },
   {
@@ -2745,14 +2750,14 @@
   },
   {
    "mes": "anteriores",
-   "materias": 961,
+   "materias": 966,
    "novas": 5,
-   "regionais": 476,
-   "setoriais": 961,
-   "regionais_setoriais": 476
+   "regionais": 480,
+   "setoriais": 966,
+   "regionais_setoriais": 480
   }
  ],
- "descartadas": 26566,
+ "descartadas": 26976,
  "veiculos": 56,
  "coleta_desde": "2026-09",
  "janela": "2026-01"

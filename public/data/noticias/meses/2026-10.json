@@ -1,6 +1,6 @@
 {
  "mes": "2026-10",
- "materias": 1767,
+ "materias": 1769,
  "itens": [
   {
    "title": "Moradores de Caetité, na Bahia, veem a mina de ferro da Bamin, a ferrovia Fiol e o Porto Sul a caminho da portuguesa Mota-Engil, mas a troca depende de o TCU aceitar mudar o contrato e de R$ 7 bilhões da Vale",
@@ -6803,6 +6803,21 @@
    "regiao_termo": "goias",
    "setorial": 1,
    "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Terras raras ganham espaço no debate eleitoral; entenda por que Goiás é estratégico para a exploração do minério no Brasil - educativaipora.com.br",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTlBPdkkyd3ZuVGY2UEZab3hONnR5TGdOM1B6NFBmYnRyaWlPMW1iNzMwR0ttQ3VoWnlIYUhaZ05ZNzQ4SVRTTkhhM3VDOHE3MlcyNS11WDlXaXd4cmw4S2RYdUh6Y3V0X0VDaFB0TDd0amJjTXkzYjc5R2FGdlg0dUVzSjg3MEhKeV9LeHBvUFJueFJYeXJOSDVqU1gyNW5LRmhuMjdGVHdRVmo3THZ2a1VEa1p1UWNSUnNTb0RxSHlNMUZya1dfOEI2a2x3WGl2SmlSR3NOTmR2ZFl0cXYwamlCbGV5dGJHdU56OWVRaVBqUQ?oc=5",
+   "published_at": "2026-10-23T07:00:00+00:00",
+   "first_seen": "2026-12-10T19:09:04.373199+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Mara Rosa e Serra Verde",
    "escopo": "regional",
    "tema": "mineracao",
    "substancias": [
@@ -21950,6 +21965,19 @@
    "substancias": [
     "litio"
    ]
+  },
+  {
+   "title": "Os minerais críticos e o corolário Trump - Brasil de Fato",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaGtkLU96TDZIa24xVC0yMzRkN1VoSjFXTGRyOG5JWlhaNE1maEgzN2RlNUJFQU1hWFYzQjdGbXdKOC12dGpwYUZkM05fdS1NeVZ2OWRZeWxxQWhMV19raGlSX1pPdzE3MG1LMndNMG5sdFg2aWp4ZzJZTHBOeS1maWxQaTZhVU5WSndPOHppWXg4eGVrZXM5YlZoWUc2XzFLOXpfSkRuMUFmNkRJ?oc=5",
+   "published_at": "2026-10-06T07:00:00+00:00",
+   "first_seen": "2026-12-10T19:09:06.152205+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · lítio no Brasil",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": []
   },
   {
    "title": "Power Minerals powers ahead at Morro do Ferro - Mining.com.au",

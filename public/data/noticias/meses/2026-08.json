@@ -1,6 +1,6 @@
 {
  "mes": "2026-08",
- "materias": 331,
+ "materias": 332,
  "itens": [
   {
    "title": "Lithium miners post big profits as battery storage demand surges",
@@ -1775,6 +1775,21 @@
    "setorial": 1,
    "fonte": "Busca · terras raras",
    "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Governo corre para organizar minerais críticos enquanto os EUA avançam sobre terras raras brasileiras - Capital Digital",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTUIxUFFTU2hIQnR2RThSUkZzdlduTVBmUE9qdFI2amdSRUFwbGNCX18wOFZVaExOYlR3MlUwdHhtdHBpVlNGblcxc0dWQXNpOWlXaGlrT2dRdmdYdnl0YnlXUXFxajc1dTNHTElobGJnSkQ1ZGtnZHZYSXltdDlPNTVrcXdfd0NNbUN5dVIwY0FGd0RuZnI5ZU9MeXRMQlZVSFprVldWZXY1bC1xMWYxNVNvS1ZFRFY1SVNuUnVxRkM5blE0MWRxbEZ5bjU?oc=5",
+   "published_at": "2026-08-25T07:00:00+00:00",
+   "first_seen": "2026-12-10T19:09:04.373935+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Mara Rosa e Serra Verde",
+   "escopo": "regional",
    "tema": "mineracao",
    "substancias": [
     "terras_raras"
