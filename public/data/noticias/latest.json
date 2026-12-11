@@ -23,7 +23,7 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-10T19:09:10.395688+00:00",
+ "atualizado_em": "2026-12-11T20:23:24.741434+00:00",
  "ultima_execucao": "partial",
  "itens": [
   {
@@ -847,6 +847,21 @@
    "setorial": 1,
    "fonte": "Busca · terras raras",
    "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Pesquisa de terras raras avança no sudeste de Goiás - O Hoje",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR29RN1JpRHc3RTFzcTRCZlN3VENBazdXR29pekdvSXF1Y3U5RGUtNi10M1ZOR29uSDd3eHlwVng5VXFCQUxnY0hBX3RiRmo0a2tfajQxMFJfWmdyQ1NXMXF5bExiN2pKNDhSTFh3cFF3RjdqTm04R1BnMzkzOVpveTEwR2F3cGtx?oc=5",
+   "published_at": "2026-11-25T12:00:02+00:00",
+   "first_seen": "2026-12-11T20:23:17.818219+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
    "tema": "mineracao",
    "substancias": [
     "terras_raras"
@@ -2616,36 +2631,21 @@
    "escopo": "regional",
    "tema": "mineracao",
    "substancias": []
-  },
-  {
-   "title": "“Não podemos perder o boom”: Daniel anuncia Secretaria de Minas e Energia e mira avanço das terras raras em Goiás",
-   "link": "https://www.jornalopcao.com.br/ultimas-noticias/nao-podemos-perder-o-boom-daniel-anuncia-secretaria-de-minas-e-energia-e-mira-avanco-das-terras-raras-em-goias-871155/",
-   "published_at": "2026-09-23T20:46:51+00:00",
-   "first_seen": "2026-09-24T04:06:55.235028+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Jornal Opção",
-   "escopo": "regional",
-   "tema": "geral",
-   "substancias": [
-    "terras_raras"
-   ]
   }
  ],
  "tendencias": [],
- "total": 7727,
- "regionais": 1016,
- "setoriais": 7727,
- "regionais_setoriais": 1016,
+ "total": 7815,
+ "regionais": 1022,
+ "setoriais": 7815,
+ "regionais_setoriais": 1022,
  "fontes_vivas": 62,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2375,
-  "ouro": 1729,
-  "cobre": 804,
-  "litio": 552,
-  "niquel": 206,
+  "terras_raras": 2402,
+  "ouro": 1749,
+  "cobre": 816,
+  "litio": 557,
+  "niquel": 211,
   "uranio": 132,
   "niobio": 58,
   "fosfato": 52,
@@ -2654,43 +2654,43 @@
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 711,
-   "novas": 84,
+   "materias": 788,
+   "novas": 77,
    "regionais": 34,
-   "setoriais": 711,
+   "setoriais": 788,
    "regionais_setoriais": 34
   },
   {
    "mes": "2026-11",
-   "materias": 1993,
-   "novas": 0,
-   "regionais": 101,
-   "setoriais": 1993,
-   "regionais_setoriais": 101
+   "materias": 1995,
+   "novas": 2,
+   "regionais": 102,
+   "setoriais": 1995,
+   "regionais_setoriais": 102
   },
   {
    "mes": "2026-10",
-   "materias": 1769,
-   "novas": 2,
+   "materias": 1770,
+   "novas": 1,
    "regionais": 34,
-   "setoriais": 1769,
+   "setoriais": 1770,
    "regionais_setoriais": 34
   },
   {
    "mes": "2026-09",
    "materias": 1204,
-   "novas": 2,
+   "novas": 0,
    "regionais": 43,
    "setoriais": 1204,
    "regionais_setoriais": 43
   },
   {
    "mes": "2026-08",
-   "materias": 332,
+   "materias": 333,
    "novas": 1,
-   "regionais": 79,
-   "setoriais": 332,
-   "regionais_setoriais": 79
+   "regionais": 80,
+   "setoriais": 333,
+   "regionais_setoriais": 80
   },
   {
    "mes": "2026-07",
@@ -2710,24 +2710,24 @@
   },
   {
    "mes": "2026-05",
-   "materias": 219,
+   "materias": 220,
    "novas": 1,
-   "regionais": 132,
-   "setoriais": 219,
-   "regionais_setoriais": 132
+   "regionais": 133,
+   "setoriais": 220,
+   "regionais_setoriais": 133
   },
   {
    "mes": "2026-04",
-   "materias": 182,
-   "novas": 2,
+   "materias": 183,
+   "novas": 1,
    "regionais": 55,
-   "setoriais": 182,
+   "setoriais": 183,
    "regionais_setoriais": 55
   },
   {
    "mes": "2026-03",
    "materias": 62,
-   "novas": 1,
+   "novas": 0,
    "regionais": 20,
    "setoriais": 62,
    "regionais_setoriais": 20
@@ -2750,14 +2750,14 @@
   },
   {
    "mes": "anteriores",
-   "materias": 966,
+   "materias": 971,
    "novas": 5,
-   "regionais": 480,
-   "setoriais": 966,
-   "regionais_setoriais": 480
+   "regionais": 483,
+   "setoriais": 971,
+   "regionais_setoriais": 483
   }
  ],
- "descartadas": 26976,
+ "descartadas": 27323,
  "veiculos": 56,
  "coleta_desde": "2026-09",
  "janela": "2026-01"
