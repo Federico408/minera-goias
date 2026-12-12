@@ -1,6 +1,6 @@
 {
  "mes": "anteriores",
- "materias": 971,
+ "materias": 973,
  "itens": [
   {
    "title": "Royalties da mineração injetam R$ 112 milhões em Estados e Municípios limítrofes e afetados - www.gov.br",
@@ -8870,6 +8870,19 @@
    "substancias": []
   },
   {
+   "title": "Equipe da Ouvidoria — Agência Nacional de Mineração - www.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQmRwV0xsc3Myb1dnUzk0VmRBTTVDMHZmclRhNXdRV2VWVDB6bFItSDlPOUpZQVJHMGlJdnFmbmxxZGxCOXlSZHEtWWg4VHY3NklFdFhLbVNmOXEtYzFvVU5LeFNiZDdiWE9OTGRQWnV3b1J4RnlvdFlaLVpEZU13cFVZSTdWNEtPU0ZzeHpiMy1DX2xlNFNSWkJTYkNiT0k?oc=5",
+   "published_at": "2025-03-13T00:45:36+00:00",
+   "first_seen": "2026-12-12T19:12:26.143172+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · ANM (site oficial)",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
    "title": "Veja valores e como está a negociação das empresas sobre as operações de níquel que afeta Goiás - Jornal Opção",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeFEtQm84RjFFYjU0S25TeXRGRVJSQ0RKMWNmYThCVnppQXlpSl9CLXRvZzdtVnRObE1zaHRrWmdGUjN1S2hPd3V6UVFMOVR5YlF2NXhDVG1JSHI0ckF3UlJ0Y19PZ2tXTDFVOGVNOGpaUmJsZ0dORTNYVW04T2RkVUU4LWN2WVZRT1ZZRzVQZDRPaVktSXB0eHBfOWFYWmE2RkNwUEVncGM2Nmtub21aamhOYWpsbHlrNUVYclpTMnowdFNnQmE1LVRmLXpvZUFDbnlZZW1vbXJxcGhCdUlQYWVBM2NGQQ?oc=5",
    "published_at": "2025-03-12T07:00:00+00:00",
@@ -9519,6 +9532,21 @@
    "escopo": "setorial",
    "tema": "mineracao",
    "substancias": []
+  },
+  {
+   "title": "Abandoned copper mines embraced as fast track to boost output - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWVE2UUtud3I5Yzc1T1BwSEJKamlSLW5vcWJDVll0ZjNZTlpMWU5ETU5iT3RYeFNnN0Q2QUJNT0pUTF9leEdFRVlpck5fNW44NW1uOTlwQWFvR0ZGclM5cHoxMzVfRzBEZmRCTnU2cGRSSHhhcTk2TFFXRnF5cnRycFF6eEFmWHphakpyak5SS1VZWEtvUEZqZ3J6R1FUSTlNUW9xcDFNV1lCMWotRUdrOA?oc=5",
+   "published_at": "2024-10-30T07:00:00+00:00",
+   "first_seen": "2026-12-12T19:12:27.116945+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": [
+    "cobre"
+   ]
   },
   {
    "title": "Mineradora britânica investiu R$ 1 bilhão em Goiás - Jornal Opção",

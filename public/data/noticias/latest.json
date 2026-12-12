@@ -23,7 +23,7 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-11T20:23:24.741434+00:00",
+ "atualizado_em": "2026-12-12T19:12:28.694685+00:00",
  "ultima_execucao": "partial",
  "itens": [
   {
@@ -235,6 +235,19 @@
    "substancias": []
   },
   {
+   "title": "Garimpo ilegal é descoberto pela polícia na zona rural de Niquelândia - G1",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR0ltbS03eUpydS1oaENOUlFLbnJUQkZxSTdBNTRidF9ISnk2eVFiZ0RJWENSaVFXb1JlOG82Y0FZaDFBYnFucGFNcUE3d29vd0VqRXFEV2NuREpmcnpnRDNvV2NXOUpOb0dna08yRDROUzNkeGJNbVJxdHMxNHRveVBuNVFfcmRYT29kRFRTSlJwRmdQeURBR1hVSXJMcUpKS21sdko5dGwyVGdWSW44UFRXcUZXNWFDRE42NDQ4SGFXSkRTVWVwWElaRW1yQXdURnFxU9IB4wFBVV95cUxONWZSdG9tN0pQSkVHX0tpV3FsMGV0RzRjSHdSd0l0bE5vanlScjd1QlJlcDQ5MmpadjFERDJSeUc0YUNJdDB3YlRsamlNQzlLNVpnNjJ3WDhSLVYwNFhWSUpyMGpOMm44RTBLanhzbVdQRENlbTlYOVk1bnNjSzE3VEVybHFfbUphUm1mT05aQjJ6OVFhM1d1YUdUM1BUdWxjWHdOTHh4WmFhWjdNVEJhRmsyT0U0MHlydjZza0YxUm1nVkxVMTFGZGJvZlQ2RTV4SzFLZkpfM1FJYzZiUE5xR2k2VQ?oc=5",
+   "published_at": "2026-12-09T11:49:56+00:00",
+   "first_seen": "2026-12-12T19:12:22.539730+00:00",
+   "regional": 1,
+   "regiao_termo": "niquelandia",
+   "setorial": 1,
+   "fonte": "Busca · Niquelândia, Barro Alto e Alto Horizonte",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
    "title": "Operação contra garimpo ilegal termina com seis pessoas presas, em Niquelândia - CBN Goiânia",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRlR6UXhJMGVJeHYxbWlnMmx5akVZVzFYWGhiLXMzTXF5enk0ajRrbktVbGEzcUVkcl95Uk9VOS1UT3kwOEsyV1N0ZnlyQV9PWEVwZGlJYUNYTFNPYnNqb3ljdHFCbzFGSWJzSlh1TG5Ycy1oZk5aN0h2YmdHemhDbHZFcnR0YWxkeDIzbFRhbFRRTUpMZ0VOMUZxTXVveTItQzBxSUZZTEtUSUJUNXV0M0pUaDFTb1hvbm1GTUY1cmk?oc=5",
    "published_at": "2026-12-09T00:21:28+00:00",
@@ -248,10 +261,36 @@
    "substancias": []
   },
   {
+   "title": "Operação contra garimpo ilegal termina com seis pessoas presas, em Niquelândia - CBN Goiânia",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb0dkclo0bEZnMk5idEg1c25hVHJNdlZ5LXlyMWNmTjBVZjFPTTk1aTd3eHN3bEx6MVZ1UFBlaWNseC1JUHpBMVNKbE80a2NMOWctSkl0ckQ4ajlMUG43YVlaY0hIVUc5blNJbVRyWmREUkswM1N4eElqM2JsVDlPVjUtMEV2dlFSa3EzbVE0NEpWeTRkbDZRVTMtdUFEbFBpR1BQellUbXhrcHJoWENCMDNuRGN0TzdJSG5OYXp3dkF5RUg1Umc?oc=5",
+   "published_at": "2026-12-08T23:07:15+00:00",
+   "first_seen": "2026-12-12T19:12:22.537642+00:00",
+   "regional": 1,
+   "regiao_termo": "goiania",
+   "setorial": 1,
+   "fonte": "Busca · Niquelândia, Barro Alto e Alto Horizonte",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
    "title": "GOIÁS | Mineração e Energia terão secretaria própria no governo do Estado - Brasil Mineral",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU09QRnRobU96UmFBZ1FKXzVwVWhkQnRwU01LSFU1c3Iwc1g3cmZnQkQ4dE4tSjc3MWdSMDVvTlhfcFUtRWNIQVBYUnhyQ0I2UTNqX2k2amp0UW9RSjRlNWg0bC1OakQ2emRXUHlrc2l4SHJfVThEWjdtaGpPTnhsa1B2RDkzbTA4MWk4MVpNSEtaSFlPVzk3bFZ2VEtIcVQxVlBhV2VR?oc=5",
    "published_at": "2026-12-08T21:29:11+00:00",
    "first_seen": "2026-12-09T17:34:39.208895+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "GOIÁS | Mineração e Energia terão secretaria própria no governo do Estado - Brasil Mineral",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnJfMzNlYzY5Q1gzY0NvdG1LYVkyVEJTcjJTelZjNVZLR05FUnpzbEQta1p1U0F4QWN3TVAxZldJdEpUcU9ESGFNYy1fTnY5M1BZeEM4Rm4tRVpqX0tjYWpoRDZONHZraE5HcWotRGg1RmwwWWhYRkE5VnI3eDlrODVqZEg1OUN1U1BFYWZSZGZNQldOV2FIQVNiSU9XX0g3ZUE4VUQwcG9hYkE?oc=5",
+   "published_at": "2026-12-08T21:29:11+00:00",
+   "first_seen": "2026-12-12T19:12:21.631619+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,
@@ -2590,63 +2629,22 @@
    "substancias": [
     "terras_raras"
    ]
-  },
-  {
-   "title": "Mineração alavanca economia em Goiás, mas especialistas alertam para risco de dependência no \"pós-mina\" - Diário de Goiás",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN0JrRU1haTFUUjRHY05JTlhzck9KX1VwYWJDSEFhSzd1R1VOc01tSkloenZVNUFEWENEX1E3VTFfcUc4NjU2VFA5Z29HZGsyVVY0bExVbjh2b3pQQWl3bklkdW5uSy05elhjelFmZF9kc3V4Mzk3OUNaYktta2RBYVhvN2FZY0VvSVRfNWdZLTBCelhYVTJsU2lqU0p2dEVKUm52ZjlTdkQtNmYtQWFBMzBxN1Nsdld4alBnbzQtcXFwUTRNTTlSS3k1RlZiMjlWZlFV?oc=5",
-   "published_at": "2026-09-24T11:20:22+00:00",
-   "first_seen": "2026-09-25T04:07:34.831878+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "Fieg promove debate sobre terras raras e futuro da mineração em Goiás - portalnoticiasgoias.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSVh2eUh5ZDVxamstaktEREpTcEhOUlVLeEZkWkZ3STAxT215b2s0Q2pIS281X2RIVVc1OUJZUXBUZ19iWXNVTGpkSmE0QmRjMzlHQlRnZE84WUlBS2RHZDRYY29MUTJ6SkJMelZWWnM3b1hVLTJXU0trd2xwRUtWZ0puWjd3dk12VEl1a1V4eGc2NllueHlPWDREVjB6QVp2eVdON3R3V0s?oc=5",
-   "published_at": "2026-09-23T21:14:48+00:00",
-   "first_seen": "2026-09-24T04:07:21.389983+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Fiscalização aponta risco de sedimentos e água ácida atingirem cursos d’água na Mina Chapada, em Goiás - GYN Noticias",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb0RfNkhnUXNFUHNuMVJMVEktN0g3NEFjcmZhaTVCcmZTZkFYSXVFLUV6TmV0WGlwVVNlZUFSSUpiVW5hMGREd1VubTF6YTZzR0lYRTQzUGRMRDhiRXFSVGFzazhHT3N5Y2w0ZGtWR0xZYzNqM2pvY2I2QzJUaENRWjlyb1pJNWhOUno2SnlUQXlvMlBuN2F3UXllR3A1MFRWamRBNDZkanhBRENCRjJiQ0Y0a1R0Z3FSRVJTeEJPdGFCMGRDQVNFMmp1MXZlQTkzUlF4aTJoNDQyRmlfV3c?oc=5",
-   "published_at": "2026-09-23T20:57:00+00:00",
-   "first_seen": "2026-09-24T04:07:21.390675+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
   }
  ],
  "tendencias": [],
- "total": 7815,
- "regionais": 1022,
- "setoriais": 7815,
- "regionais_setoriais": 1022,
- "fontes_vivas": 62,
+ "total": 7859,
+ "regionais": 1025,
+ "setoriais": 7859,
+ "regionais_setoriais": 1025,
+ "fontes_vivas": 61,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2402,
-  "ouro": 1749,
-  "cobre": 816,
-  "litio": 557,
+  "terras_raras": 2424,
+  "ouro": 1754,
+  "cobre": 818,
+  "litio": 559,
   "niquel": 211,
-  "uranio": 132,
+  "uranio": 133,
   "niobio": 58,
   "fosfato": 52,
   "energia_eletrica": 10
@@ -2654,16 +2652,16 @@
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 788,
-   "novas": 77,
-   "regionais": 34,
-   "setoriais": 788,
-   "regionais_setoriais": 34
+   "materias": 829,
+   "novas": 41,
+   "regionais": 37,
+   "setoriais": 829,
+   "regionais_setoriais": 37
   },
   {
    "mes": "2026-11",
    "materias": 1995,
-   "novas": 2,
+   "novas": 0,
    "regionais": 102,
    "setoriais": 1995,
    "regionais_setoriais": 102
@@ -2671,23 +2669,23 @@
   {
    "mes": "2026-10",
    "materias": 1770,
-   "novas": 1,
+   "novas": 0,
    "regionais": 34,
    "setoriais": 1770,
    "regionais_setoriais": 34
   },
   {
    "mes": "2026-09",
-   "materias": 1204,
-   "novas": 0,
+   "materias": 1205,
+   "novas": 1,
    "regionais": 43,
-   "setoriais": 1204,
+   "setoriais": 1205,
    "regionais_setoriais": 43
   },
   {
    "mes": "2026-08",
    "materias": 333,
-   "novas": 1,
+   "novas": 0,
    "regionais": 80,
    "setoriais": 333,
    "regionais_setoriais": 80
@@ -2711,7 +2709,7 @@
   {
    "mes": "2026-05",
    "materias": 220,
-   "novas": 1,
+   "novas": 0,
    "regionais": 133,
    "setoriais": 220,
    "regionais_setoriais": 133
@@ -2719,7 +2717,7 @@
   {
    "mes": "2026-04",
    "materias": 183,
-   "novas": 1,
+   "novas": 0,
    "regionais": 55,
    "setoriais": 183,
    "regionais_setoriais": 55
@@ -2750,14 +2748,14 @@
   },
   {
    "mes": "anteriores",
-   "materias": 971,
-   "novas": 5,
+   "materias": 973,
+   "novas": 2,
    "regionais": 483,
-   "setoriais": 971,
+   "setoriais": 973,
    "regionais_setoriais": 483
   }
  ],
- "descartadas": 27323,
+ "descartadas": 27566,
  "veiculos": 56,
  "coleta_desde": "2026-09",
  "janela": "2026-01"
