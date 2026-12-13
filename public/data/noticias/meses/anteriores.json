@@ -1,6 +1,6 @@
 {
  "mes": "anteriores",
- "materias": 973,
+ "materias": 975,
  "itens": [
   {
    "title": "Royalties da mineração injetam R$ 112 milhões em Estados e Municípios limítrofes e afetados - www.gov.br",
@@ -8870,6 +8870,21 @@
    "substancias": []
   },
   {
+   "title": "US agency slashes estimate of Vietnam’s rare earth reserves in major revision - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTjgzNEF6cTRHa3VFUDZMU1J4QWlfZE5manAycUFFWGhZWjFMeG1SUHcwcERaeUY0OUVWSnRzcGVoYXJlNlU0OVpWazV2Q3ZSU1RuYW1jcnlDeGpMaHktRVBYYl9nUGN1eFd1TTBsUTBvZ0FENXlJVV8teERfQ2R6VDBkTUw2Qk9fSHRvX3hKdGNZYUtWR0kyWThVU2xvU1M1QnBnb0prcUtlWDd6?oc=5",
+   "published_at": "2025-03-13T07:00:00+00:00",
+   "first_seen": "2026-12-13T18:45:16.482207+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
    "title": "Equipe da Ouvidoria — Agência Nacional de Mineração - www.gov.br",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQmRwV0xsc3Myb1dnUzk0VmRBTTVDMHZmclRhNXdRV2VWVDB6bFItSDlPOUpZQVJHMGlJdnFmbmxxZGxCOXlSZHEtWWg4VHY3NklFdFhLbVNmOXEtYzFvVU5LeFNiZDdiWE9OTGRQWnV3b1J4RnlvdFlaLVpEZU13cFVZSTdWNEtPU0ZzeHpiMy1DX2xlNFNSWkJTYkNiT0k?oc=5",
    "published_at": "2025-03-13T00:45:36+00:00",
@@ -9530,6 +9545,19 @@
    "setorial": 1,
    "fonte": "Busca · ANM (site oficial)",
    "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Alcoa suspends bauxite shipments from Brazil’s Juruti mine due to port issue - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTG5uWThIVjE1VWxabEhJZjlPSENIU0Fnb1NBQjU3Wjd0SldUQmc3SWRhQjZjSE1qS2lmQ0ljUGhGOFJTWjlmdEVURDd6WW94emJ5NXJtVTFyd1l0ZTl0b1FpZVk3ZDhKY3p5NHpxZnpOR2VaMllaeE9DVVNiLUMyV3J1ZVFRTENZay1ldWxJVkswbWY0dFJub3pFUW1iWjVjcU5nZkpFbVVrUjk3emVVRTBPQQ?oc=5",
+   "published_at": "2024-11-07T08:00:00+00:00",
+   "first_seen": "2026-12-13T18:45:16.479942+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
    "tema": "mineracao",
    "substancias": []
   },

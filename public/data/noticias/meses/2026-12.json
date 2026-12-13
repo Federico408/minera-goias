@@ -1,7 +1,182 @@
 {
  "mes": "2026-12",
- "materias": 829,
+ "materias": 846,
  "itens": [
+  {
+   "title": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal",
+   "link": "https://www.mining.com/web/gold-reserve-alleges-us-pressure-in-1-2-billion-suit-over-venezuela-mining-deal/",
+   "published_at": "2026-12-13T17:46:02+00:00",
+   "first_seen": "2026-12-13T18:45:07.391555+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mining.com · cobre",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan",
+   "link": "https://www.mining.com/web/security-fears-then-hostage-taking-barricks-dashed-dream-of-mining-riches-in-pakistan/",
+   "published_at": "2026-12-13T17:20:40+00:00",
+   "first_seen": "2026-12-13T18:45:07.392827+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mining.com · cobre",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "MT já extrai cobre e tem 55 alvarás para pesquisar terras raras - JBNEWS",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV1JpXzA2ZkpSanRlZVE5MHdMYno5TzJleGdPZzU1enBDTFBsVVdkdWFILXhBb2VyWEZQdWg3WXZYQlJFYzdVOHFXZGNyZThSN3dUX3ZXQ0VyN0FPeXNMSkVrRGM5eU5oemVkZENJSlpFSTJkVzQ2QkJjMVI2amFsdXFSdTNHWE52WllxZHQ0dw?oc=5",
+   "published_at": "2026-12-13T14:33:11+00:00",
+   "first_seen": "2026-12-13T18:45:14.327619+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · terras raras",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "cobre",
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Terras raras: mineradora prevê investir R$ 4,17 bilhões na construção de nova planta em Goiás",
+   "link": "https://g1.globo.com/go/goias/noticia/2026/12/13/terras-raras-mineradora-preve-investir-r-417-bilhoes-na-construcao-de-nova-planta-em-goias.ghtml",
+   "published_at": "2026-12-13T13:08:46+00:00",
+   "first_seen": "2026-12-13T18:44:41.224270+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "G1 Goiás",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "ouro",
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Terras raras: mineradora prevê investir R$ 4,17 bilhões na construção de nova planta em Goiás - G1",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbXFxT01TNEdGRFItZWY4SUpZYm42MVV4cjd2LXdkdUNCUFlNVEN6UE1OUnU1NklNb0xXcFRmU1FzZUJITFhfNi1yZmRwUHB6MF9WYU1IWEJCTWVkYlJRZHBmRHZWSTZ2UTg4eHNJN056NnlwUWhXdXdtQnlSdlRveUN0SE4xRE01OEhnOHN1V1hGT05sNVdaVXBWX3d6NHdRN0xMOVNoc1pGUm1tNkFnVXR3YThWOWZtcEJsUTI0Z1Yxa19kZU1wUHZjLThUSWxPWld5QzFFOEJRTU1oYWfSAewBQVVfeXFMT1ZuUmhWdGMyLVIxTnF0dnpPcWJPNWlFQkM1ZzRfUnRvaXZib1BIM2ZJVnZEQ0hNYVAtdUY3WklheVZZQXN1SHJRelY5aEVDYnVJSERLTEw4R3gyZkZyTjNWQTBpRkdySlNNVTBLWTc4RkNVUDhQT0RtdG53ZW5pVERndmdBNHYtRDJ2Uy1TV0FhRkNuYmRKWHh2dWFNaFBrMC0wRkdTOVdYZW1XaXc0Ump4Rko5UFRIek9RLVB4Z2Y2OXJKWndZTllpV3g4Yks1WGpiNmxyMW1IMjJ0SWVGSTJyTHJtY3NZemRLaU0?oc=5",
+   "published_at": "2026-12-13T13:08:46+00:00",
+   "first_seen": "2026-12-13T18:45:11.547659+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Terras raras em 2027: o domínio chinês e o potencial brasileiro - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1BiMXZDRkpUSVI0X2VRcmc5ZmhGN3lBeWh1Q2lCaXh4eDhBU20zYzREYWxDX3V4cl9hWmlEbkR4TENfM2gtVF9jTF9Xd3VmeEg0SE83MjhSM04yZWdReTVaYklGSk9sY0pZcS1SOXdfWHRLaWpwakRYdjNZZ0FzSXhEOERrX2NVc0tteFNzUTlWRllZV2dKcmxIWkYxaE5WbUVBa3hCSTZTdw?oc=5",
+   "published_at": "2026-12-13T12:24:00+00:00",
+   "first_seen": "2026-12-13T18:45:14.326584+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · terras raras",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Projeto de lítio em MG conclui engenharia para produzir 146 mil toneladas por ano, com planta já no Brasil e rejeitos sem barragem",
+   "link": "https://mineracaobrasil.com/projeto-de-litio-em-mg-conclui-engenharia-para-produzir-146-mil-toneladas-por-ano-com-planta-ja-no-brasil-e-rejeitos-sem-barragem-fcmo87/?utm_source=rss&utm_medium=rss&utm_campaign=projeto-de-litio-em-mg-conclui-engenharia-para-produzir-146-mil-toneladas-por-ano-com-planta-ja-no-brasil-e-rejeitos-sem-barragem-fcmo87",
+   "published_at": "2026-12-13T09:23:44+00:00",
+   "first_seen": "2026-12-13T18:44:38.424328+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "litio"
+   ]
+  },
+  {
+   "title": "TCE suspende licenciamento de dois projetos de terras raras em Minas Gerais e exige estudos sobre água e riscos radioativos",
+   "link": "https://mineracaobrasil.com/tce-suspende-licenciamento-de-dois-projetos-de-terras-raras-em-minas-gerais-e-exige-estudos-sobre-agua-e-riscos-radioativos-fcmo87/?utm_source=rss&utm_medium=rss&utm_campaign=tce-suspende-licenciamento-de-dois-projetos-de-terras-raras-em-minas-gerais-e-exige-estudos-sobre-agua-e-riscos-radioativos-fcmo87",
+   "published_at": "2026-12-13T00:06:40+00:00",
+   "first_seen": "2026-12-13T18:44:38.426583+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Do ouro ao nióbio, Goiás registra R$ 27,2 bilhões em intenções de investimentos na mineração",
+   "link": "https://www.jornalopcao.com.br/reportagem-especial/do-ouro-ao-niobio-goias-registra-r-272-bilhoes-em-intencoes-de-investimentos-na-mineracao-904352/",
+   "published_at": "2026-12-13T00:00:07+00:00",
+   "first_seen": "2026-12-13T18:44:41.580250+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Jornal Opção",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "niobio",
+    "ouro"
+   ]
+  },
+  {
+   "title": "Goiás registra 4,5 mil pedidos de mineração e soma R$ 27,2 bilhões em investimentos declarados - Jornal Opção",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdnhObXA4XzlrQzBoN25ZLVdaZTRzdzZxUUl2ZklJRDAzR2ZvN2gzNXctSTdNRDVrcGpRdEs5RkRiaWVRalROOEM2S0cyMHNndk1XOEZCMm5EZkcxMGYtSFZfYnNYSlZlVGl2Z3I2Z1lRV0hQUU5CUXNrU3J2Z1g5WWtiUDBFZi11b2l1RDVLcXR5d2dha21EeU1JUzF3eVJ6WlJncVJDajZJTFU5LTRDTFRSY2pWQ09MWDhUXzlfM3YzdTVHRC1zN0ZSYV9iYmVFY3RSTF81NG5ZNW8yb0p3djJn?oc=5",
+   "published_at": "2026-12-13T00:00:00+00:00",
+   "first_seen": "2026-12-13T18:45:11.548392+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "ANM abre tomada de subsídios sobre outorga de Permissão de Lavra Garimpeira, com prazo de 14/12 a 28/01 - atlaspublico.com.br",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRDVhYzQ1NkJfQUNiWUREQU1adVZ2NzRiamlwbmhiMEhMZmE4WGRvLVpaQzNfZXNlSEI5amdJcy1pTGYzZ3FWYmF4TkJkb2I0WXUzSEZMZW5WaDVoeTZ4LXd0cko0eXNtYnBUaWw2SHFPT2VNOE1EbE9tV0NRY1hLZGE5TzFiNV9vdjBYVm8weUlqRTlrbGRYd2tJRWt2Wmo4eE11cA?oc=5",
+   "published_at": "2026-12-12T22:07:22+00:00",
+   "first_seen": "2026-12-13T18:45:15.429373+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · ANM, lavra e outorga",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Peruvian Senate votes to end informal mining scheme despite protests",
+   "link": "https://www.investing.com/news/commodities-news/peruvian-senate-votes-to-end-informal-mining-scheme-despite-protests-5083690",
+   "published_at": "2026-12-12T21:18:20+00:00",
+   "first_seen": "2026-12-13T18:45:06.571986+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Investing.com · commodities",
+   "escopo": "internacional",
+   "tema": "geral",
+   "substancias": []
+  },
   {
    "title": "Why silver must wait until next summer to outshine gold: strategist",
    "link": "https://www.investing.com/news/commodities-news/why-silver-must-wait-until-next-summer-to-outshine-gold-strategist-5083632",
@@ -67,6 +242,21 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10RFh3MFg1M05RTHJ3OHRTcVdvNEQ5ZmRreFRLZ0ZiTjhSSlM4azRWY1QtVTFmQjFwdnNsUTZDYkhxQm0tY0FvY1l6clE3NGhVRkdLaktaNllITUhkdTY4eWd5aVZrZnRCVW9wS19feFFkblhlRk5OLXpxNNIBgAFBVV95cUxNampmd0Uwa2Z4dVJzY1BHZ2lXSVJqdnF3Y0RHWUQ4UVYxSHFSLXJzYjR3UFBGQjNFY0FtSFo3bkpEUVlaSlZ0SkltTmpScHJudFdpWkhGS1ZqMlg3OUFQRnJORGx0bzJWM3Z2aFNXLVo4clR1dGhiVnBVd3hLNGVEbw?oc=5",
    "published_at": "2026-12-12T13:18:22+00:00",
    "first_seen": "2026-12-12T19:12:24.375321+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · terras raras",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "TCEMG suspende licenças de instalação de dois projetos de terras raras em Poços de Caldas e Caldas - Rádio Itatiaia",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRWFWNWo3M1lSR25LbTRwTExuXzdsOUh3ZnlKOVFCR3NPdFRkTGcyMEhkdlNUc1VhY3NmMEZxdE9QNGxDSW84R2ZGaC10d0J0dllMcTVRRUJFeUF3S1VBcXpjR0I4N3FlYzNPZEFqRFhRcll1OGtFRnVZNUpJb2VrVXBWQm5ZZm1UcV9ZYlROZ3lpRjlvcW9vYXdZQVFqdWJfaGNESVlZcUJoY1ZWMHFvTW1ydFlRM0sxMHlYMnpmeXJtOGFOMWZSdC0wVWdZZEVkdWppQQ?oc=5",
+   "published_at": "2026-12-12T11:26:27+00:00",
+   "first_seen": "2026-12-13T18:45:14.331379+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -185,6 +375,21 @@
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRHlUSWVmUGZzVjVlNmxRbm9wR1FUMjhCd1AyWk9sN3dsSmRnWXVmTmRDUjJWOEU0aFpjWVNXZm03aGgyblFNSFlDaWoyUzZ2MU52MThnNUxXQ1Rhb0hQam82V1dZUjBZYlQwbU44blRNc3dDMUlGZEttUWhTWjRxbjlNOFc4OUxiVWNPQnEzV1JtR09tTVZmVTBCclZUcTlxWTRXeFNIbE9CZVdwRGpsdzFnNjV6bm05RnZVOEdCN2czUWFrNXdqbnJjU0QydjFhUDJzQXhNTDlLdERUWEdpZm01ZWxEcjJ2Vm5rbTREQUlwaUJnLTZjMkc2ajVER2N5MnFTMU1KdC0wQdIBmAJBVV95cUxNRVNiOTU2ZXRlbmkwSjQwOWJjWnNUS3BnODFOR0Z0OUZEZlctQU5zdkdNa25Pc0RRaVp3bk5uR0xjSEZvMmRKRENhdXplb3JFTE5wZ1BBT1RZajBpVXBHbGFMMFZYVmFSa2E5S09OT1BaTnZpczlRdlp2dXN2WWlRbURfVVQ3NTdxTGdfdDdOUW11R3RJcWZPN3hLb1Fjaldsakx2X1I2ZE5ibU9fVHdJNDdZTjZNTW9Md21IZjJ4ZTdYNkNMZk1BdUw0SkotWjFZamcyVE5OSTB0TmgzQktJRGVrYldiamlqS1kxY1JQN1BaRHVaVldBWnhhUjBxaUtGMXR2M01Uak05V0hzTFZfVHVLaVE0czM5?oc=5",
    "published_at": "2026-12-11T23:14:39+00:00",
    "first_seen": "2026-12-12T19:12:24.380857+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · terras raras",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Projetos de mineração de terras raras no Sul de Minas são paralisados por decisão do TCE-MG - Rádio Itatiaia",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM3dTUXhScXhBdk9CUDRyeE1qSEFSZ0lqbjVIUnMzWEY3OUlBbWIxcUpMRVNvOWVmVktsV3RHOVpzOEp4N3BkYzBYZ3BUczZla0FHOS1OWE1pczF1d1V0VEJqZnVCRU5lXzdxeFAyNFFTUm1aTWUwNW9HSHNQVklCbWtMVVNxLXhpWlVlTUh3eWZqNTZLQkNBU0NBdnAwc0dOdzk2TjJoNWM0aHNuQzdTYnNab2JsSDM4ei1KRGFrMlk1MXgySVM1M1AzeUxYRnR4N1B1Zg?oc=5",
+   "published_at": "2026-12-11T22:42:35+00:00",
+   "first_seen": "2026-12-13T18:45:14.330503+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -501,6 +706,21 @@
    ]
   },
   {
+   "title": "TCE-MG pauta análise de liminar que barrou projetos de terras raras em Poços de Caldas e Caldas - Rede Cidade Live",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS1VSaFZiUURsTUNSd0ZLMmQ4Q1FYNktEa3p5dUFmdUdydzFydkNOcHBwTThPYWFScFlzU2RUbkpPZU1vbGF3dXlLM2hXQlpiWWRzLXRoeDFSUUJxQTliMmpVcGVzUm5hVGtlcGNnSHpJam45cVJHVTZuTHRrd1dPNWIxazhBc0dWVko3X0Fid2xkWGtuWU96TWZOMHJacjlBQ29nNWNDb2U0RTNONXB4MlNBTTQ4Q29JS2kzaUhyRWw4VWlO?oc=5",
+   "published_at": "2026-12-11T18:49:30+00:00",
+   "first_seen": "2026-12-13T18:45:14.333153+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · terras raras",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
    "title": "TCE suspende licenças de minas de terras raras em MG e marca julgamento - Metrópoles",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSk9Ka2NhWTBjZ1JiYk1Mb3NuVnhEMVViVS03d0xhYXZqQ09qcUJEWXpaMDQ2ZmJVTEkxNE1RbnlscXQ4eWhGYklHMUdFQXgwc3BSX3hobHFjazZLd29pa2hZek9wV2RzaW80RWljRlI4Z2NWOFhOQ0tycEtMWUF2WjJWNUdBUUZLTEdETmZlQVBJZU5KNUl1ZDBNSzFvcGtQNFI3WkJmbjVBUXpHWXZlTA?oc=5",
    "published_at": "2026-12-11T18:41:00+00:00",
@@ -621,6 +841,21 @@
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMnFJSFY4cnBaQnpSRGh6ZVJoelI1NEhFR1lRcFJ1ZExnOVg4RUtFM3RQMmxnVS1vdVR0TV9IOHNQN2lfNW11dU5xNzRkazBabW5fYThJR09yUzVKZ283TzNFY0cwdEQ2WFNwY1NmVjNQVFE3TGY1WXV1YXBEc240a0xZVjNtbGJrd2RiYXFPbF9lQldFSHlGQzhveUdaTGNnU2xQWGtkZVd4TE5RYXdNZjBtQTlNd1BmcXFydGVJUHpiY19LQlNmV2Z0Vmlnb0lyd29UUDVGWjlOQnNsSTdvSGc0THo2ajBR?oc=5",
    "published_at": "2026-12-11T16:49:07+00:00",
    "first_seen": "2026-12-11T20:23:20.755847+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · terras raras",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Projeto de terras raras em Poços é debatido em reunião com plenário lotado na Câmara - SulMinasTV",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON1BidGRlOTJMWXpSdV9JVDBnUW9jLXNyVElrYkhHQjNjclFObHdFX3RVYXoweUk5UDBWY3VpbGZJOVRIS0lsS1FuUklzWkl4UEZlNGFrNjhPby1QM0JWUGNrbkxhb1F6alBUVXNCWTVxWjM4UXA1bExlQmdlRGIzMFFDUzVWRHlkOWZJWUZMSlJEeTJpTEpaYVlhcURWQzMtaUFVMFpsQzZtb3dpNmMwbA?oc=5",
+   "published_at": "2026-12-11T16:47:33+00:00",
+   "first_seen": "2026-12-13T18:45:14.332319+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -4461,6 +4696,21 @@
    "escopo": "nacional",
    "tema": "mineracao",
    "substancias": []
+  },
+  {
+   "title": "GoldHaven Resources Reports Initial Rare Earth Element and Other Critical Mineral Reconnaissance Results in Brazil - Junior Mining Network",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQVXJfSjFUY0MtdzlndFNTUWU0YzQyYzZZZlVveTNoZHFYSTRXRm82RHNYUkFoNEItMkg5WjQxRGEwRjcwbDNzMC1tNEVMOXpiNnRpUS1VTUx5eTl6NktTMklXUzI4MWFVZ1FuYkhVcFdGcnhtbkpNZmtBcjAxWnlBYVZmMTh3b1Jial9NczZkQ2R5eVRvRmdVMk5OQ213ak1KNjBxZTJCOFlYVFdFWHBNalMzenpZb1FVeXprVkZDOW5meUhZX1ZKckVnWlZtUFJxRzE4ODlmZ3A0U1VwRHJrUks5V0pGTGdrR1VCTHZRRzdtY2VWd005UGJQcHBvR09BaUNWT0dEbmpwSlpDMWctcW80ZHo1QnB1ZWpSbVY4TmJQejUt?oc=5",
+   "published_at": "2026-12-08T13:06:55+00:00",
+   "first_seen": "2026-12-13T18:45:16.106050+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · rare earth Brazil",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
   },
   {
    "title": "Canada takes centre stage on EU’s critical minerals list",

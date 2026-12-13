@@ -23,9 +23,69 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-12T19:12:28.694685+00:00",
+ "atualizado_em": "2026-12-13T18:45:17.649573+00:00",
  "ultima_execucao": "partial",
  "itens": [
+  {
+   "title": "Terras raras: mineradora prevê investir R$ 4,17 bilhões na construção de nova planta em Goiás",
+   "link": "https://g1.globo.com/go/goias/noticia/2026/12/13/terras-raras-mineradora-preve-investir-r-417-bilhoes-na-construcao-de-nova-planta-em-goias.ghtml",
+   "published_at": "2026-12-13T13:08:46+00:00",
+   "first_seen": "2026-12-13T18:44:41.224270+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "G1 Goiás",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "ouro",
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Terras raras: mineradora prevê investir R$ 4,17 bilhões na construção de nova planta em Goiás - G1",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbXFxT01TNEdGRFItZWY4SUpZYm42MVV4cjd2LXdkdUNCUFlNVEN6UE1OUnU1NklNb0xXcFRmU1FzZUJITFhfNi1yZmRwUHB6MF9WYU1IWEJCTWVkYlJRZHBmRHZWSTZ2UTg4eHNJN056NnlwUWhXdXdtQnlSdlRveUN0SE4xRE01OEhnOHN1V1hGT05sNVdaVXBWX3d6NHdRN0xMOVNoc1pGUm1tNkFnVXR3YThWOWZtcEJsUTI0Z1Yxa19kZU1wUHZjLThUSWxPWld5QzFFOEJRTU1oYWfSAewBQVVfeXFMT1ZuUmhWdGMyLVIxTnF0dnpPcWJPNWlFQkM1ZzRfUnRvaXZib1BIM2ZJVnZEQ0hNYVAtdUY3WklheVZZQXN1SHJRelY5aEVDYnVJSERLTEw4R3gyZkZyTjNWQTBpRkdySlNNVTBLWTc4RkNVUDhQT0RtdG53ZW5pVERndmdBNHYtRDJ2Uy1TV0FhRkNuYmRKWHh2dWFNaFBrMC0wRkdTOVdYZW1XaXc0Ump4Rko5UFRIek9RLVB4Z2Y2OXJKWndZTllpV3g4Yks1WGpiNmxyMW1IMjJ0SWVGSTJyTHJtY3NZemRLaU0?oc=5",
+   "published_at": "2026-12-13T13:08:46+00:00",
+   "first_seen": "2026-12-13T18:45:11.547659+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Do ouro ao nióbio, Goiás registra R$ 27,2 bilhões em intenções de investimentos na mineração",
+   "link": "https://www.jornalopcao.com.br/reportagem-especial/do-ouro-ao-niobio-goias-registra-r-272-bilhoes-em-intencoes-de-investimentos-na-mineracao-904352/",
+   "published_at": "2026-12-13T00:00:07+00:00",
+   "first_seen": "2026-12-13T18:44:41.580250+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Jornal Opção",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "niobio",
+    "ouro"
+   ]
+  },
+  {
+   "title": "Goiás registra 4,5 mil pedidos de mineração e soma R$ 27,2 bilhões em investimentos declarados - Jornal Opção",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdnhObXA4XzlrQzBoN25ZLVdaZTRzdzZxUUl2ZklJRDAzR2ZvN2gzNXctSTdNRDVrcGpRdEs5RkRiaWVRalROOEM2S0cyMHNndk1XOEZCMm5EZkcxMGYtSFZfYnNYSlZlVGl2Z3I2Z1lRV0hQUU5CUXNrU3J2Z1g5WWtiUDBFZi11b2l1RDVLcXR5d2dha21EeU1JUzF3eVJ6WlJncVJDajZJTFU5LTRDTFRSY2pWQ09MWDhUXzlfM3YzdTVHRC1zN0ZSYV9iYmVFY3RSTF81NG5ZNW8yb0p3djJn?oc=5",
+   "published_at": "2026-12-13T00:00:00+00:00",
+   "first_seen": "2026-12-13T18:45:11.548392+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
   {
    "title": "PM desarticula maior estrutura de garimpo ilegal já identificada em Goiás, com área equivalente a 990 campos de futebol",
    "link": "https://diariodegoias.com.br/pm-desarticula-maior-estrutura-de-garimpo-ilegal-ja-identificada-em-goias-com-area-equivalente-a-990-campos-de-futebol/557121/",
@@ -2571,92 +2631,34 @@
    "escopo": "regional",
    "tema": "mineracao",
    "substancias": []
-  },
-  {
-   "title": "Da geração de empregos à violência contra a mulher: estudo mede o que muda nos municípios com a chegada da mineração estratégica",
-   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6abb39849d7e408c988922305f5ecdd2&url=https%3a%2f%2fwww.dm.com.br%2fdicas%2fda-geracao-de-empregos-a-violencia-contra-a-mulher-estudo-mede-o-que-muda-nos-municipios-com-a-chegada-da-mineracao-estrategica%2f&c=9037657213273103473&mkt=en-us",
-   "published_at": "2026-09-25T08:32:00+00:00",
-   "first_seen": "2026-09-29T04:07:33.080273+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · Bing · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "Mineradora identifica disprósio e térbio em projeto de terras raras em Goiás - boca.com.br",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOFNGTklHNl9nci1oWW0yeFNudTBpOFhVSnpkRFhrQUVwc1ZIcHB0NGlIak5DQzRIblpuSnZ4WU9ZOHRiM09SeGt4SEFCMXo4UGJYY002VDFDZi1HRzlFOG9obkotcndKcHk1M0JnRzl6MU5VZlQxZkJQVEJKNFBpZExYLWg?oc=5",
-   "published_at": "2026-09-24T20:46:57+00:00",
-   "first_seen": "2026-09-25T04:07:34.836315+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Rare Earths Americas identifica terras raras magnéticas em Goiás - CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR2VNREhCWGZqTU9HQ2xGa01DSC1RVGFsRExVUnVXSmxhZnZnTm9vN2N0Z3I0dEdXTC1JLWVrZ2FJY255WDZSZDEzRXRfMTFZRWl3T1hRS1hqSkEzVGFGUDVUeDVMdTlWR3BtWXcyRGxfcnh5WHJRS1l0OXFuVmhmSHB3Wncza3lzMi13blYwV29seWl6QWRDYzNOdV9oeHkyNEE?oc=5",
-   "published_at": "2026-09-24T19:47:22+00:00",
-   "first_seen": "2026-09-25T04:07:34.833665+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Terras raras e novos projetos: mineração de Goiás debate como destravar investimentos e ampliar produção - Foco Nacional",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeXBvZktXcU5oeGgzYUxKaEtMeG5BR0MyVmFEc0xmNEgyZlc0TVhPTXk4ajR5cWQ5S2huelF5cE5fTm9DLUY5YVplV19HU2g4eTNLck02VXg0Y0NrZXU0YzI2VUxDbnU4MUlvRmZ3dVBCRC0zZE5zNkVCN1AxbjlxRmlQWTA3T3Z5dEVPbg?oc=5",
-   "published_at": "2026-09-24T14:28:00+00:00",
-   "first_seen": "2026-09-25T04:07:34.832942+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
   }
  ],
  "tendencias": [],
- "total": 7859,
- "regionais": 1025,
- "setoriais": 7859,
- "regionais_setoriais": 1025,
+ "total": 7880,
+ "regionais": 1030,
+ "setoriais": 7880,
+ "regionais_setoriais": 1030,
  "fontes_vivas": 61,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2424,
-  "ouro": 1754,
-  "cobre": 818,
-  "litio": 559,
+  "terras_raras": 2435,
+  "ouro": 1757,
+  "cobre": 820,
+  "litio": 560,
   "niquel": 211,
   "uranio": 133,
-  "niobio": 58,
+  "niobio": 59,
   "fosfato": 52,
   "energia_eletrica": 10
  },
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 829,
-   "novas": 41,
-   "regionais": 37,
-   "setoriais": 829,
-   "regionais_setoriais": 37
+   "materias": 846,
+   "novas": 17,
+   "regionais": 41,
+   "setoriais": 846,
+   "regionais_setoriais": 41
   },
   {
    "mes": "2026-11",
@@ -2677,7 +2679,7 @@
   {
    "mes": "2026-09",
    "materias": 1205,
-   "novas": 1,
+   "novas": 0,
    "regionais": 43,
    "setoriais": 1205,
    "regionais_setoriais": 43
@@ -2692,11 +2694,11 @@
   },
   {
    "mes": "2026-07",
-   "materias": 114,
-   "novas": 0,
-   "regionais": 15,
-   "setoriais": 114,
-   "regionais_setoriais": 15
+   "materias": 115,
+   "novas": 1,
+   "regionais": 16,
+   "setoriais": 115,
+   "regionais_setoriais": 16
   },
   {
    "mes": "2026-06",
@@ -2740,22 +2742,22 @@
   },
   {
    "mes": "2026-01",
-   "materias": 33,
-   "novas": 0,
+   "materias": 34,
+   "novas": 1,
    "regionais": 1,
-   "setoriais": 33,
+   "setoriais": 34,
    "regionais_setoriais": 1
   },
   {
    "mes": "anteriores",
-   "materias": 973,
+   "materias": 975,
    "novas": 2,
    "regionais": 483,
-   "setoriais": 973,
+   "setoriais": 975,
    "regionais_setoriais": 483
   }
  ],
- "descartadas": 27566,
+ "descartadas": 27784,
  "veiculos": 56,
  "coleta_desde": "2026-09",
  "janela": "2026-01"
