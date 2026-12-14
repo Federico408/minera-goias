@@ -1,6 +1,6 @@
 {
  "mes": "2026-01",
- "materias": 34,
+ "materias": 35,
  "itens": [
   {
    "title": "Chinalco, Rio Tinto close to announcing purchase of Brazil’s CBA - Mining.com",
@@ -164,6 +164,21 @@
    "tema": "mineracao",
    "substancias": [
     "terras_raras"
+   ]
+  },
+  {
+   "title": "Striking workers disrupt access to Chile’s Escondida, Zaldivar copper mines - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFV5RVR1bjdOeXE3dXo1aUw3OWszSFJ0RVhqbWhObGRud0x1eGlia0pjZWJGSmxfMHJqWk8yMlN6d2E3d0VybFh1eGU3ZjFKN3owOXMwZXVOMVBwRU9VSGlBdE02VngybktBY0h6bVhxZVJIeTR2dlg4S2IzMjNjc081SU9ocTFmQVZxRlNFQjRhZmZERXE5QkNTNlVzeFhOMnVn?oc=5",
+   "published_at": "2026-01-23T08:00:00+00:00",
+   "first_seen": "2026-12-14T20:21:41.572425+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": [
+    "cobre"
    ]
   },
   {

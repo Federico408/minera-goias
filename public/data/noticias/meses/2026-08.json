@@ -1,6 +1,6 @@
 {
  "mes": "2026-08",
- "materias": 333,
+ "materias": 335,
  "itens": [
   {
    "title": "Lithium miners post big profits as battery storage demand surges",
@@ -2413,6 +2413,36 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRjctQUVmR0NWRnVYS0taVnpKdjBnd0pwTk5kc1pnN3o5WFQ2UXM5TVN3UHlYdDdmLUVsQ0p6ZThTSUdJbm85U1JnM2tpbGNUS3RCdWhUWmNIVlNUWHFmNldlMl9DTm9rRHMxZWFhamtseVNKcmJIYjFqVDFXZGl2eDJhYw?oc=5",
    "published_at": "2026-08-24T07:00:00+00:00",
    "first_seen": "2026-11-16T12:22:50.084289+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Mara Rosa e Serra Verde",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "EUA negociam compra de mineradora de terras raras em Goiás - O Antagonista",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXhZend4TDZ2YVlFU3VnRFlfWTFPNWo2T2UtMFI2QURpQ29UZnZYMUVIUXJ2b2ktRHY3VkRSS1JCME04RFdFYm10MjhRV2JvZ2hnTnVSX1NBbnhGUjBSQ0lFTHJkcm94NklaS1MyZzYxa2UxZk9nbTJZLXdIVFQ1ZHA4alBNNUJJanpxV3dUX2ZQMkZnTXJfdDJNV1g?oc=5",
+   "published_at": "2026-08-24T07:00:00+00:00",
+   "first_seen": "2026-12-14T20:21:35.611226+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "EUA põem mais R$ 1,2 bi e compra de mineradora brasileira de terras raras avança - ICL Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vd0NQWHMwOUVGTmVfTFB0WmRUcWJvVGNlNXlwUEFMWHRsb0M0enZjT0dxWldmRndHM09WaFRNS2VpXzlYVFU3X2JkM1M2QnFQWDVqWEJ3bDhvNkdHQmR2amVWbDFyc1E?oc=5",
+   "published_at": "2026-08-24T07:00:00+00:00",
+   "first_seen": "2026-12-14T20:21:37.253815+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,

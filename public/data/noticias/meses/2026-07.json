@@ -1,6 +1,6 @@
 {
  "mes": "2026-07",
- "materias": 115,
+ "materias": 116,
  "itens": [
   {
    "title": "ANM aprova novas alterações ao regime de Permissão de Lavra Garimpeira - demarest.com.br",
@@ -1039,6 +1039,19 @@
    "substancias": [
     "terras_raras"
    ]
+  },
+  {
+   "title": "Estado define primeiros critérios para áreas especiais de mineração em Goiás - GYN Noticias",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVVVnRDZnN2VFNVJzWTBwWk5mSGFKSnIzVWFDQmxlSHJlVU5ETlh5RHhOWFdPZHRNeTI5MUE2M3N2eld4N3VCNGhpakFNUnNQQ3hKVm43NTktcjFsS3RvVGhsVlZjTTJUNl9TQ3VsQ0R4R3YwMkRYQ2YzSUkxVVVsQnlsTGFNR3ZVSmpieE9KVFoxVTJEdTlDU2xMMjBnRENaWnBCcnhUbGh6R3pnc2U3REJnUm9LLS1FYmc?oc=5",
+   "published_at": "2026-07-15T07:00:00+00:00",
+   "first_seen": "2026-12-14T20:21:35.610649+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
   },
   {
    "title": "ANM notifica Vale S.A. para pagar, parcelar ou recorrer de dívida de R$ 136 milhões em CFEM - atlaspublico.com.br",

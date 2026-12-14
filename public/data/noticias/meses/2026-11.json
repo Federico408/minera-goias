@@ -1,6 +1,6 @@
 {
  "mes": "2026-11",
- "materias": 1995,
+ "materias": 1996,
  "itens": [
   {
    "title": "From moving rocks to moving ions: Axel REE’s bid to reshape rare earths mining in Brazil - Proactive financial news",
@@ -10870,6 +10870,21 @@
    "setorial": 1,
    "fonte": "Mining Technology",
    "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "OURO | Resouro prepara lavra-teste de ouro no projeto Novo Mundo, em Mato Grosso - Brasil Mineral",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOME5iZWFBSW00cDNYRmFBMVRKVzM2alpmWWJaaDNGMHJ5alFRem1rQTAyZ1J2cGdtMXNKdEpFY0FLb2F4UnlqR1pncFN2aGtQSElfM1YtbUpzUklZR2xLdXBTUUlqYjQ4eGV2bUgxQ0sydVhiektkZmJqbThIdmQwRThvWXlENXhSUUZPVWpZZkZINGtwU2Z1dFA5Zi13c3czZTdUNFlnVGtDd04tazVn?oc=5",
+   "published_at": "2026-11-19T08:00:00+00:00",
+   "first_seen": "2026-12-14T20:21:40.140192+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · ANM, lavra e outorga",
+   "escopo": "nacional",
    "tema": "mineracao",
    "substancias": [
     "ouro"
