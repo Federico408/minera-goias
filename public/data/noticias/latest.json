@@ -23,9 +23,50 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-14T20:21:42.875289+00:00",
+ "atualizado_em": "2026-12-15T23:59:32.448539+00:00",
  "ultima_execucao": "partial",
  "itens": [
+  {
+   "title": "TRF1 suspende pesquisas de mineração em território Kalunga e obriga consulta prévia à comunidade em Goiás",
+   "link": "https://www.jornalopcao.com.br/goias/trf1-suspende-pesquisas-de-mineracao-em-territorio-kalunga-e-obriga-consulta-previa-a-comunidade-em-goias-905412/",
+   "published_at": "2026-12-15T19:50:21+00:00",
+   "first_seen": "2026-12-15T23:59:02.273064+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Jornal Opção",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": []
+  },
+  {
+   "title": "TRF1 suspende pesquisas de mineração em território Kalunga e obriga consulta prévia à comunidade em Goiás - Jornal Opção",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTVFROE1vS3F5NlQ5SXBHTldZSE5IbkJmSHRfRnZNVVE2M3ZfYVlIZkxBMTRkZlpWTXJkOWRQVDlrZGotYVpLTHZzMWpoaV9lVlh6Sm5jemRBbk9IeW9OME9YYnVJSzNXcXlhZGdTMDhrVFltMkFhU3N1RVo4RDh0bld5UHZ5d0RBYlMyNWxINER0S1E5dkE5OFRLV0xtbTBvSkVJMjF5b3cwVGM4S1FzUVBpZURsempTTW12WUpzLUROdFRIODhKSEoxSHRtMWxmZUd3RVU2dGFlbjA3YUlGNjlLNUY?oc=5",
+   "published_at": "2026-12-15T19:50:00+00:00",
+   "first_seen": "2026-12-15T23:59:24.905586+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Terras raras em Goiás recebem projeto de R$ 4,17 bilhões que promete 2 mil empregos e mira mercado de carros elétricos - Cidades e Minerais",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdkFuaV81Q1FZdjdIUVVjWk5sVmFlM19KeWZXekxzUV9tdkJZT0VvOGJYNE9na0xGaVdVd243d20tVVgwb2Vsa28tWDdDQnM4LTdKTkxkTGZkM3ZrbVhOb3RPSEZhM2c3bEpVYzg5aHdGd2dRTEFTRVcta0dVb3BDY0FvNXpVMUZNQlRfNXFjcnB2LWFmSXUtSmZKRjMwNktLemlCdQ?oc=5",
+   "published_at": "2026-12-14T18:56:00+00:00",
+   "first_seen": "2026-12-15T23:59:24.907388+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
   {
    "title": "Projeto bilionário de mineração de terras raras deve impulsionar economia de Goiás - CBN Goiânia",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaFFSclNhSW9NOThIRnBBZlowQ2t0NWF2RmNsTkEzM3JjTFZ4MnBQZUxkdWozTmNuZlB6NWdWTGtBVEJNbEp3a0JrNy12Z2dId0lrOVdkVG03a3FWMnI2YWtGZXBhOEFzQ1pFRy1RRWw4MEpZamttWVp1SVdwdzQyTldJS1ZRNW5iTzdGeXJZQm1oZWR4SFR1LXAxbG1SYVVHWVl6NDRqOUlkOXUyMXNnb3ZueVp3VEpQVm5BV1FZTnI1U3l3ejUwdlhJMzBaOVgwbUhubHpzYXdrWHdmTExLMFlBc3JiTzQ?oc=5",
@@ -87,6 +128,21 @@
    ]
   },
   {
+   "title": "Aura Minerals mira 80 mil onças em Serra Grande, mina que ainda carrega passivos com a Justiça e o Estado",
+   "link": "https://minerabrasil.com.br/aura-minerals-mira-80-mil-oncas-em-serra-grande-mina-que-ainda-carrega-passivos-com-a-justica-e-o-estado/2026/12/14/",
+   "published_at": "2026-12-14T13:25:30+00:00",
+   "first_seen": "2026-12-15T23:58:52.340205+00:00",
+   "regional": 1,
+   "regiao_termo": "crixas",
+   "setorial": 1,
+   "fonte": "Minera Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
    "title": "Mineradora prevê investir R$ 4,17 bilhões em terras raras no Nordeste de Goiás - POSITIVA FM",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObk0weTJUWFNJVkJjVi05S3ZVRUhfVWVobGp2TkNKdzdlZVI2dlNmRnNyMnY2eThsdVREdTZ6cXJPdGdnX2xIZzBZeGpLdFd1bFhGZy1lUWt3ZlBDQXlfSVVESnBJZDB1TXMxMWVTUnU4Q1liZWY1dm1nTDZ2NzJwSDN6QW03SVlTeUtRMmZpQkJwSGlmdkFFaG1KWmJyYTIzcVU1d3JLYkF1ZDRNZ1RvV0N1dDlVMjk5?oc=5",
    "published_at": "2026-12-14T12:47:00+00:00",
@@ -126,6 +182,21 @@
    "setorial": 1,
    "fonte": "Busca · terras raras",
    "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Mineradora prevê investir R$ 4,17 bilhões em projeto de terras raras em Goiás; veja onde - Mais Goiás",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbm0zSnFPZS1xOHZ0eUZHMXZ6bWJBOGFpN2JiSl9HdnBmNkI3ZnVKQUpZdGVNYy12NWExS05LZlJHM2h5bGdNTUc1akl2VVdVdTZnYnhwODQyS3IxODRzQXpxenRKVnNtOVRxN3drRlNocTEzT3F1cWxGNDIwNXBTR2pxU0tuOHNqQmdoWkcxMUdVOU9IcFdTSVNEYU9ia0ZBRG4yckJ6eE5GSEZaUnc?oc=5",
+   "published_at": "2026-12-13T20:51:14+00:00",
+   "first_seen": "2026-12-15T23:59:24.906656+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
    "tema": "mineracao",
    "substancias": [
     "terras_raras"
@@ -1291,6 +1362,21 @@
    "tema": "mineracao",
    "substancias": [
     "terras_raras"
+   ]
+  },
+  {
+   "title": "Por que a Europa quer garantias para a venda de duas operações de níquel em Goiás - Business Moment",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNckFGTW9kNVFaRjJCZ1VfcklMeEhFU1g5Q3FnRmpxUmNLdjdXT2dOVHdvN1RWeXNVb1UwUlBiWUhmQjlDXzFyOXpjYUYweFFZcnI0OFNvZ3NhNTdHZEhVMjluWHdfRFkwbmM2Q3dERVRjcldyRDJxRzM1ZlVRLWQzcU1McWRzSkZJNFHSAZIBQVVfeXFMT3pHQWs3VldPc0RzdElfNVY3akJ6a0tVVWgtWFduVkR3VnJRcnpVNXc0LXJ5U0FrSUxVN1Y0S1A4QnlHdHZMSXkzc0ZVanBHXzhBTkszcWhHT0VsWFg2WFp2bE5jczVfWHlhUlp3MXNzMHc3bUZCTExLNlVPRTl5YTNXLTN0Nmc1VFdlcURvcFFzTHc?oc=5",
+   "published_at": "2026-11-23T08:00:00+00:00",
+   "first_seen": "2026-12-15T23:59:25.291817+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · níquel e nióbio em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "niquel"
    ]
   },
   {
@@ -2550,110 +2636,22 @@
    "substancias": [
     "terras_raras"
    ]
-  },
-  {
-   "title": "EMPREGOS – Lundin Mining Brasil abre vagas técnicas e operacionais para a Mina Chapada em Alto Horizonte - Excelência Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaDA4M3hwZVVCUExFQmdTWEpWbHVDSHJreGxLZS1uWF9fVUZkRzY2NktBQVNBSXZXT3oyR214cUxrVjhLdDh1eW44YnVHLWIyTnk5QnNlaXpfV2IyckxhU0RPeU1GQk9KeHhIWElHWThoRnNFM3ZpYWFMT0pYaHJPaktxWmxjeENGcnUyUV82czZrWDFmbkQ3VEN4emJ6X2tTbzhqd1VkbWx6cldlcU0yS3hoQV9OT0ZVTzVIbEJtV21vRE1CZjhpODMxY24yRXBjQ1Z0RUZWdmpEWVJNaU1qT3pR?oc=5",
-   "published_at": "2026-10-16T03:01:09+00:00",
-   "first_seen": "2026-10-16T08:42:04.000845+00:00",
-   "regional": 1,
-   "regiao_termo": "alto horizonte",
-   "setorial": 1,
-   "fonte": "Busca · Niquelândia, Barro Alto e Alto Horizonte",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "Deputada quer Iporá debatendo os efeitos das terras raras - Oeste Goiano",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT2ZpTllmME1EWXJsQ2NxZ2xJUFVNRGhfMjRxOTA0WW1WNVVCQjd0aE1EaHdCMzdrM253MDVieTEyeXNKTmdGbkI3VUtLN2xEektjajdQSUhERHl3ekY4ZWptcGFrcVRwb3lBVzFRNTAtNVc5ZThvVWZHOEhHc3lQUmJrM29fbzVCR1YwTUFjRkM3RFBRd05wQm93?oc=5",
-   "published_at": "2026-10-14T09:13:00+00:00",
-   "first_seen": "2026-10-15T08:46:27.422794+00:00",
-   "regional": 1,
-   "regiao_termo": "goiano",
-   "setorial": 1,
-   "fonte": "Busca · terras raras",
-   "escopo": "nacional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Goiás concentra projetos bilionários de terras raras e se torna peça-chave na disputa de empresas estrangeiras por minerais",
-   "link": "https://www.jornalopcao.com.br/ultimas-noticias/goias-concentra-projetos-bilionarios-de-terras-raras-e-se-torna-peca-chave-na-disputa-de-empresas-estrangeiras-por-minerais-878077/",
-   "published_at": "2026-10-11T14:40:17+00:00",
-   "first_seen": "2026-10-12T11:34:28.119443+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Jornal Opção",
-   "escopo": "regional",
-   "tema": "geral",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Goiás concentra projetos bilionários de terras raras e se torna peça-chave na disputa de empresas estrangeiras por minerais - Jornal Opção",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMlNFQkJRalozRkhvZml0dW9YRlQyTlREMDgtLWlXaDRUTkZXWHRnQ2tkczJrWE5xQThGWGdPTGxmWkJfSjMyOWpUTDVHVk5nVWItYXlXRmoyUDJCR2ZqYmw4Z1daQXBZMjFOcVotVWJzWG9Nd0JBeS1BOU9wZUFjUFFWODltajNoeFhhaVJob2N1QXJPTkp5ZnNRZGJLZEhmOU42QjQ5S29QTEREdE8zRWhrOVZ1NWd4RjRueFduMW0xVTBxcEt4bWMwdXRyQUhQMTVfTTRXZlhoM0JBTjZ0SGpHamloS2lndkRCbFpSQlVXbkdIb2FFZXc4V2RQQlEzVXFtSHo5REtvV2M?oc=5",
-   "published_at": "2026-10-11T14:40:00+00:00",
-   "first_seen": "2026-10-12T11:35:09.146233+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · terras raras",
-   "escopo": "nacional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "“Cobre do meu pai” chega a Goiânia e Luziânia com apresentações gratuitas",
-   "link": "https://www.jornalopcao.com.br/ultimas-noticias/cobre-do-meu-pai-chega-a-goiania-e-luziania-com-apresentacoes-gratuitas-876396/",
-   "published_at": "2026-10-06T21:38:46+00:00",
-   "first_seen": "2026-10-07T04:08:21.556647+00:00",
-   "regional": 1,
-   "regiao_termo": "goiania",
-   "setorial": 1,
-   "fonte": "Jornal Opção",
-   "escopo": "regional",
-   "tema": "geral",
-   "substancias": [
-    "cobre"
-   ]
-  },
-  {
-   "title": "Pilar Gold projeta receita de US$ 180 milhões a partir de 2027",
-   "link": "https://revistamineracao.com.br/2026/10/06/pilar-gold-projeta-receita-de-us-180-milhoes-a-partir-de-2027/",
-   "published_at": "2026-10-06T16:57:21+00:00",
-   "first_seen": "2026-10-07T04:08:05.461307+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Revista Mineração",
-   "escopo": "setorial",
-   "tema": "mineracao",
-   "substancias": [
-    "ouro"
-   ]
   }
  ],
  "tendencias": [],
- "total": 7980,
- "regionais": 1045,
- "setoriais": 7980,
- "regionais_setoriais": 1045,
- "fontes_vivas": 58,
+ "total": 8104,
+ "regionais": 1058,
+ "setoriais": 8104,
+ "regionais_setoriais": 1058,
+ "fontes_vivas": 62,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2467,
-  "ouro": 1784,
-  "cobre": 832,
-  "litio": 563,
-  "niquel": 214,
-  "uranio": 134,
+  "terras_raras": 2505,
+  "ouro": 1818,
+  "cobre": 846,
+  "litio": 566,
+  "niquel": 216,
+  "uranio": 135,
   "niobio": 60,
   "fosfato": 53,
   "energia_eletrica": 10
@@ -2661,26 +2659,26 @@
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 932,
-   "novas": 86,
-   "regionais": 48,
-   "setoriais": 932,
-   "regionais_setoriais": 48
+   "materias": 1040,
+   "novas": 108,
+   "regionais": 53,
+   "setoriais": 1040,
+   "regionais_setoriais": 53
   },
   {
    "mes": "2026-11",
-   "materias": 1996,
-   "novas": 1,
-   "regionais": 102,
-   "setoriais": 1996,
-   "regionais_setoriais": 102
+   "materias": 2001,
+   "novas": 5,
+   "regionais": 103,
+   "setoriais": 2001,
+   "regionais_setoriais": 103
   },
   {
    "mes": "2026-10",
-   "materias": 1770,
-   "novas": 0,
+   "materias": 1771,
+   "novas": 1,
    "regionais": 34,
-   "setoriais": 1770,
+   "setoriais": 1771,
    "regionais_setoriais": 34
   },
   {
@@ -2694,7 +2692,7 @@
   {
    "mes": "2026-08",
    "materias": 335,
-   "novas": 2,
+   "novas": 0,
    "regionais": 81,
    "setoriais": 335,
    "regionais_setoriais": 81
@@ -2702,7 +2700,7 @@
   {
    "mes": "2026-07",
    "materias": 116,
-   "novas": 1,
+   "novas": 0,
    "regionais": 17,
    "setoriais": 116,
    "regionais_setoriais": 17
@@ -2717,18 +2715,18 @@
   },
   {
    "mes": "2026-05",
-   "materias": 222,
+   "materias": 224,
    "novas": 2,
-   "regionais": 135,
-   "setoriais": 222,
-   "regionais_setoriais": 135
+   "regionais": 137,
+   "setoriais": 224,
+   "regionais_setoriais": 137
   },
   {
    "mes": "2026-04",
-   "materias": 184,
+   "materias": 185,
    "novas": 1,
    "regionais": 55,
-   "setoriais": 184,
+   "setoriais": 185,
    "regionais_setoriais": 55
   },
   {
@@ -2750,21 +2748,21 @@
   {
    "mes": "2026-01",
    "materias": 35,
-   "novas": 1,
+   "novas": 0,
    "regionais": 1,
    "setoriais": 35,
    "regionais_setoriais": 1
   },
   {
    "mes": "anteriores",
-   "materias": 981,
-   "novas": 6,
-   "regionais": 487,
-   "setoriais": 981,
-   "regionais_setoriais": 487
+   "materias": 988,
+   "novas": 7,
+   "regionais": 492,
+   "setoriais": 988,
+   "regionais_setoriais": 492
   }
  ],
- "descartadas": 28092,
+ "descartadas": 28488,
  "veiculos": 56,
  "coleta_desde": "2026-09",
  "janela": "2026-01"
