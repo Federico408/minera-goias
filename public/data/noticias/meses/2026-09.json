@@ -1,6 +1,6 @@
 {
  "mes": "2026-09",
- "materias": 1205,
+ "materias": 1206,
  "itens": [
   {
    "title": "Copper system larger than previously thought a welcome surprise for AZ9",
@@ -15342,6 +15342,19 @@
    "substancias": [
     "niquel"
    ]
+  },
+  {
+   "title": "Congo extends state control over mining with bid to lock down geological data - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY0JUYWhmYklTNjhZWTNwZHF2cFhnYllnOGFYSkh0a2ZJX1BoLWdxVFlGS1VWSDVaZ3VhdG9tRUVVZG9BRWdTcTVVU1M5eWgtenhjU2dXb2o1U0tlalFxVGZ1cnBsTUlhZklSSUhXbmZZTGZoUHY5Nnc2MzNjaEo0Z1ZmVVVWeTJNdDBxOTBpWEZaOXZXaUlOcll4WUFjRUlpU3UxTTFHT0g?oc=5",
+   "published_at": "2026-09-08T07:00:00+00:00",
+   "first_seen": "2026-12-16T15:03:45.108663+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": []
   },
   {
    "title": "Brazil’s bigger role in critical minerals: policy and project signals for engineers - Geomechanics.io",

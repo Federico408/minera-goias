@@ -23,9 +23,37 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-15T23:59:32.448539+00:00",
+ "atualizado_em": "2026-12-16T15:03:46.591057+00:00",
  "ultima_execucao": "partial",
  "itens": [
+  {
+   "title": "A 11ª Turma do Tribunal Regional Federal da 1ª Região (TRF1) determinou que a Agência Nacional de Mineração (ANM) suspenda os pedidos de pesquisa e lavra mineral no território quilombola Kalunga, em Goiás, até que a comunidade seja consultada d - Instagram",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43cU1aaTlubnVMNFBscnpHWjV3ZWVFSGk0MUthSU8yQTd4aEdlVnpGeVhQcVdOdzJ5U2JWUUgyMGRXS1RzNmlINDd2amdsQldwR1E?oc=5",
+   "published_at": "2026-12-16T14:00:42+00:00",
+   "first_seen": "2026-12-16T15:03:39.002669+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "published_at": "2026-12-16T05:32:50+00:00",
+   "first_seen": "2026-12-16T15:02:20.075653+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "G1 Goiás",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "ouro"
+   ]
+  },
   {
    "title": "TRF1 suspende pesquisas de mineração em território Kalunga e obriga consulta prévia à comunidade em Goiás",
    "link": "https://www.jornalopcao.com.br/goias/trf1-suspende-pesquisas-de-mineracao-em-territorio-kalunga-e-obriga-consulta-previa-a-comunidade-em-goias-905412/",
@@ -2606,52 +2634,22 @@
    "substancias": [
     "terras_raras"
    ]
-  },
-  {
-   "title": "Tarifa zero nos ônibus pode reduzir inflação em 0,25 ponto, mas arrecadação atual já não cobre custos, diz ANTP",
-   "link": "https://g1.globo.com/economia/noticia/2026/10/16/tarifa-zero-nos-onibus-aos-fins-de-semana-pode-reduzir-inflacao-em-025-ponto-percentual-diz-economista.ghtml",
-   "published_at": "2026-10-16T15:30:33+00:00",
-   "first_seen": "2026-10-17T08:12:24.371568+00:00",
-   "regional": 1,
-   "regiao_termo": "goiania",
-   "setorial": 1,
-   "fonte": "G1 Economia",
-   "escopo": "nacional",
-   "tema": "geral",
-   "substancias": [
-    "cobre"
-   ]
-  },
-  {
-   "title": "Revelando cita mina de Goiás em debate sobre terras raras e interesse suspeito dos EUA - Tribuna do Planalto",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUMwZFQzVW5WRzFGRmVERENmUTBEd2F4WXRBTFg2SEtpM0tsSFhhYVRwRGhlS2luakdIZXAwUTU1emtjbjNQMVB1WlhGb0ZSQUNCTy1MVGdSa1BVX1JTdUJQUk42TUhfNTZtRmNhQzlDbXZLNERnZ1QwSWVDQ0FYNnZieThqeUtZU25NZzVzQ2N6NHI4N2FxU2xkMzVwdHFMNEZ2S0s0dFNtUURYSjdCcF8zOVdUN3RrMWhZZA?oc=5",
-   "published_at": "2026-10-16T13:06:00+00:00",
-   "first_seen": "2026-10-17T08:12:42.805886+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · Mara Rosa e Serra Verde",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
   }
  ],
  "tendencias": [],
- "total": 8104,
- "regionais": 1058,
- "setoriais": 8104,
- "regionais_setoriais": 1058,
- "fontes_vivas": 62,
+ "total": 8167,
+ "regionais": 1066,
+ "setoriais": 8167,
+ "regionais_setoriais": 1066,
+ "fontes_vivas": 57,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2505,
-  "ouro": 1818,
-  "cobre": 846,
-  "litio": 566,
-  "niquel": 216,
-  "uranio": 135,
+  "terras_raras": 2522,
+  "ouro": 1837,
+  "cobre": 854,
+  "litio": 569,
+  "niquel": 217,
+  "uranio": 136,
   "niobio": 60,
   "fosfato": 53,
   "energia_eletrica": 10
@@ -2659,34 +2657,34 @@
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 1040,
-   "novas": 108,
-   "regionais": 53,
-   "setoriais": 1040,
-   "regionais_setoriais": 53
+   "materias": 1090,
+   "novas": 50,
+   "regionais": 55,
+   "setoriais": 1090,
+   "regionais_setoriais": 55
   },
   {
    "mes": "2026-11",
-   "materias": 2001,
-   "novas": 5,
+   "materias": 2004,
+   "novas": 3,
    "regionais": 103,
-   "setoriais": 2001,
+   "setoriais": 2004,
    "regionais_setoriais": 103
   },
   {
    "mes": "2026-10",
    "materias": 1771,
-   "novas": 1,
+   "novas": 0,
    "regionais": 34,
    "setoriais": 1771,
    "regionais_setoriais": 34
   },
   {
    "mes": "2026-09",
-   "materias": 1205,
-   "novas": 0,
+   "materias": 1206,
+   "novas": 1,
    "regionais": 43,
-   "setoriais": 1205,
+   "setoriais": 1206,
    "regionais_setoriais": 43
   },
   {
@@ -2715,18 +2713,18 @@
   },
   {
    "mes": "2026-05",
-   "materias": 224,
+   "materias": 226,
    "novas": 2,
-   "regionais": 137,
-   "setoriais": 224,
-   "regionais_setoriais": 137
+   "regionais": 139,
+   "setoriais": 226,
+   "regionais_setoriais": 139
   },
   {
    "mes": "2026-04",
-   "materias": 185,
+   "materias": 186,
    "novas": 1,
    "regionais": 55,
-   "setoriais": 185,
+   "setoriais": 186,
    "regionais_setoriais": 55
   },
   {
@@ -2755,14 +2753,14 @@
   },
   {
    "mes": "anteriores",
-   "materias": 988,
-   "novas": 7,
-   "regionais": 492,
-   "setoriais": 988,
-   "regionais_setoriais": 492
+   "materias": 994,
+   "novas": 6,
+   "regionais": 496,
+   "setoriais": 994,
+   "regionais_setoriais": 496
   }
  ],
- "descartadas": 28488,
+ "descartadas": 28842,
  "veiculos": 56,
  "coleta_desde": "2026-09",
  "janela": "2026-01"
