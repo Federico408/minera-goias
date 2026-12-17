@@ -23,9 +23,67 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-16T15:03:46.591057+00:00",
+ "atualizado_em": "2026-12-17T10:44:44.477298+00:00",
  "ultima_execucao": "partial",
  "itens": [
+  {
+   "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "published_at": "2026-12-17T05:33:25+00:00",
+   "first_seen": "2026-12-17T10:44:04.844548+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "G1 Goiás",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "IF Goiano - GO abre processo seletivo para professores de Mineração e Química no campus Catalão - PCI Concursos",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU3JUUm1XVFhIVU0xcS1HMHZUSEFYdWpLd0UyQUFDSGFELUJ0WVZKSE5yVGVpNElWVndvVWV6RXNRU216ZnpDNU5UalUwY3NyNlQ0QXNhODBFM2RBMzB3Z1BUbWFFS1d0LU9ySE1yMERsTHhxNUliM2NuSzJXTFRJMFU5bFFWak5sQW81RnhycHNEVmR4Y0RTVmdGSlk5eTk5bUstU3FUNE1NY0RpcDEzQ2VTV0RpRVdrOURLZlNvcjE3Y2ZxY3k0V0N4VVdra1U?oc=5",
+   "published_at": "2026-12-17T00:48:23+00:00",
+   "first_seen": "2026-12-17T10:44:37.646739+00:00",
+   "regional": 1,
+   "regiao_termo": "goiano",
+   "setorial": 1,
+   "fonte": "Busca · Catalão e Ouvidor",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Terras raras: mineradora que prevê investir R$ 4 bilhões em nova planta é autuada por irregularidades em pesquisa em Goiás - G1",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWGpiM1J3TEJQbG1zREx3Yy1MOVVzT3NBRER1dmo2UG92XzJUbG5raW1YZHpQWHZYX3A0VklHZ0FmbnFTeXRadUZvRURkekxtSVhEYW4xUFQwblJyYlIwVzdwSTRBY3NaMDAyZUZZazBkOVotdkJ4MUtJLU1Tb2RFaEQxM25vcERvbXNLR2w0MlZqdmpNYmdTVm9sVEd5eHZfWGFRTXYtanhyNDAzSl9yb01CNE1xTGZWcERqLUg0ZEx1d0g5X2lNbG4ydF9NNzhRSFByUUpmLWhROW5QeHV2aGlqQkYydE1tXzlLMUhMbi1BOEh0Y3BHandTZ1liNDZUVlEzOVZ30gGUAkFVX3lxTE94TmFEd1lWMW05VW9GUFVXRjdlcEhCNHIyRUFhbDNTbmMyakN5bDlBczM0RlVsOVYyZkhyVmFrVzBBUVpDOWJqNXFFZjdyZ0tJc2tXbmNQMHFwdDE1MC1yYzVELW9kVXR6VjJVa1BxWEkwTHhQZk5HdzJpa3gxUllONTNWRGxFbzVvZ2kyOGdWamRWNFN6MTUxYlJ1VWpWdm9CTXhLSlNKNktoTnczb0tuaEtDZDhOczBYZnVlQVVSVE5QTDJ5dHg1akM4d0FuWWZ6QjRrZGJ1ME1NcXZ3NHhFeFlwdTJCM050bVh0bVA1dzVJRl8zM1ljbEtoc0FRY0Z3UGNCYmlBdXpTWlE4REs4ZWlfaQ?oc=5",
+   "published_at": "2026-12-16T22:57:35+00:00",
+   "first_seen": "2026-12-17T10:44:36.080141+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Projeto de terras raras em Goiás, da Aclara, prevê investimento de R$ 4 bi",
+   "link": "https://revistaminerios.com.br/terras-raras-projeto-aclara-goias/",
+   "published_at": "2026-12-16T14:12:15+00:00",
+   "first_seen": "2026-12-17T10:43:55.506111+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Revista Minérios",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
   {
    "title": "A 11ª Turma do Tribunal Regional Federal da 1ª Região (TRF1) determinou que a Agência Nacional de Mineração (ANM) suspenda os pedidos de pesquisa e lavra mineral no território quilombola Kalunga, em Goiás, até que a comunidade seja consultada d - Instagram",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43cU1aaTlubnVMNFBscnpHWjV3ZWVFSGk0MUthSU8yQTd4aEdlVnpGeVhQcVdOdzJ5U2JWUUgyMGRXS1RzNmlINDd2amdsQldwR1E?oc=5",
@@ -847,6 +905,21 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1559f344024a37933cbc18db709279&url=https%3a%2f%2fg1.globo.com%2fgo%2fgoias%2fnoticia%2f2026%2f11%2f30%2fterras-raras-stf-rejeita-acao-contra-a-venda-de-mineradora-de-goias-a-empresa-dos-estados-unidos.ghtml&c=16277239194215121457&mkt=en-us",
    "published_at": "2026-11-30T13:56:00+00:00",
    "first_seen": "2026-12-06T12:49:56.143452+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Terras raras: STF mantém venda de mineradora de Goiás a empresa dos Estados Unidos",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23bd1635b542f8ac6e549db93ae95d&url=https%3a%2f%2fg1.globo.com%2fgo%2fgoias%2fnoticia%2f2026%2f11%2f30%2fterras-raras-stf-rejeita-acao-contra-a-venda-de-mineradora-de-goias-a-empresa-dos-estados-unidos.ghtml&c=16277239194215121457&mkt=en-us",
+   "published_at": "2026-11-30T13:56:00+00:00",
+   "first_seen": "2026-12-17T10:44:38.940629+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,
@@ -2565,111 +2638,42 @@
    "escopo": "regional",
    "tema": "mineracao",
    "substancias": []
-  },
-  {
-   "title": "Goiás vai escolher seis representantes da sociedade civil para debater mineração - GYN Noticias",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNXJ5bVREaVJkOXpGLUZiUGZULWpOLWFFTjBWRDJvbE5RR2lQMDQ5Qi16dzJLM0E4ZXBOSUgtdFNSZV9TYi1nc2NiMVhHNk41T052RjJpbjk4SlpEajU2OVdXdk5xQkFheTd4OEZhVlgtcHJQVTBzanI3amZ3T1JDYjZjY1FjQnZzS2x6NnY5TE4wUkpKZFhRVFBZbVc3OHJEMUV3VkxQRXFFS0tPVjUtLVJkSDRwYW5vaW9pVmxoeDlIQQ?oc=5",
-   "published_at": "2026-10-22T19:36:00+00:00",
-   "first_seen": "2026-10-25T08:53:56.360000+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "Mina de ouro que já produziu 257 mil onças em Goiás pode voltar com operação subterrânea - CPG Click Petróleo e Gás",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMW4wV21Cbl9rRTZ3MWM0NE5TcWxEQTFETHdvXzNwSWloMHBmWjR2N20yVVF0dE1PZ2s2UmUyVGl5Z0hVQm1ud2cwdnVjZGxZdXFlNUpvcHItdlRHaHh3bWhWdzlLTFpSc2lyRDdHUngyWThvWUJtYnBTOE5GZ0M5bkpDd1hIbmd2dHBiSE1fNWg0LTNaUWhHN0tNdGJrVHZFcnZGX3JJVXRYM1NySE9aV0w3Q3d6NFR6ajNwUDBIZlJ2TWNONDFB?oc=5",
-   "published_at": "2026-10-22T17:24:00+00:00",
-   "first_seen": "2026-10-23T09:00:44.351595+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "ouro"
-   ]
-  },
-  {
-   "title": "Goiás busca investimentos chineses em centro automotivo, mineração e hotel-cápsula para o Moto GP - A Redação",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSXVaZkp6UTBLYVppNDhCVzRBcDJiWEZPY3kxR1NOcktCcUFMUkw3Snotb3l4SGNWNTFuUmdCaE4teG9QWi1FeVQ1T1gwU1Q2aERSbV9uUDB2UEtQMFBtOGRkeUNIaTg5OG1hZ3JFWTVXU2xTUFk5ZHh0b2kwVlZRbVBPTU5fbjZhaFI0LVBmanpPUkQzQkVPc0dqR0h1SXVwQUZVWFZrWXFCanBRb2Eyb2R5RWdHN0RkbUc2TF93?oc=5",
-   "published_at": "2026-10-21T18:03:08+00:00",
-   "first_seen": "2026-10-22T09:06:50.419133+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "Metabase defende direitos dos trabalhadores e transição energética justa em seminário da mineração - Zap Catalão",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTHRtc2RjZldRdnE2dnJoZ2txTzVMU1lEX0kxaHhqQUVkZXZDUnB5cVpZNW84aFF5djJfV1NQQk16SGE0NUgzWllPVmd3eDBmOFVwcmY2VkxqejdwT1dTbWJGZEIzZHVCS1ZhZzNqSlJDM0x0TDhyVi0wTGtDajJHanRjTW5kc014MEVkdFNrY3RkV1d2OFd3U3NTWTBWLVVjNHBUSUN3ZHBod3NBUUF4QlIxdnJnMEZZUkNocHRRV2dzNW8?oc=5",
-   "published_at": "2026-10-19T19:48:20+00:00",
-   "first_seen": "2026-10-20T09:04:16.770000+00:00",
-   "regional": 1,
-   "regiao_termo": "catalao",
-   "setorial": 1,
-   "fonte": "Busca · Catalão e Ouvidor",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "Trump destinou US$ 750 milhões a terras raras em Goiás enquanto Flávio defendia fornecimento aos EUA - Revista Fórum",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zbU5oWXE2dGxUYTdsSWRxbUREbHZQSm5SM1JFMDNKZllRZGE3b0txNW93czBGUHgzQm1kY0F1NHBjdmlZaTllZDVUMDJRS2FhLVJucURvTGpuWTZnSXN4djhfTEdxQ2llbmp6SFMxbEk?oc=5",
-   "published_at": "2026-10-16T16:28:10+00:00",
-   "first_seen": "2026-10-17T08:12:42.805027+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · Mara Rosa e Serra Verde",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
   }
  ],
  "tendencias": [],
- "total": 8167,
- "regionais": 1066,
- "setoriais": 8167,
- "regionais_setoriais": 1066,
- "fontes_vivas": 57,
+ "total": 8273,
+ "regionais": 1077,
+ "setoriais": 8273,
+ "regionais_setoriais": 1077,
+ "fontes_vivas": 61,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2522,
-  "ouro": 1837,
-  "cobre": 854,
-  "litio": 569,
-  "niquel": 217,
-  "uranio": 136,
-  "niobio": 60,
+  "terras_raras": 2553,
+  "ouro": 1864,
+  "cobre": 866,
+  "litio": 575,
+  "niquel": 220,
+  "uranio": 137,
+  "niobio": 61,
   "fosfato": 53,
   "energia_eletrica": 10
  },
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 1090,
-   "novas": 50,
-   "regionais": 55,
-   "setoriais": 1090,
-   "regionais_setoriais": 55
+   "materias": 1183,
+   "novas": 93,
+   "regionais": 59,
+   "setoriais": 1183,
+   "regionais_setoriais": 59
   },
   {
    "mes": "2026-11",
-   "materias": 2004,
-   "novas": 3,
-   "regionais": 103,
-   "setoriais": 2004,
-   "regionais_setoriais": 103
+   "materias": 2006,
+   "novas": 2,
+   "regionais": 104,
+   "setoriais": 2006,
+   "regionais_setoriais": 104
   },
   {
    "mes": "2026-10",
@@ -2682,17 +2686,17 @@
   {
    "mes": "2026-09",
    "materias": 1206,
-   "novas": 1,
+   "novas": 0,
    "regionais": 43,
    "setoriais": 1206,
    "regionais_setoriais": 43
   },
   {
    "mes": "2026-08",
-   "materias": 335,
-   "novas": 0,
+   "materias": 336,
+   "novas": 1,
    "regionais": 81,
-   "setoriais": 335,
+   "setoriais": 336,
    "regionais_setoriais": 81
   },
   {
@@ -2713,18 +2717,18 @@
   },
   {
    "mes": "2026-05",
-   "materias": 226,
+   "materias": 228,
    "novas": 2,
-   "regionais": 139,
-   "setoriais": 226,
-   "regionais_setoriais": 139
+   "regionais": 141,
+   "setoriais": 228,
+   "regionais_setoriais": 141
   },
   {
    "mes": "2026-04",
-   "materias": 186,
+   "materias": 187,
    "novas": 1,
    "regionais": 55,
-   "setoriais": 186,
+   "setoriais": 187,
    "regionais_setoriais": 55
   },
   {
@@ -2753,14 +2757,14 @@
   },
   {
    "mes": "anteriores",
-   "materias": 994,
-   "novas": 6,
-   "regionais": 496,
-   "setoriais": 994,
-   "regionais_setoriais": 496
+   "materias": 1001,
+   "novas": 7,
+   "regionais": 500,
+   "setoriais": 1001,
+   "regionais_setoriais": 500
   }
  ],
- "descartadas": 28842,
+ "descartadas": 29250,
  "veiculos": 56,
  "coleta_desde": "2026-09",
  "janela": "2026-01"

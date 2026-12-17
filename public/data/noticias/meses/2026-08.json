@@ -1,6 +1,6 @@
 {
  "mes": "2026-08",
- "materias": 335,
+ "materias": 336,
  "itens": [
   {
    "title": "Lithium miners post big profits as battery storage demand surges",
@@ -2452,6 +2452,19 @@
    "substancias": [
     "terras_raras"
    ]
+  },
+  {
+   "title": "Rusal derailment in Guinea halts alumina exports, sources say - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2FxTlRhT0xHdlNyazhtMV9aR0QzRGV5eE82MmcxQnRvNXh2T1czVTFhTUtvY0VCNThaRWRTLVktaS1ZVGd2VkxnbHhBV2kzMTMtMFdjRkJNMGZTMkg4UnRQSWxYeW54dV9IdE1yX1pISVA5cDlxT0tlMU1ja2hUbmxzcnJ5QnBFTFVfSWFWUHItUQ?oc=5",
+   "published_at": "2026-08-24T07:00:00+00:00",
+   "first_seen": "2026-12-17T10:44:42.787458+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": []
   },
   {
    "title": "Niger awards former Orano-operated uranium mine to state company",
