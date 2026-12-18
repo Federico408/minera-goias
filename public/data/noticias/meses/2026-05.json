@@ -1,6 +1,6 @@
 {
  "mes": "2026-05",
- "materias": 228,
+ "materias": 229,
  "itens": [
   {
    "title": "Illegal miners extract billions in Amazon gold despite Brazil crackdown, Greenpeace finds - Reuters",
@@ -3056,6 +3056,19 @@
    "substancias": [
     "terras_raras"
    ]
+  },
+  {
+   "title": "BHP loses bid to appeal Brazil dam disaster ruling - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNNnV4SWtnU1lQZ1BtZFV2YnQ4NmRUVno4UWdYSFRWV0x3VVVicFhsRHN6YzJBMkp6S2x5aDhtMGh5NGZDclhFYk11MWw2dzJJMTRJNTFEQU5Zd3hkMVRMMm5qdm04VV80Y2x1d2liMm9TU0l5WTNHMUt1OE80eUU?oc=5",
+   "published_at": "2026-05-06T07:00:00+00:00",
+   "first_seen": "2026-12-18T10:15:49.320986+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": []
   },
   {
    "title": "Operação da única mina de terras raras do Brasil impacta córregos em Goiás - Instituto Humanitas Unisinos - IHU",

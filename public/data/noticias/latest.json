@@ -23,9 +23,82 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-17T10:44:44.477298+00:00",
+ "atualizado_em": "2026-12-18T10:15:51.271258+00:00",
  "ultima_execucao": "partial",
  "itens": [
+  {
+   "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "published_at": "2026-12-18T05:31:23+00:00",
+   "first_seen": "2026-12-18T10:15:21.140193+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "G1 Goiás",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Entre o ouro e a morte: a história esquecida do primeiro hospital de Goiás",
+   "link": "https://www.jornalopcao.com.br/colunas-e-blogs/bolha/entre-o-ouro-e-a-morte-a-historia-esquecida-do-primeiro-hospital-de-goias-906162/",
+   "published_at": "2026-12-17T22:15:02+00:00",
+   "first_seen": "2026-12-18T10:15:21.507362+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Jornal Opção",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "ANM abre caminho para Minas, Goiás e São Paulo usarem R$ 21 bi da Cfem contra dívidas com a União",
+   "link": "https://minerabrasil.com.br/anm-abre-caminho-para-minas-goias-e-sao-paulo-usarem-r-21-bi-da-cfem-contra-dividas-com-a-uniao/2026/12/17/",
+   "published_at": "2026-12-17T20:17:13+00:00",
+   "first_seen": "2026-12-18T10:15:14.113232+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Minera Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Impactos da mineração de terras raras em territórios tradicionais de Goiás - Diplomatique",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT2lpQnlmMmh2X194TUNjZHZlcFowWFBROFV2bVZYUExUNHYyMUJQdlR1MHJsRVZKRkFKZU5LUV9WLTNDVnhnY1QzcHJubmFlampIZy1LMHZBci1IcVg2eUNZekdBWU5ZV1VlMlhxZ0pmSlRDTUdPbVVVdllmN29uQVB5UHpDcktYeHRjU0JxWldvandjWmpNMWE5VUJqUy1OTGpZbFpn?oc=5",
+   "published_at": "2026-12-17T16:31:00+00:00",
+   "first_seen": "2026-12-18T10:15:44.110318+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Corrida por terras raras em Goiás reúne desde projetos bilionários a frentes de pesquisa",
+   "link": "https://minerabrasil.com.br/corrida-por-terras-raras-em-goias-reune-desde-projetos-bilionarios-a-frentes-de-pesquisa/2026/12/17/",
+   "published_at": "2026-12-17T15:27:47+00:00",
+   "first_seen": "2026-12-18T10:15:14.117560+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Minera Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
   {
    "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
    "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
@@ -53,6 +126,21 @@
    "escopo": "regional",
    "tema": "mineracao",
    "substancias": []
+  },
+  {
+   "title": "Terras raras: mineradora que prevê investir R$ 4 bilhões em nova planta é autuada por irregularidades em pesquisa em Goiás - educativaipora.com.br",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNWNnelZZMjg5SnBVcmFqbElEREVSc21HQ2MzZS03U1JkRFdvMjZDODN3VjB3WkNDeW0wakZJOF9mSk9UNnNrcW9NSHo0c0lhVTVmbENsMVVXOWg0T25nR1dHWEtscEhFVTM1RE5hWUVvZGtxQjI3TUZDNkVFYjdjbE9jR3E3aW5hZnR3UjFBUHlFYk45aWdoS1hKQmRsMkZWTWNOVGRLNGt6dFQySFBSbW56NlpGb1o0SXNKXzhjYk93d0diU0p2a2xXQ2hXZnQ3VmIyaG5vZEtxd3ZDbm5aUnQyRWpuMWV0STFWMVhNZGM?oc=5",
+   "published_at": "2026-12-16T23:26:54+00:00",
+   "first_seen": "2026-12-18T10:15:44.112278+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
   },
   {
    "title": "Terras raras: mineradora que prevê investir R$ 4 bilhões em nova planta é autuada por irregularidades em pesquisa em Goiás - G1",
@@ -868,6 +956,21 @@
    "tema": "mineracao",
    "substancias": [
     "ouro"
+   ]
+  },
+  {
+   "title": "Nunes Marques arquiva ação contra venda de mineradora de terras raras em Minaçu - Mais Goiás",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNY2RKeEZIWVpIMzhnaG95d0w2OW9lMzNJN2xxZjEwSkdwSkdIdkh3dU9fTWR3dXVaSWZmTEtoMFB6TUV6dTBmNXlXNWNDMnJJOHQ5S1U5UHE5WEJjQ2hUbnplbXZsMnJqS3FmeGlHR1FRM0J3N2hxMVFQRFNFT3RzSi1ia3ZZQmZWLVU0eE0yd0pIOGVaRWFtUThNZHRvdFVhUXVidnllOTRhXzRad1hvYkl5UU5KRWNaZjM1TG42SWh0QQ?oc=5",
+   "published_at": "2026-12-01T08:00:00+00:00",
+   "first_seen": "2026-12-18T10:15:45.640835+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Mara Rosa e Serra Verde",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
    ]
   },
   {
@@ -2534,145 +2637,41 @@
    "substancias": [
     "niquel"
    ]
-  },
-  {
-   "title": "Terras raras ganham espaço no debate eleitoral; entenda por que Goiás é estratégico para a exploração do minério no Brasil",
-   "link": "https://g1.globo.com/go/goias/noticia/2026/10/23/terras-raras-ganham-espaco-no-debate-eleitoral-entenda-por-que-goias-e-estrategico-para-a-exploracao-do-minerio-no-brasil.ghtml",
-   "published_at": "2026-10-23T17:17:35+00:00",
-   "first_seen": "2026-10-24T08:33:54.523610+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "G1 Goiás",
-   "escopo": "regional",
-   "tema": "geral",
-   "substancias": [
-    "cobre",
-    "niquel",
-    "ouro",
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Terras raras ganham espaço no debate eleitoral; entenda por que Goiás é estratégico para a exploração do minério no Brasil - G1",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbWQ3aVQtSUFYVEszTkZzQ01QdUxFWF9EbmZ1c1ROZDFVQ1hETVk0R055UklIR1lwcWd1c3V2ZFI5YXdhRVk2MnNZS1NsTC1GNmg4U0xOajZya1ZRWVNaVWFVYnNEckRkYWVlTVZDRlFBaERkeFloaWM2VGdkeUtXVVNvbjNBQjdkYjZBR0VUVjZKbU9nR2Z6VVlhUHlUZGY1dV9SNFYybHNHbVN2RTNkNTVsckY2N0hKVE9GZzdJYnotdUEwZ3NXMGFWRUE5eDBXVFVPektENE9fcUs5cEh4amFVV1R6SnlvS1ROQUhranR6UTV2UGl5US14LU5oaTdCQ0ZIWTdUNNIBlgJBVV95cUxOMGVwaTFVd1V0d1dSQ1owRkctd3QzZ25wNEJFd1N5bm9Lb1h4NjlxeFNPdkZOeEhMZjUtNWFjUlpiUkVWY3d1V1hLcDFWN0NKejlZeXBfR1Z6a2hxQ0FMRkN1MEY2NGIyWEcxSUJxYklfRFRjd1FDQkFoZVk0SDZJWnA5LVFDTVZBandwbkVKUGZnZXRLWFd3LW83T3k0SmdxSmswMDNEOEhGMmNFMnktMUM2T21nWkZ5UkI1TUROY0h3LWNCVHg1akZyTDhnOUFkczdqYVRyd0s3TkVhTnpadi1peGl3UmM4cl80UElXQTk4dzJlWnR6NTFyaWdyOXl2Y1VXUGFuZG14c0dDNWdXTGV3MGh2QQ?oc=5",
-   "published_at": "2026-10-23T17:17:35+00:00",
-   "first_seen": "2026-10-24T08:34:19.590210+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Terras raras ganham espaço no debate eleitoral; entenda por que Goiás é estratégico para a exploração do minério no Brasil",
-   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6adf1ee02fa04c31a7fd629a675d50c8&url=https%3a%2f%2fg1.globo.com%2fgo%2fgoias%2fnoticia%2f2026%2f10%2f23%2fterras-raras-ganham-espaco-no-debate-eleitoral-entenda-por-que-goias-e-estrategico-para-a-exploracao-do-minerio-no-brasil.ghtml&c=15381077857399090773&mkt=en-us",
-   "published_at": "2026-10-23T10:18:00+00:00",
-   "first_seen": "2026-10-26T09:35:28.416114+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · Bing · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Goiás é estratégico para a exploração de terras raras; entenda - G1",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbWQ3aVQtSUFYVEszTkZzQ01QdUxFWF9EbmZ1c1ROZDFVQ1hETVk0R055UklIR1lwcWd1c3V2ZFI5YXdhRVk2MnNZS1NsTC1GNmg4U0xOajZya1ZRWVNaVWFVYnNEckRkYWVlTVZDRlFBaERkeFloaWM2VGdkeUtXVVNvbjNBQjdkYjZBR0VUVjZKbU9nR2Z6VVlhUHlUZGY1dV9SNFYybHNHbVN2RTNkNTVsckY2N0hKVE9GZzdJYnotdUEwZ3NXMGFWRUE5eDBXVFVPektENE9fcUs5cEh4amFVV1R6SnlvS1ROQUhranR6UTV2UGl5US14LU5oaTdCQ0ZIWTdUNA?oc=5",
-   "published_at": "2026-10-23T07:00:00+00:00",
-   "first_seen": "2026-12-09T17:34:39.211318+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Terras raras ganham espaço no debate eleitoral; entenda por que Goiás é estratégico para a exploração do minério no Brasil - educativaipora.com.br",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTlBPdkkyd3ZuVGY2UEZab3hONnR5TGdOM1B6NFBmYnRyaWlPMW1iNzMwR0ttQ3VoWnlIYUhaZ05ZNzQ4SVRTTkhhM3VDOHE3MlcyNS11WDlXaXd4cmw4S2RYdUh6Y3V0X0VDaFB0TDd0amJjTXkzYjc5R2FGdlg0dUVzSjg3MEhKeV9LeHBvUFJueFJYeXJOSDVqU1gyNW5LRmhuMjdGVHdRVmo3THZ2a1VEa1p1UWNSUnNTb0RxSHlNMUZya1dfOEI2a2x3WGl2SmlSR3NOTmR2ZFl0cXYwamlCbGV5dGJHdU56OWVRaVBqUQ?oc=5",
-   "published_at": "2026-10-23T07:00:00+00:00",
-   "first_seen": "2026-12-10T19:09:04.373199+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · Mara Rosa e Serra Verde",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "ANM determina interdição da lavra do processo 861.162/2009, da Pilar de Goiás Desenvolvimento Mineral - atlaspublico.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXVOb1dsUVVKaWg2b0RCNndDUXJmaWhHODhTenRDaU4xdDZXRXkxUkZ1MkkzQUV6dG1EZ2hnbUZzV0JxQ082OHczeTBZdUd0Ty14ejFiV3Joa1ZKaXZydVV3N3RZYjhlWXZ0VU9DaGswN1BNbU5JU3hJVnJJVjhxQWV6U05yOVdYWHQySVFxQXV5LXBIWldpeXROVm1KZjVEQkI0?oc=5",
-   "published_at": "2026-10-23T05:52:26+00:00",
-   "first_seen": "2026-10-23T09:00:48.486798+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · ANM, lavra e outorga",
-   "escopo": "nacional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "Goiás vai escolher seis representantes da sociedade civil para debater impactos da mineração - GYN Noticias",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT0JadHNoYlFHLXV4VlNEYzVFX21VaGIzQlJPQmxBX3Q2WnpidlNaUkR5aXZ0N2pIQjZxbF93VG41SFU1NzBrejFJT2t3emlzZENYakNnc1oxcHFhV1FibHpyYVh1b0paZUhhNGlxbUZDaHJ0dkVNc3BwbWJBaDl0Ukx6LXB2UmhpNGdSUWdDcVZtN3BIb3V5OXItb0RRNGZwMzJVdHlnTE53aHpKTWVWSWhmdERZeUgyVnc0N3VWTkxpbmJfdnBzaC00NDdPVU1SVkE?oc=5",
-   "published_at": "2026-10-22T19:36:00+00:00",
-   "first_seen": "2026-10-23T09:00:44.350557+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
   }
  ],
  "tendencias": [],
- "total": 8273,
- "regionais": 1077,
- "setoriais": 8273,
- "regionais_setoriais": 1077,
- "fontes_vivas": 61,
+ "total": 8369,
+ "regionais": 1087,
+ "setoriais": 8369,
+ "regionais_setoriais": 1087,
+ "fontes_vivas": 62,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2553,
-  "ouro": 1864,
-  "cobre": 866,
-  "litio": 575,
-  "niquel": 220,
-  "uranio": 137,
-  "niobio": 61,
-  "fosfato": 53,
+  "terras_raras": 2577,
+  "ouro": 1886,
+  "cobre": 877,
+  "litio": 583,
+  "niquel": 224,
+  "uranio": 138,
+  "niobio": 62,
+  "fosfato": 54,
   "energia_eletrica": 10
  },
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 1183,
-   "novas": 93,
-   "regionais": 59,
-   "setoriais": 1183,
-   "regionais_setoriais": 59
+   "materias": 1266,
+   "novas": 83,
+   "regionais": 66,
+   "setoriais": 1266,
+   "regionais_setoriais": 66
   },
   {
    "mes": "2026-11",
-   "materias": 2006,
-   "novas": 2,
+   "materias": 2007,
+   "novas": 1,
    "regionais": 104,
-   "setoriais": 2006,
+   "setoriais": 2007,
    "regionais_setoriais": 104
   },
   {
@@ -2685,18 +2684,18 @@
   },
   {
    "mes": "2026-09",
-   "materias": 1206,
-   "novas": 0,
+   "materias": 1209,
+   "novas": 3,
    "regionais": 43,
-   "setoriais": 1206,
+   "setoriais": 1209,
    "regionais_setoriais": 43
   },
   {
    "mes": "2026-08",
-   "materias": 336,
+   "materias": 337,
    "novas": 1,
    "regionais": 81,
-   "setoriais": 336,
+   "setoriais": 337,
    "regionais_setoriais": 81
   },
   {
@@ -2717,16 +2716,16 @@
   },
   {
    "mes": "2026-05",
-   "materias": 228,
-   "novas": 2,
+   "materias": 229,
+   "novas": 1,
    "regionais": 141,
-   "setoriais": 228,
+   "setoriais": 229,
    "regionais_setoriais": 141
   },
   {
    "mes": "2026-04",
    "materias": 187,
-   "novas": 1,
+   "novas": 0,
    "regionais": 55,
    "setoriais": 187,
    "regionais_setoriais": 55
@@ -2757,14 +2756,14 @@
   },
   {
    "mes": "anteriores",
-   "materias": 1001,
+   "materias": 1008,
    "novas": 7,
-   "regionais": 500,
-   "setoriais": 1001,
-   "regionais_setoriais": 500
+   "regionais": 503,
+   "setoriais": 1008,
+   "regionais_setoriais": 503
   }
  ],
- "descartadas": 29250,
+ "descartadas": 29707,
  "veiculos": 56,
  "coleta_desde": "2026-09",
  "janela": "2026-01"
