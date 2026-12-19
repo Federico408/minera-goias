@@ -1,6 +1,6 @@
 {
  "mes": "2026-05",
- "materias": 229,
+ "materias": 231,
  "itens": [
   {
    "title": "Illegal miners extract billions in Amazon gold despite Brazil crackdown, Greenpeace finds - Reuters",
@@ -1357,6 +1357,19 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23bd1635b542f8ac6e549db93ae95d&url=https%3a%2f%2fwww.infomoney.com.br%2fpolitica%2fgoverno-de-goias-tenta-liberar-mineracao-na-chapada-dos-veadeiros%2f&c=560866868118972002&mkt=en-us",
    "published_at": "2026-05-11T06:30:00+00:00",
    "first_seen": "2026-12-17T10:44:38.939397+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Governo de Goiás tenta liberar mineração na Chapada dos Veadeiros",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26532bb50b451e97249a9bcc97f20b&url=https%3a%2f%2fwww.infomoney.com.br%2fpolitica%2fgoverno-de-goias-tenta-liberar-mineracao-na-chapada-dos-veadeiros%2f&c=560866868118972002&mkt=en-us",
+   "published_at": "2026-05-11T06:30:00+00:00",
+   "first_seen": "2026-12-19T09:49:31.508910+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,
@@ -2796,6 +2809,21 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b044635b0284c24987dbd88a85c0627&url=https%3a%2f%2fnoticias.r7.com%2feconomia%2facao-judicial-em-goias-quer-barrar-venda-da-serra-verde-a-usa-rare-earth-08052026%2f&c=5663708956694819986&mkt=en-us",
    "published_at": "2026-05-08T08:17:00+00:00",
    "first_seen": "2026-11-23T13:57:10.048655+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Ação judicial em Goiás quer barrar venda da Serra Verde à USA Rare Earth",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26532bb50b451e97249a9bcc97f20b&url=https%3a%2f%2fnoticias.r7.com%2feconomia%2facao-judicial-em-goias-quer-barrar-venda-da-serra-verde-a-usa-rare-earth-08052026%2f&c=5663708956694819986&mkt=en-us",
+   "published_at": "2026-05-08T08:17:00+00:00",
+   "first_seen": "2026-12-19T09:49:31.506875+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,

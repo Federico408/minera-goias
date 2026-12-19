@@ -23,9 +23,65 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-18T10:15:51.271258+00:00",
+ "atualizado_em": "2026-12-19T09:49:35.818156+00:00",
  "ultima_execucao": "partial",
  "itens": [
+  {
+   "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "published_at": "2026-12-19T05:33:14+00:00",
+   "first_seen": "2026-12-19T09:49:01.074609+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "G1 Goiás",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Exposição a cianeto em mineradora mobiliza autoridades e interrompe atendimentos em hospital de Mara Rosa",
+   "link": "https://www.jornalopcao.com.br/ultimas-noticias/exposicao-a-cianeto-em-mineradora-mobiliza-autoridades-e-interrompe-atendimentos-em-hospital-de-mara-rosa-906496/",
+   "published_at": "2026-12-18T22:42:03+00:00",
+   "first_seen": "2026-12-19T09:49:01.423221+00:00",
+   "regional": 1,
+   "regiao_termo": "mara rosa",
+   "setorial": 1,
+   "fonte": "Jornal Opção",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": []
+  },
+  {
+   "title": "Mineradora recebe cinco autuações ambientais durante licenciamento de projeto de terras raras em Goiás - Foca Lá",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc2IyTTduV2NNbWVJUW92a1ZBQTFhX1A3a2R1eHI1TnZnYmFaSUJYQm9PSXNUVmEwMWJjcGxIZEtmRjQyTkRWZzhaNGdWdHV5SkpfT2NiM09KaGJyc1UwUjRmUkFhRWFnN0hsOWdBcDNlR09XRnhGc2gwcVJ4TFhwX2RObVZ1TU5MWE5Ub29xZ3NZT3d3aGNwMERsMjdqMFQxRFNFQzNJbnVnbUlxVUFoQTZDWFM3c0JmMmxKcUpuQnhjeHBDVU1hOGpqTjZpdw?oc=5",
+   "published_at": "2026-12-18T19:29:51+00:00",
+   "first_seen": "2026-12-19T09:49:31.986874+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · terras raras",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "ANM abre caminho para Minas, Goiás e São Paulo usarem R$ 21 bi da Cfem contra dívidas com a União - Estadão Blue Studio",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSHA1TGctT0JaZjhtVzJUd0tQcHBiRXRJSkFVUTN2OUZDdC1VTGwtZ21VZExBdnlZTXF5dEdvLUM2WElFekdUWHJDdGY0eWtMWjJxLU5vMmhIcGRMN2hMdV9HY2t0X1A2VUttbVZIb3c0ZjZrM09yVV9OSDBxZ1FqMHE3c3lwYmtxZS1aWXFHQXZHVV9hQ0pTclRCbWMxRjA0U3JWLVdqRmhZUDBEejJXMmhSaW1IMC0wRVBMaG91NWExS2pUQWh4eDVXSXE0c05QT0R6NGpXVjd0bzVkYjZWTEZtUlZRN1o1eHl1MWQwZVBkd0FtOFg1dWhGd0ZUcHJhRUI2dmJB?oc=5",
+   "published_at": "2026-12-18T12:15:50+00:00",
+   "first_seen": "2026-12-19T09:49:32.824541+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · CFEM",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": []
+  },
   {
    "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol com algumas nuvens; chove rápido durante o dia e à noite",
    "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
@@ -490,6 +546,21 @@
    "tema": "mineracao",
    "substancias": [
     "terras_raras"
+   ]
+  },
+  {
+   "title": "Garimpo ilegal em Goiás usava cianeto e mercúrio para extrair ouro; veja vídeo - Mais Goiás",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUi1PclNGSUZWdzBhT0loUlJ5ZFEzNWZoYjh4aF85LXdmd28tRkdKS25ZbEJ3SDM1THRZNGdCdUFpM3V3VnhCbnI1Z05Nd2N4Qlc3NnQ5XzdURVM4dDA4SGF2NjlBT3IyeEk0amNLRG1TeFAwdjVtdHZuOVpnV2lKX0wyMVdTbWpVSHgzQlhvTGZaVFJ3Y0xwVk5VQzg2OFNYTWNiNHR4dDB4azE4TTFUSE9JZ3lfUQ?oc=5",
+   "published_at": "2026-12-09T21:48:49+00:00",
+   "first_seen": "2026-12-19T09:49:28.678178+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
    ]
   },
   {
@@ -2564,114 +2635,41 @@
    "substancias": [
     "terras_raras"
    ]
-  },
-  {
-   "title": "Terras raras: o que o Brasil tem a ganhar ou perder na disputa bilionária entre China e EUA?",
-   "link": "https://g1.globo.com/g1-explica/noticia/2026/10/28/terras-raras-o-que-o-brasil-tem-a-ganhar-ou-perder-na-disputa-bilionaria-entre-china-e-eua.ghtml",
-   "published_at": "2026-10-28T05:00:00+00:00",
-   "first_seen": "2026-10-28T10:16:26.069302+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "G1 Economia",
-   "escopo": "nacional",
-   "tema": "geral",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Fornecedores de máquinas de mina subterrânea ganham contrato na volta do complexo de ouro de Pilar de Goiás, que ficou mais de 900 dias parado e tem US$ 500 milhões em estrutura instalada",
-   "link": "https://mineracaobrasil.com/pilar-gold-retoma-mina-de-ouro-pilar-de-goias-900-dias/?utm_source=rss&utm_medium=rss&utm_campaign=pilar-gold-retoma-mina-de-ouro-pilar-de-goias-900-dias",
-   "published_at": "2026-10-27T20:25:14+00:00",
-   "first_seen": "2026-10-28T10:16:08.806320+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Mineração Brasil",
-   "escopo": "setorial",
-   "tema": "mineracao",
-   "substancias": [
-    "ouro"
-   ]
-  },
-  {
-   "title": "Pilar Gold retoma operações em Goiás e mira aumento da produção",
-   "link": "https://revistamineracao.com.br/2026/10/26/pilar-gold-retoma-operacoes-em-goias-e-mira-aumento-da-producao/",
-   "published_at": "2026-10-26T20:37:41+00:00",
-   "first_seen": "2026-10-27T09:31:10.399918+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Revista Mineração",
-   "escopo": "setorial",
-   "tema": "mineracao",
-   "substancias": [
-    "ouro"
-   ]
-  },
-  {
-   "title": "ANM adia divulgação de decisões sobre recursos da CFEM - Federação Goiana de Municípios",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQjhFZU1ZTXZLakxfNzZPLVNvdzJvX1FQY29PbVROWEZHbHk5eS1uN093LTZMdVJ1ZGJ1OGZRT1Z5bG9GbzVEd3BRRGpXcGFUQ0s0SERqTjk5NDg3c05hbWI2S2w0NVF5ZUltRnhQV1EyT3VabGFmdHI3X0xWb21KUUxmS2VKanRDWmFGMm54OGlUeDhiY0ZjMnl5YnN3Vm5OUnQ0Y0R0WQ?oc=5",
-   "published_at": "2026-10-26T13:08:00+00:00",
-   "first_seen": "2026-10-27T09:31:50.715334+00:00",
-   "regional": 1,
-   "regiao_termo": "goiana",
-   "setorial": 1,
-   "fonte": "Busca · CFEM",
-   "escopo": "nacional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "Trabalhadores das minas de níquel de Barro Alto e Niquelândia, em Goiás, dependem de uma garantia que a chinesa MMG ofereceu à União Europeia para salvar a compra de US$ 500 milhões",
-   "link": "https://mineracaobrasil.com/mmg-garantia-uniao-europeia-niquel-anglo-american-goias/?utm_source=rss&utm_medium=rss&utm_campaign=mmg-garantia-uniao-europeia-niquel-anglo-american-goias",
-   "published_at": "2026-10-24T14:25:08+00:00",
-   "first_seen": "2026-10-25T08:53:16.286302+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Mineração Brasil",
-   "escopo": "setorial",
-   "tema": "mineracao",
-   "substancias": [
-    "niquel"
-   ]
   }
  ],
  "tendencias": [],
- "total": 8369,
- "regionais": 1087,
- "setoriais": 8369,
- "regionais_setoriais": 1087,
+ "total": 8446,
+ "regionais": 1098,
+ "setoriais": 8446,
+ "regionais_setoriais": 1098,
  "fontes_vivas": 62,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2577,
-  "ouro": 1886,
-  "cobre": 877,
-  "litio": 583,
+  "terras_raras": 2604,
+  "ouro": 1908,
+  "cobre": 879,
+  "litio": 590,
   "niquel": 224,
-  "uranio": 138,
-  "niobio": 62,
+  "uranio": 140,
+  "niobio": 63,
   "fosfato": 54,
   "energia_eletrica": 10
  },
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 1266,
-   "novas": 83,
-   "regionais": 66,
-   "setoriais": 1266,
-   "regionais_setoriais": 66
+   "materias": 1331,
+   "novas": 65,
+   "regionais": 71,
+   "setoriais": 1331,
+   "regionais_setoriais": 71
   },
   {
    "mes": "2026-11",
-   "materias": 2007,
-   "novas": 1,
+   "materias": 2009,
+   "novas": 2,
    "regionais": 104,
-   "setoriais": 2007,
+   "setoriais": 2009,
    "regionais_setoriais": 104
   },
   {
@@ -2685,18 +2683,18 @@
   {
    "mes": "2026-09",
    "materias": 1209,
-   "novas": 3,
+   "novas": 0,
    "regionais": 43,
    "setoriais": 1209,
    "regionais_setoriais": 43
   },
   {
    "mes": "2026-08",
-   "materias": 337,
+   "materias": 338,
    "novas": 1,
-   "regionais": 81,
-   "setoriais": 337,
-   "regionais_setoriais": 81
+   "regionais": 82,
+   "setoriais": 338,
+   "regionais_setoriais": 82
   },
   {
    "mes": "2026-07",
@@ -2716,18 +2714,18 @@
   },
   {
    "mes": "2026-05",
-   "materias": 229,
-   "novas": 1,
-   "regionais": 141,
-   "setoriais": 229,
-   "regionais_setoriais": 141
+   "materias": 231,
+   "novas": 2,
+   "regionais": 143,
+   "setoriais": 231,
+   "regionais_setoriais": 143
   },
   {
    "mes": "2026-04",
-   "materias": 187,
-   "novas": 0,
+   "materias": 188,
+   "novas": 1,
    "regionais": 55,
-   "setoriais": 187,
+   "setoriais": 188,
    "regionais_setoriais": 55
   },
   {
@@ -2756,14 +2754,14 @@
   },
   {
    "mes": "anteriores",
-   "materias": 1008,
-   "novas": 7,
-   "regionais": 503,
-   "setoriais": 1008,
-   "regionais_setoriais": 503
+   "materias": 1014,
+   "novas": 6,
+   "regionais": 506,
+   "setoriais": 1014,
+   "regionais_setoriais": 506
   }
  ],
- "descartadas": 29707,
+ "descartadas": 30078,
  "veiculos": 56,
  "coleta_desde": "2026-09",
  "janela": "2026-01"
