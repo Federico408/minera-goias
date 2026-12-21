@@ -1,6 +1,6 @@
 {
  "mes": "2026-11",
- "materias": 2009,
+ "materias": 2010,
  "itens": [
   {
    "title": "From moving rocks to moving ions: Axel REE’s bid to reshape rare earths mining in Brazil - Proactive financial news",
@@ -1075,6 +1075,21 @@
    "escopo": "internacional",
    "tema": "mineracao",
    "substancias": []
+  },
+  {
+   "title": "Europa adia decisão sobre venda de ativos de níquel de US$500mi da Anglo American à chinesa MMG no Brasil - BNamericas",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZzZZUDJpQVQyOGVEU18wUFdOQmc4dUp4WDJrNlJhazhRWE9OeHlCZXpJVnVMRDhtTHRpTkhJX2JtdEJHaElyV1huMlRULXliREJHZEhwY0tkU0ZpQnpzOV9RdktYdzB3SkhIOHowU0toSUlqT1E5MmFaTEpOSDNodXpGOVFrZ0FscS0zdkI5WGFwYzBuNGxYYlZKZFRBSHZBS082bUphaUxtOUJqcWJoV05UMUJMLVdWSE5CTXVRUGlYd3VRQ0xqakF2YmRIRnN5emd0d19va21QQ3c?oc=5",
+   "published_at": "2026-11-30T08:00:00+00:00",
+   "first_seen": "2026-12-21T11:30:27.973285+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · níquel e nióbio em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "niquel"
+   ]
   },
   {
    "title": "Critical minerals processing: can alternative supply chains compete with China?",

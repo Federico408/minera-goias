@@ -1,6 +1,6 @@
 {
  "mes": "2026-10",
- "materias": 1771,
+ "materias": 1772,
  "itens": [
   {
    "title": "Moradores de Caetité, na Bahia, veem a mina de ferro da Bamin, a ferrovia Fiol e o Porto Sul a caminho da portuguesa Mota-Engil, mas a troca depende de o TCU aceitar mudar o contrato e de R$ 7 bilhões da Vale",
@@ -4145,6 +4145,21 @@
    "tema": "mineracao",
    "substancias": [
     "fosfato"
+   ]
+  },
+  {
+   "title": "LÍTIO | Sigma Lithium produz 7,1 mil toneladas de concentrado em Grota do Cirilo após retomada - Brasil Mineral",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcEx6Y1ctRUE3dlEzRzMwSFdBTHNkcnBWN2pHeUptVnJjcXFMUmNjMlB3eUQxZUt3TmNudFNxVXZwaXNUTnc4bzJiTGlKbFFlQjRxR19wVGZaU0FOWVRoSlZ2UnVfLUJScnk5ZVYwWndmZlJYWGZaZTVUWVBSZVBfOVFVNkR0eW9BQ2hpR0lsbWpBRS1iQUdlTmhuc2lrNUFkQkFueTFGZE9keXJGZGVpYW9OYzNLV2RWR1VxSHhtOFk?oc=5",
+   "published_at": "2026-10-27T07:00:00+00:00",
+   "first_seen": "2026-12-21T11:30:30.552752+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · lítio no Brasil",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "litio"
    ]
   },
   {
