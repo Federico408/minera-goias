@@ -23,9 +23,54 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-23T11:07:06.967432+00:00",
+ "atualizado_em": "2026-12-24T11:08:01.913446+00:00",
  "ultima_execucao": "partial",
  "itens": [
+  {
+   "title": "Quem está por trás da mineradora brasileira vendida por US$ 2,8 bilhões",
+   "link": "https://exame.com/negocios/quem-esta-por-tras-da-mineradora-brasileira-vendida-por-us-28-bilhoes-2/",
+   "published_at": "2026-12-24T06:00:43+00:00",
+   "first_seen": "2026-12-24T11:07:49.032524+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Exame",
+   "escopo": "nacional",
+   "tema": "geral",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+   "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+   "published_at": "2026-12-24T05:32:30+00:00",
+   "first_seen": "2026-12-24T11:07:36.831161+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "G1 Goiás",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Semad convoca audiência pública para discutir projeto de mineração de terras raras em Nova Roma - Goias.GOV",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQnhXaWtFSWNfdFFMSzBFRFcyNUViNU9ickdKNmxtYWtWNEJnd25YTldLa2lfNFl4OUR6TFJWSGdxMFAxREctYzNVd09rTk5HQ2xyX1NIQVZtcHN2WlNRTzBPdkd1dnNIYmRoOUhEMmxiMG5hNDlETjdiOFQ2ektMQXh3aHRtZlA5Ym9JckNUR29fekg4RjZnNjYzcnJsOGxsdTRnaHF4d2F1NzZidHNFcXp4RXlDUjZmclB3WG1XRjJlRGRpaVF3Yjh3?oc=5",
+   "published_at": "2026-12-23T23:53:13+00:00",
+   "first_seen": "2026-12-24T11:07:55.338621+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
   {
    "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
    "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml",
@@ -867,6 +912,19 @@
    "substancias": [
     "terras_raras"
    ]
+  },
+  {
+   "title": "PM desarticula maior estrutura de garimpo ilegal já identificada em Goiás, com área equivalente a 990 campos de futebol - Diário de Goiás",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYks4TkN5Wjhnem9TZERPaHRURkllSWRRR3JELTVuUXlYVHhqMzVqVEVFczN0eW0yT2hfSFJjamlpZUEtR0RzTDZYZUkyUzB2UkFjNUFqSmk0eWpQWVA5UnBoak9RMExoLWdMUWZoR1I5N3BfdEpuM0N5V2thNWlBdnRkcVh2bUF4NHdreEgtOW1pbmo1VU9say04YVlvNW1oeGIta0hwUmhCcmRodXllWUVmd05zbEM5THRpY3pCaVFWQzA5Z0R2MjBzYkpVVE5xc1BXTGcySGo5Mkxhbjk4XzhhR19ET0lFdEtv?oc=5",
+   "published_at": "2026-12-10T08:00:00+00:00",
+   "first_seen": "2026-12-24T11:07:55.340834+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
   },
   {
    "title": "Garimpo ilegal em Goiás usava cianeto e mercúrio para extrair ouro; veja vídeo - Mais Goiás",
@@ -2565,77 +2623,21 @@
    "substancias": [
     "terras_raras"
    ]
-  },
-  {
-   "title": "Mineradora de Minaçu começa venda de terras raras - G1",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZFJ3VDJuUjdDTVhUZG5NYlNVUlNBNDBYX2ZXOXFPNHM5UFhuRXdDYVhYeTJ5Zko4LTM4ejhCeGV5R3hWbVdiMHdBNnhhSnhHSkVYM2dwd0Q4SHlqbXpTT2hPMHZCeUpERDFjR3ZnSFRUcEdJMjBGV0FQYzZJMjRZekdCaU1WN0M2a0EtMXNIWUswZ3VOeVFMaHctT0xfLVpDRFVmdTR4TjYybDhlUmR2MWVJYW81bmxlTUJF0gHKAUFVX3lxTE9BZjF6SkNnaDlIQWJjbW5ZX1JuS1BpQXJvZTZGOFNOZENJYW5OczJHRmN0SFBoY04tS0c2SE15MEtvM2NRazFHdHR6Q2tIYW1sSXVxcEZmMVdkVUh6QWFYbHBWUEZidzRrVm5BNEZfeHZiM1J6Snc1aW41TmFLQi1TQnhpVTFJZ1ZlWHZDbjEwRnRGb3VqdHJyeGJFMnpyd19pUFRybXR0VUdCV2MzU1pienpadzh3X3RLNlFtVkxYcGtFYkJOUm9xMXc?oc=5",
-   "published_at": "2026-11-11T23:33:32+00:00",
-   "first_seen": "2026-11-15T11:43:37.970567+00:00",
-   "regional": 1,
-   "regiao_termo": "minacu",
-   "setorial": 1,
-   "fonte": "Busca · terras raras",
-   "escopo": "nacional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "EDUCAÇÃO – Apoio da Lundin Mining garante novos espaços de leitura para escolas de Alto Horizonte, Nova Iguaçu de Goiás e Campinorte - Excelência Notícias",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxON2V3RC1OZkd5a2Q5RFUwcFhpeVkwWnhJeHNwVnBlX3o4NHVzZkprR3RTai1XR0Y4QVZyU2JDV2YxaVJfbVFNdHJMSmp5bmNIZ1NJMDF1VE9tRUVoSktobEZyVEY4d1d6RWhNckhXREJtRFlsWjhiSUhBaUl4dUpNcS1CUjBOdFQ0MmlGNGlUTmhzVmFHSlU5UklxVnlVX2VwVkNoNzJnUzl0RXQybGRHYXctU2JHX3NUNmJXRUZldFMzMzJjaTVWbkxMaUJCNF9oNGhjUDA5RUp4azRwOVlXdkNHR1JoZVU0c0xUTmFVbWs1YWJzOHZsbzhVVXIwck5WYTZBUGVn?oc=5",
-   "published_at": "2026-11-11T22:58:47+00:00",
-   "first_seen": "2026-11-12T12:04:59.013935+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "Lundin Mining Brasil disponibiliza inscrições para banco de talentos em Alto Horizonte (GO) - Portal SR",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE1ieU1TSnZkVU9ibHFHMGgzdS1mT1I2THBydW9CdGFvcDdvZXFnRGwxMmxPT2otZW96Ml84ay1UTHh6WEd6WjRlUEl5SFZyUjl5Zl9fVzhuWXd1T1l0N1pZd21QV1pfVEMyeGFQMHFKM1lYSm9rY1ZtTjEtZkxOMUpQSHp2NXFLckJ4WjMyVUhVMFVvanlpVXRSemtpM2h1QjM5Sko1Q2xobUMwaWQtbnFWSEQ?oc=5",
-   "published_at": "2026-11-11T15:35:58+00:00",
-   "first_seen": "2026-11-20T12:25:55.875418+00:00",
-   "regional": 1,
-   "regiao_termo": "alto horizonte",
-   "setorial": 1,
-   "fonte": "Busca · Niquelândia, Barro Alto e Alto Horizonte",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "Serra Verde inicia vendas de terras raras em Goiás e mira produção de 4 mil toneladas até 2027 - Cidades e Minerais",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZzBmUWxNanBzMTVHUS1sS0NlZGs5bkdRekZyQlBfUVJMbUt3VmRwdlFRS0xsODVVc05UX3lZYW44QVRtYy01NE4tVjhDYUt5MTl5azRhSjRYWVZDd1htcG9DdzFfYVFNVXVHaDYtd2VYb0hqSlhHWmR0RnptZ3FOOGF0d1JZUXpSQUhDeEdUakVpam9KZ2pj?oc=5",
-   "published_at": "2026-11-11T14:54:00+00:00",
-   "first_seen": "2026-11-20T12:25:54.847291+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
   }
  ],
  "tendencias": [],
- "total": 8713,
- "regionais": 1152,
- "setoriais": 8713,
- "regionais_setoriais": 1152,
- "fontes_vivas": 61,
+ "total": 8790,
+ "regionais": 1163,
+ "setoriais": 8790,
+ "regionais_setoriais": 1163,
+ "fontes_vivas": 59,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2695,
-  "ouro": 1979,
-  "cobre": 900,
-  "litio": 615,
-  "niquel": 230,
+  "terras_raras": 2727,
+  "ouro": 1995,
+  "cobre": 908,
+  "litio": 620,
+  "niquel": 231,
   "uranio": 143,
   "niobio": 63,
   "fosfato": 54,
@@ -2644,50 +2646,50 @@
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 1550,
-   "novas": 73,
-   "regionais": 96,
-   "setoriais": 1550,
-   "regionais_setoriais": 96
+   "materias": 1613,
+   "novas": 63,
+   "regionais": 100,
+   "setoriais": 1613,
+   "regionais_setoriais": 100
   },
   {
    "mes": "2026-11",
-   "materias": 2014,
-   "novas": 1,
+   "materias": 2017,
+   "novas": 3,
    "regionais": 104,
-   "setoriais": 2014,
+   "setoriais": 2017,
    "regionais_setoriais": 104
   },
   {
    "mes": "2026-10",
    "materias": 1773,
-   "novas": 1,
+   "novas": 0,
    "regionais": 34,
    "setoriais": 1773,
    "regionais_setoriais": 34
   },
   {
    "mes": "2026-09",
-   "materias": 1210,
-   "novas": 0,
+   "materias": 1211,
+   "novas": 1,
    "regionais": 43,
-   "setoriais": 1210,
+   "setoriais": 1211,
    "regionais_setoriais": 43
   },
   {
    "mes": "2026-08",
-   "materias": 342,
+   "materias": 343,
    "novas": 1,
-   "regionais": 86,
-   "setoriais": 342,
-   "regionais_setoriais": 86
+   "regionais": 87,
+   "setoriais": 343,
+   "regionais_setoriais": 87
   },
   {
    "mes": "2026-07",
-   "materias": 116,
-   "novas": 0,
+   "materias": 117,
+   "novas": 1,
    "regionais": 17,
-   "setoriais": 116,
+   "setoriais": 117,
    "regionais_setoriais": 17
   },
   {
@@ -2700,18 +2702,18 @@
   },
   {
    "mes": "2026-05",
-   "materias": 240,
+   "materias": 242,
    "novas": 2,
-   "regionais": 151,
-   "setoriais": 240,
-   "regionais_setoriais": 151
+   "regionais": 153,
+   "setoriais": 242,
+   "regionais_setoriais": 153
   },
   {
    "mes": "2026-04",
-   "materias": 192,
+   "materias": 193,
    "novas": 1,
    "regionais": 55,
-   "setoriais": 192,
+   "setoriais": 193,
    "regionais_setoriais": 55
   },
   {
@@ -2740,14 +2742,14 @@
   },
   {
    "mes": "anteriores",
-   "materias": 1037,
+   "materias": 1042,
    "novas": 5,
-   "regionais": 523,
-   "setoriais": 1037,
-   "regionais_setoriais": 523
+   "regionais": 527,
+   "setoriais": 1042,
+   "regionais_setoriais": 527
   }
  ],
- "descartadas": 31516,
+ "descartadas": 31885,
  "veiculos": 57,
  "coleta_desde": "2026-09",
  "janela": "2026-01"

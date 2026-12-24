@@ -1,6 +1,6 @@
 {
  "mes": "2026-07",
- "materias": 116,
+ "materias": 117,
  "itens": [
   {
    "title": "ANM aprova novas alterações ao regime de Permissão de Lavra Garimpeira - demarest.com.br",
@@ -228,6 +228,19 @@
    "setorial": 1,
    "fonte": "Busca · mineração em Goiás",
    "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Commodity trader IXM expands portfolio into iron ore - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdUxfNUwtcXdhNzQyUVlJcXVrOGdiT0Q0YXVMNWRndHpuTmc2MDliZW16dDBNcjlxaWJSTkpPYTNLdGxmbzFDY25vWEthRThpN0tJUllnMnQwel8ySWZLWGNZMXROQ2dhMnJMUlBhcTg5LThhbU9iUzExUGxrbVBwUF9lWHF5Qnc?oc=5",
+   "published_at": "2026-07-29T07:00:00+00:00",
+   "first_seen": "2026-12-24T11:08:00.717381+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
    "tema": "mineracao",
    "substancias": []
   },
