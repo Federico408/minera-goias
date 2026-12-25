@@ -1,6 +1,6 @@
 {
  "mes": "2026-11",
- "materias": 2017,
+ "materias": 2018,
  "itens": [
   {
    "title": "From moving rocks to moving ions: Axel REE’s bid to reshape rare earths mining in Brazil - Proactive financial news",
@@ -6650,6 +6650,21 @@
    "escopo": "nacional",
    "tema": "mineracao",
    "substancias": []
+  },
+  {
+   "title": "FERTILIZANTES | Mosaic estende paralisação da produção de fosfato em Tapira, Catalão e Uberaba - Brasil Mineral",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTzNoZ0VuRFdCYmlZbHVZVi10dXAwNEEyeVVYc3JXcGMzZEctSU93Q1RKRmlocHh6UVJuYVl6YUh5Z0hwaHljYjkxNTdqVkpMSEdrQUo0Wms1cEFQZGlPcUk2eDRRY3BnQlZQaTl1T1RpMDczT3dGX1N6am9yUmZ3dXBHVVhqenRFLUhVLVVsT3h0UzFEX2FmY3ltQTNMdmZBMDNSWkMtTjg1UFBHdjV4Y01WVUtpZw?oc=5",
+   "published_at": "2026-11-24T08:00:00+00:00",
+   "first_seen": "2026-12-25T11:17:23.748379+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Catalão e Ouvidor",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "fosfato"
+   ]
   },
   {
    "title": "McLanahan delivers ‘innovative’ crushing and sampling solution to gold producer",

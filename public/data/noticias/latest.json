@@ -23,9 +23,84 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-24T11:08:01.913446+00:00",
+ "atualizado_em": "2026-12-25T11:17:29.198749+00:00",
  "ultima_execucao": "partial",
  "itens": [
+  {
+   "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+   "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
+   "published_at": "2026-12-25T05:33:18+00:00",
+   "first_seen": "2026-12-25T11:16:55.648202+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "G1 Goiás",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "“Vamos além das terras raras. Há várias oportunidades para serem aproveitadas em Goiás”, diz Rafael Benke, secretário de Minas e Energia",
+   "link": "https://www.jornalopcao.com.br/ultimas-noticias/vamos-alem-das-terras-raras-ha-varias-oportunidades-para-serem-aproveitadas-em-goias-diz-rafael-benke-secretario-de-minas-e-energia-907646/",
+   "published_at": "2026-12-24T17:00:00+00:00",
+   "first_seen": "2026-12-25T11:16:55.947646+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Jornal Opção",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "\"Vamos além das terras raras. Há várias oportunidades para serem aproveitadas em Goiás\", diz Rafael Benke, secretário de Minas e Energia - Jornal Opção",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQamRNZ1RBVGJKWFJ0UXlrNVRHdUkzbUJkdHBxQVB2Ymw2NmhUVmNoVkRRaXV1ZGNsTzNnWUpoeVFOaDE2a3FqOXliMDNNVVlmQ2M0ZnVrZlFRdGhILXVieDNJZ0l0aXdXa2FnUjJDZWRFMUFyOVpmYmpud1hkNnhkTHo1eUhjcTFBdHB3ZEUyWHE4Tl8zQXlZTHFiVHFMdkxTZ0xjZ2I5SDJkR1VKWVR2aDUzcTd5Ql9IdU1wMHpkSGhpeUFtMmZTOEh0VEhLcnhtRWJtcjR3dTFaanFGRTg4eTNkb2dSQXlOVVB0U0FjLWNsZk5fOHo3S2xyTkgwVFRURU1Ja0NfOWFnbDFXdTBkNmtXLTNmdw?oc=5",
+   "published_at": "2026-12-24T17:00:00+00:00",
+   "first_seen": "2026-12-25T11:17:22.727247+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Levantamento aerogeofísico em Goiás cobre mais de 10 mil km² e amplia pesquisa mineral - Cidades e Minerais",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONTBBbUhjYlRvdjQzbWtOcUV3amtGZnFMUEVxaFpiNXVEQ0Z0OXVOMFptTlBZNTE4TkdtaFNpbG01N25KT25uZFFWRHpYQUlHM09SSGpYMVBKUnNLNl9XSHB0WG9la0tnWkpVNXhGazV2NDJsS3lnejlHdHFYUlphWENWZmNPc041MllDelBKTk14VTJTS0FZRUtnZkFpZjVzQVU3aXNaYw?oc=5",
+   "published_at": "2026-12-24T12:09:00+00:00",
+   "first_seen": "2026-12-25T11:17:22.729096+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "cobre"
+   ]
+  },
+  {
+   "title": "Antes de assumir secretaria em Goiás, ex-diretor da Vale fez alerta sobre terras raras - Mais Goiás",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVU5WVy03Qy1VdGgxd21HWFpQNnBrdE5QaGdOQ213QUxYOXFYVTFoTDlkYzM1Z1VINl8xZnM3aVZLRDNDbW5peWVpWFJsc2ZLbXFycm5FSnVJRWMyNEpYaHBzaXRRci12OXdjQzZZVjRUX1Nlc1Jja05iWm4tLS1KZzdPVEszSERDZ0NrWGpRMTQxM3FVdGRKYXBiU29ieVpWVDZpa3NZeVctWVJ5WUtCZzlLZ3JqcWhaUmhJRDlqZk1CN1FjLTBDOXVTWHRkQQ?oc=5",
+   "published_at": "2026-12-24T12:09:00+00:00",
+   "first_seen": "2026-12-25T11:17:25.848426+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · terras raras",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
   {
    "title": "Quem está por trás da mineradora brasileira vendida por US$ 2,8 bilhões",
    "link": "https://exame.com/negocios/quem-esta-por-tras-da-mineradora-brasileira-vendida-por-us-28-bilhoes-2/",
@@ -100,6 +175,19 @@
    "substancias": [
     "terras_raras"
    ]
+  },
+  {
+   "title": "Fundições não comentam negócios com mina de Goiás suspeita de intoxicar vizinhos - Repórter Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2U5M290cHp0aktfQ3RDY2dGSjBuTmFCVnNvbVViVG5RSG1ua0tubnpuNGwzSnRpRHJmVG40eEdaQnNJVllJMHJIZFN4czA2TXU4TnVUMzFQNlFYYjJtM3UtSF8xNk9uMGZoYXpTN0RFdVJNb1Fxam9IcS1KRWRTaEhCMnBZVmRu?oc=5",
+   "published_at": "2026-12-22T08:00:00+00:00",
+   "first_seen": "2026-12-25T11:17:22.728198+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
   },
   {
    "title": "Minaçu: cidade em Goiás vira peça-chave na disputa por terras raras - cadernomercado.com.br",
@@ -448,6 +536,19 @@
    "substancias": []
   },
   {
+   "title": "Mineradora em GO tem vazamento de cianeto e funcionários são hospitalizados",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e50c5874e4d37813b0e3eaef9ea8b&url=https%3a%2f%2fwww.metropoles.com%2fbrasil%2fmineradora-em-go-tem-vazamento-de-cianeto-e-funcionarios-sao-hospitalizados&c=13411888760575397851&mkt=en-us",
+   "published_at": "2026-12-18T09:27:00+00:00",
+   "first_seen": "2026-12-25T11:17:25.340912+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
    "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol com algumas nuvens; chove rápido durante o dia e à noite",
    "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
    "published_at": "2026-12-18T05:31:23+00:00",
@@ -572,6 +673,21 @@
    "regiao_termo": "goias",
    "setorial": 1,
    "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Terras raras: mineradora que prevê investir R$ 4 bilhões em nova planta é autuada por irregularidades em pesquisa em Goiás",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e50c5874e4d37813b0e3eaef9ea8b&url=https%3a%2f%2fg1.globo.com%2fgo%2fgoias%2fnoticia%2f2026%2f12%2f16%2fterras-raras-mineradora-que-preve-investir-r-4-bilhoes-em-nova-planta-e-autuada-por-irregularidades-em-pesquisa-em-goias.ghtml&c=2942052879745490530&mkt=en-us",
+   "published_at": "2026-12-16T14:57:00+00:00",
+   "first_seen": "2026-12-25T11:17:25.341825+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
    "escopo": "regional",
    "tema": "mineracao",
    "substancias": [
@@ -2503,161 +2619,41 @@
    "escopo": "regional",
    "tema": "mineracao",
    "substancias": []
-  },
-  {
-   "title": "Goiás começa a exportar minérios das terras raras para os EUA - O Popular",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRXVtdnUtREE1UEp1SHdmVEVaZzE1b05mMjFHekQxQmdRbHNjb0NqSF9aeHVqY1ZrTnRva2dpbmc0YzhuLWhiZ2F2SVRqc0FqQnNISXZLZEt1aHVsNGh3VGlCMWEyTmhpUXJadEY5bVFxU3U3VTNUNjZXN1pleGNWejUwcHFjZHNhX00tUTl2MFBTcXVPLVg5ZzZGQ1FIYnZrTEtzeWhsbw?oc=5",
-   "published_at": "2026-11-12T21:23:52+00:00",
-   "first_seen": "2026-11-13T11:48:14.049512+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · Mara Rosa e Serra Verde",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Mineradora de Minaçu inicia exportações de terras raras para os EUA após aquisição pela USA Rare Earth - Jornal Somos",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMXRFekZlYm1INjhCM2d1ZmJxejB1cF9SNHoyajkxZ3czNDRuUTEySVYweVJqdjdxdFNWNkFZcmltTzBvanVJb1dZLWc4V2JrbUhFSjVwY1hjei1tWmFSYU5hYkJjVTlCRzhMd0hYSWhZRDVvRGtvaTliZVhQYlRkcGFaekFFQUdoaGNXODdHa3VoaXlnWWpRd2xwZE5qczg4dGN3V3NHcVA1NmxTWndMS0NkSHpaMkRKRVZUbEwxRXRxNEl3OFpSUVY2eGZfaDRoZm1CRDRJRnJTbVk?oc=5",
-   "published_at": "2026-11-12T17:22:13+00:00",
-   "first_seen": "2026-11-13T11:48:12.222288+00:00",
-   "regional": 1,
-   "regiao_termo": "minacu",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Terras raras: após aquisição de empresa norte-americana, mineradora de Goiás exporta minerais críticos em escala comercial para os EUA - www.educativaipora.com.br",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcFNTcGpOczJlcUJORmZPQmZ2ZkdHT1NYMHI5dUNkZjFFbUE1SnJ5RVBqLWQydXhzTmhVYWJONTlNRm1qbWpxdlNhblhYOVVKS1VweXRPeWo0ZTFsN29Uc085YkVDNFJjUEZpWm9DUEhtQjYzcGpJNjhJSkV1WUliUENpWmVKN2NEbUw2SWFaSGFib3VvX2E1TDdvZ3ZtNlFaUlBQWlFOV3gxVC1zbnMzcTdDWEtJVzdoU0s5RUxIU2hkSGNtOEdvd2FTVUtRZTVqanoyaXpMc0szM0tRUGI3TVNEY3J2bW9xeEptY3M4VkcyZ3RORV9KdUlYcGMtVFU?oc=5",
-   "published_at": "2026-11-12T17:03:55+00:00",
-   "first_seen": "2026-11-15T11:43:36.986034+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · Mara Rosa e Serra Verde",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Mina de terras raras em Goiás começa a exportar minério para os Estados Unidos - CBN Goiânia",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYTJBVWc3ZVFwMmhxUndLNkcxTTdSNXF2RkxkMWdXQVR1MnlkMVlic1BBV1c0alZ6bUJvZS1RTDZ0Zi1FNTJldEhZZ21GRk1jamV2ZjlVdHJkT3B4TS1mRV9ETzJXOEZhWnVqNzB5b3ZlalhlSThfbGRab2xMblNhSFR6Smo3NDVKRzZFOXl4aWRZUUs5QjZuWjNPQ1JVRWY3TXhYZ1FvMzJHUG1faTBmLWY1cHhjN3FwVDJxZTdGX2tYTzRYR25rSlJPdDZfTjZ6OUhuaEY2VjFKNWc3SlFrYkh3?oc=5",
-   "published_at": "2026-11-12T15:41:51+00:00",
-   "first_seen": "2026-11-13T11:48:12.222911+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Mineradora em Minaçu começa a vender carbonato misto de terras raras - G1",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcEpvOGFuZkIwQk9Ebmd3ZnlSRkVFODh5OTR1TjhWenR3aHpPYXBfbGY2STk5Mmx1R0JTcms5Q0pJeUZySXA3X3d3cDZGckkwZVU1aG1NSC1uNGFvR1Z4dV9OWGpHMVdnRVExVUE5bkVsalBqUlN0MmZzZnRpWHN4QmFheFhJNlJrZUI0cVRYNEtKRjcyTFBqc0IxdUlKaGU3NVpmaXZfWkNlSk9TTWRUR19OVVZkQmhvN3VMRTBiWlBzVTFPN2ZSczJNc0pMM050MWFZ0gHiAUFVX3lxTE1hbXlSRGRLVXNpRFlqSi1ETWF2NGVKaW96bjltSHo3Mjg3M3NIbURVTHhYSlBfQ2NZaWJtZEpJbk43ZE5sYzhMY2NkTjJuM0cxT3hVR2YzVGp1UkRyUDkyaUNhRGhySE5ldG90OVJIREgzVGJ2alZWaG5XY1NoQjMxanAxSDIwaUlWVkpXdzN1SW1Mb3pLYW9HMUs4WmxmbGlBcGRpV2hnSjIxcDllbGdUejJ0ZkY4dFdSUzRvT0dwblpQMldwM05UYks5WHlwenY2Wjc0a204UWdpWkZKeUhmVkE?oc=5",
-   "published_at": "2026-11-12T13:32:02+00:00",
-   "first_seen": "2026-11-13T11:48:15.383158+00:00",
-   "regional": 1,
-   "regiao_termo": "minacu",
-   "setorial": 1,
-   "fonte": "Busca · terras raras",
-   "escopo": "nacional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Terras raras: após aquisição de empresa norte-americana, mineradora de Goiás exporta minerais críticos em escala comercial para os EUA",
-   "link": "https://g1.globo.com/go/goias/noticia/2026/11/12/terras-raras-apos-aquisicao-de-empresa-norte-americana-mineradora-de-goias-exporta-minerais-criticos-em-escala-comercial-para-os-eua.ghtml",
-   "published_at": "2026-11-12T13:30:41+00:00",
-   "first_seen": "2026-11-13T11:47:33.755398+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "G1 Goiás",
-   "escopo": "regional",
-   "tema": "geral",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Terras raras: após aquisição de empresa norte-americana, mineradora de Goiás exporta minerais críticos em escala comercial para os EUA - G1",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQX3g4eTNJZjdaTTlYMmpMQ012c0JzcUJxbnE1NEdUN19vZ29pZmFya1A5Ymc5cFRpNElqbVQ2dDlpQTJnOUZEbVpDdjVhdGljTm5xeDUzVFlWQk9CNWwxaUNMQTF3NFpSN0w2TzlTc0RqYkh5bGk3T2hKQ3pkVGpZYndlNENFclZpMjlteWVySWc5TE1aaHFnb3BVc3g0TWEtdHd6MTZFTkZDQlY4NklPQTY5REc3VUUyMW9XcnRVV3AwOUxOMndqSVc5c0p4dE9DNFdvZmRaQkFaNHBFVV8xd2g2dGw1akFRMjRKMWFrdWNpLUtSNnlMWllCQ3BRdnBwV1NESXFNNEJEVjdvekJNYTB6V0lPUdIBpAJBVV95cUxPb1ZMWWlDZWFPUndmcWZKSE5SMnd1bVQxTXFEeEZzdTE2Tkl0VThXMWw1aktiQVVSbWpHOTdYX2tFU29JMGNwQTFfWG5vNUhHdi1LRVl2dkJDdGhMVk9XT0FrM1FhTjlPN3NpN2lrZG1jNkJYM2tZcE50MEFBbzJnTE5vOTByTFRpdERrNHYwODU2bVhaSGU4LTVTQ2FCUlpmY2tOR1ZaRHJycFRqMzZ6VkctWEVhcnY1UE5ZQlZxY0M3XzgyQ3BpU0kxRVJEN2NfYjJ5NExjRnN0SnBpeVRMZW5tN0VFUXVtZ3luTThHZ09jbExOZ1RTb3IwbHJscWFVTGFhQzNlNDVxZm5Yb3dMTDFBVzN0NzF4eE9LQVdWd2ZWZmt6?oc=5",
-   "published_at": "2026-11-12T13:30:41+00:00",
-   "first_seen": "2026-11-13T11:48:12.221605+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Terras raras: após aquisição de empresa norte-americana, mineradora de Goiás exporta minerais críticos em escala comercial para os EUA - lancegoias.com.br",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNakt5TmFqNUl6QUc4NGt4blBHa0pHMV84dU0zZU9zbnZGUUVHbVJWMnhCQko1a3JyejVzeUoyb3BGbTNJR0ZreDFzT0ZKTGJZMjZheHptVWNaYnRXMjN3RVVKaGJla0hwZkVFaVZJUW8tdUxfMzNXb2N1RGlQTTJXck5ORWtFRTE1Z2JZZlBnTXFYdGtqRjExS3hxVnBJMndlbFcwQkV2WDhpUlI1dU9Oamd1ZDcyWlpZWWNncnlvYXQxYXFhZDhmaXVrYWpFNHBCM2Jid0NJZFYyVEU2ZDhxcnhEYVRfVXV2blRBOW1pOXpMZFJmd3p4NFBHYlNlMUth?oc=5",
-   "published_at": "2026-11-12T13:30:41+00:00",
-   "first_seen": "2026-11-13T11:48:14.050860+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · Mara Rosa e Serra Verde",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
   }
  ],
  "tendencias": [],
- "total": 8790,
- "regionais": 1163,
- "setoriais": 8790,
- "regionais_setoriais": 1163,
- "fontes_vivas": 59,
+ "total": 8841,
+ "regionais": 1176,
+ "setoriais": 8841,
+ "regionais_setoriais": 1176,
+ "fontes_vivas": 60,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2727,
-  "ouro": 1995,
-  "cobre": 908,
-  "litio": 620,
+  "terras_raras": 2754,
+  "ouro": 2003,
+  "cobre": 910,
+  "litio": 622,
   "niquel": 231,
   "uranio": 143,
   "niobio": 63,
-  "fosfato": 54,
+  "fosfato": 55,
   "energia_eletrica": 12
  },
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 1613,
-   "novas": 63,
-   "regionais": 100,
-   "setoriais": 1613,
-   "regionais_setoriais": 100
+   "materias": 1655,
+   "novas": 42,
+   "regionais": 108,
+   "setoriais": 1655,
+   "regionais_setoriais": 108
   },
   {
    "mes": "2026-11",
-   "materias": 2017,
-   "novas": 3,
+   "materias": 2018,
+   "novas": 1,
    "regionais": 104,
-   "setoriais": 2017,
+   "setoriais": 2018,
    "regionais_setoriais": 104
   },
   {
@@ -2671,7 +2667,7 @@
   {
    "mes": "2026-09",
    "materias": 1211,
-   "novas": 1,
+   "novas": 0,
    "regionais": 43,
    "setoriais": 1211,
    "regionais_setoriais": 43
@@ -2679,7 +2675,7 @@
   {
    "mes": "2026-08",
    "materias": 343,
-   "novas": 1,
+   "novas": 0,
    "regionais": 87,
    "setoriais": 343,
    "regionais_setoriais": 87
@@ -2687,7 +2683,7 @@
   {
    "mes": "2026-07",
    "materias": 117,
-   "novas": 1,
+   "novas": 0,
    "regionais": 17,
    "setoriais": 117,
    "regionais_setoriais": 17
@@ -2702,18 +2698,18 @@
   },
   {
    "mes": "2026-05",
-   "materias": 242,
-   "novas": 2,
-   "regionais": 153,
-   "setoriais": 242,
-   "regionais_setoriais": 153
+   "materias": 243,
+   "novas": 1,
+   "regionais": 154,
+   "setoriais": 243,
+   "regionais_setoriais": 154
   },
   {
    "mes": "2026-04",
-   "materias": 193,
+   "materias": 194,
    "novas": 1,
    "regionais": 55,
-   "setoriais": 193,
+   "setoriais": 194,
    "regionais_setoriais": 55
   },
   {
@@ -2742,14 +2738,14 @@
   },
   {
    "mes": "anteriores",
-   "materias": 1042,
-   "novas": 5,
-   "regionais": 527,
-   "setoriais": 1042,
-   "regionais_setoriais": 527
+   "materias": 1048,
+   "novas": 6,
+   "regionais": 531,
+   "setoriais": 1048,
+   "regionais_setoriais": 531
   }
  ],
- "descartadas": 31885,
+ "descartadas": 32193,
  "veiculos": 57,
  "coleta_desde": "2026-09",
  "janela": "2026-01"
