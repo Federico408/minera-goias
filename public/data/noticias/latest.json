@@ -23,9 +23,24 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-25T11:17:29.198749+00:00",
+ "atualizado_em": "2026-12-26T10:46:56.769815+00:00",
  "ultima_execucao": "partial",
  "itens": [
+  {
+   "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Dia de sol com aumento de nuvens a partir da tarde; não chove",
+   "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-dia-de-sol-com-aumento-de-nuvens-a-partir-da-tarde-nao-chove.ghtml",
+   "published_at": "2026-12-26T05:32:59+00:00",
+   "first_seen": "2026-12-26T10:46:26.608373+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "G1 Goiás",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "ouro"
+   ]
+  },
   {
    "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
    "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
@@ -332,6 +347,21 @@
   },
   {
    "title": "Terras raras: como uma pequena cidade de Goiás virou peça-chave da disputa entre EUA e China - BBC News Brasil - BBC",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPcTIwWS03TEswLTRiM0dXNmFTWUIySDQwNkxCOWJlemQ4V2hNUS1sT2VuUkNlU1RZSUtIamZEZDNpUElYTXRDaXdncENIY2FFUWt2VzdTMzhDWXRUanpYZE0ta0lzNEdqUTlKVlRWS1N0U1o2SW1EanRENXloUTlZNDRTc2VDM0Q4T2lLbWlJTkxOT05EMU4xMGp2VXkxTHB2ci10ZWN2NEw5TE43V0xSWG8tbXpfUTNkRzB2b0dDR1RnSndCd080NVJEbTdVRHg2WGN4WDBqajJHZ29pX1E5OVF0MnZZT0twTnZ6QTNWNUR2WExjMGVfdzNfMXhJSnMyalNr?oc=5",
+   "published_at": "2026-12-21T09:17:42+00:00",
+   "first_seen": "2026-12-26T10:46:52.754969+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · terras raras",
+   "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Terras raras: como uma pequena cidade de Goiás virou peça-chave da disputa entre EUA e China - BBC News Brasil - BBC",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sV3hVZFJvQk9pN2ZVYWR6elFueWtwZzJROWMtdmRrMWV0YXUxWFM0Yk5tMkNwLVB2d3lVdWRTT1NmQzRFRUkwTkZ0RjJvYi1ieFJ5eUVZbERTbzU3Ym9PUEE5RQ?oc=5",
    "published_at": "2026-12-21T09:16:46+00:00",
    "first_seen": "2026-12-21T11:30:29.113724+00:00",
@@ -540,6 +570,19 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e50c5874e4d37813b0e3eaef9ea8b&url=https%3a%2f%2fwww.metropoles.com%2fbrasil%2fmineradora-em-go-tem-vazamento-de-cianeto-e-funcionarios-sao-hospitalizados&c=13411888760575397851&mkt=en-us",
    "published_at": "2026-12-18T09:27:00+00:00",
    "first_seen": "2026-12-25T11:17:25.340912+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Mineradora em GO tem vazamento de cianeto e funcionários são hospitalizados",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9b1b36be46cca03bde47fd2ebd5e&url=https%3a%2f%2fwww.metropoles.com%2fbrasil%2fmineradora-em-go-tem-vazamento-de-cianeto-e-funcionarios-sao-hospitalizados&c=13411888760575397851&mkt=en-us",
+   "published_at": "2026-12-18T09:27:00+00:00",
+   "first_seen": "2026-12-26T10:46:52.200282+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,
@@ -2576,92 +2619,49 @@
    "substancias": [
     "terras_raras"
    ]
-  },
-  {
-   "title": "Sondas de uma mineradora listada em Nova York acham terras raras em Goiás numa área 60% maior que a de setembro, com 4,3 km de extensão, mas só 22 de uns 180 furos já têm resultado",
-   "link": "https://mineracaobrasil.com/rare-earths-americas-homer-goias-60-mf13m-mhbb01/?utm_source=rss&utm_medium=rss&utm_campaign=rare-earths-americas-homer-goias-60-mf13m-mhbb01",
-   "published_at": "2026-11-13T19:59:37+00:00",
-   "first_seen": "2026-11-14T11:09:14.798331+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Mineração Brasil",
-   "escopo": "setorial",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Goiás começa a exportar terras raras para os EUA em acordo de 15 anos - Mais Goiás",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlozUGlYOFJkMWlQZzB3S2F0alUwWS1JbFVCa3otQVJSbnFFUGQ1Z3hDcWRfNkxobjVva25YSk14eWZ1dWJFdDJhNjNaWDVhYWo3UVZBb0ZfMTlKNGxENlZNb05HMzRnWVpqMVZvbEpXWUpVMzdjSmlra2pVOEhLT1JZMmdQYVZKM3I5UGk0SUJVOU5Ec09venRINGMwMFlkdExjVlU4YTZJNHRTRFpmX0hZMVJQQQ?oc=5",
-   "published_at": "2026-11-13T18:32:34+00:00",
-   "first_seen": "2026-11-14T11:09:42.518314+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Mineradora de Goiás inicia exportação comercial de minerais críticos para os Estados Unidos - Diário do Município Anápolis",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTmViaEEzMHN5Z2dETFFrTVZyZkYybnVxelNULVRlOUFlRGxvV1ZRTTA3cUFGbGJqaURtd3dGclRmMm5CLVFkVVZjblpLc3p0SzhaOEpNVm05aTBCR3hCeXZUaWdaaERvMDYyZGhxYXBCbkFyV2Vnanp1cTlqMUFMSXVaTm5XbWMwM0hjT25DZDFsb3NVRzE2bnZSVGtTMzUyUzl3dkdmcWxKd3BESkVDQ3labHhrNnRlLTdKWGZGN2wxLThweDJuX3Y3YzVjMUl0?oc=5",
-   "published_at": "2026-11-13T13:39:00+00:00",
-   "first_seen": "2026-11-14T11:09:42.517305+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
   }
  ],
  "tendencias": [],
- "total": 8841,
- "regionais": 1176,
- "setoriais": 8841,
- "regionais_setoriais": 1176,
+ "total": 8871,
+ "regionais": 1188,
+ "setoriais": 8871,
+ "regionais_setoriais": 1188,
  "fontes_vivas": 60,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2754,
-  "ouro": 2003,
-  "cobre": 910,
-  "litio": 622,
+  "terras_raras": 2768,
+  "ouro": 2009,
+  "cobre": 911,
+  "litio": 623,
   "niquel": 231,
   "uranio": 143,
   "niobio": 63,
   "fosfato": 55,
-  "energia_eletrica": 12
+  "energia_eletrica": 13
  },
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 1655,
-   "novas": 42,
-   "regionais": 108,
-   "setoriais": 1655,
-   "regionais_setoriais": 108
+   "materias": 1668,
+   "novas": 13,
+   "regionais": 111,
+   "setoriais": 1668,
+   "regionais_setoriais": 111
   },
   {
    "mes": "2026-11",
-   "materias": 2018,
+   "materias": 2019,
    "novas": 1,
    "regionais": 104,
-   "setoriais": 2018,
+   "setoriais": 2019,
    "regionais_setoriais": 104
   },
   {
    "mes": "2026-10",
-   "materias": 1773,
-   "novas": 0,
+   "materias": 1775,
+   "novas": 2,
    "regionais": 34,
-   "setoriais": 1773,
+   "setoriais": 1775,
    "regionais_setoriais": 34
   },
   {
@@ -2674,11 +2674,11 @@
   },
   {
    "mes": "2026-08",
-   "materias": 343,
-   "novas": 0,
-   "regionais": 87,
-   "setoriais": 343,
-   "regionais_setoriais": 87
+   "materias": 344,
+   "novas": 1,
+   "regionais": 88,
+   "setoriais": 344,
+   "regionais_setoriais": 88
   },
   {
    "mes": "2026-07",
@@ -2698,27 +2698,27 @@
   },
   {
    "mes": "2026-05",
-   "materias": 243,
-   "novas": 1,
-   "regionais": 154,
-   "setoriais": 243,
-   "regionais_setoriais": 154
+   "materias": 245,
+   "novas": 2,
+   "regionais": 156,
+   "setoriais": 245,
+   "regionais_setoriais": 156
   },
   {
    "mes": "2026-04",
-   "materias": 194,
-   "novas": 1,
-   "regionais": 55,
-   "setoriais": 194,
-   "regionais_setoriais": 55
+   "materias": 199,
+   "novas": 5,
+   "regionais": 58,
+   "setoriais": 199,
+   "regionais_setoriais": 58
   },
   {
    "mes": "2026-03",
-   "materias": 62,
-   "novas": 0,
-   "regionais": 20,
-   "setoriais": 62,
-   "regionais_setoriais": 20
+   "materias": 63,
+   "novas": 1,
+   "regionais": 21,
+   "setoriais": 63,
+   "regionais_setoriais": 21
   },
   {
    "mes": "2026-02",
@@ -2738,14 +2738,14 @@
   },
   {
    "mes": "anteriores",
-   "materias": 1048,
-   "novas": 6,
-   "regionais": 531,
-   "setoriais": 1048,
-   "regionais_setoriais": 531
+   "materias": 1053,
+   "novas": 5,
+   "regionais": 533,
+   "setoriais": 1053,
+   "regionais_setoriais": 533
   }
  ],
- "descartadas": 32193,
+ "descartadas": 32478,
  "veiculos": 57,
  "coleta_desde": "2026-09",
  "janela": "2026-01"

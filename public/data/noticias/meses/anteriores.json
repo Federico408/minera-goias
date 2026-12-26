@@ -1,6 +1,6 @@
 {
  "mes": "anteriores",
- "materias": 1048,
+ "materias": 1053,
  "itens": [
   {
    "title": "Royalties da mineração injetam R$ 112 milhões em Estados e Municípios limítrofes e afetados - www.gov.br",
@@ -2212,6 +2212,21 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e50c5874e4d37813b0e3eaef9ea8b&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2faura-minerals-closes-acquisition-minera-232700698.html&c=17845271592282636787&mkt=en-us",
    "published_at": "2025-12-01T15:26:00+00:00",
    "first_seen": "2026-12-25T11:17:25.342610+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Aura Minerals Closes the Acquisition of the Mineração Serra Grande Gold Mine in Goias, Brazil (“MSG”)",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9b1b36be46cca03bde47fd2ebd5e&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2faura-minerals-closes-acquisition-minera-232700698.html&c=17845271592282636787&mkt=en-us",
+   "published_at": "2025-12-01T15:26:00+00:00",
+   "first_seen": "2026-12-26T10:46:52.201337+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,
@@ -4844,6 +4859,19 @@
    "substancias": []
   },
   {
+   "title": "Vale says fire extinguished at Brazil terminal will not affect shipments - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM2VpRE9YQWVZU0ZfSVc2SHcxY1FWcXIzcXpNTWpjMVR3S1hiTVJISElqbkl1dnFwbG5RSzdkT2JhYnpWNU9yYTBwaGRXYUx4ckFBV0h1RUZWOWtHcU1XQ2s4OXBua1A5S0luZ3ZVekhyMlg5Y1I4TFpaVF9zV1FJa2dYb1NqS2ZxMi12akJ6b1A2NERKNFpkWWpZSXhvbVpHX1E?oc=5",
+   "published_at": "2025-09-09T07:00:00+00:00",
+   "first_seen": "2026-12-26T10:46:55.417177+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
    "title": "Diretor substituto da Agência Nacional de Mineração - www.gov.br",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcE8zX2hFczNJTWNhQ2duY2RwUU12R09ueEdiZGp3VWhLN2FNUmRocWp5Y2U4VEZlQVBnR1kwZUhDT0p5akF0OGU4LWVDMXZSV1F6dFpzYWppRi10VWUyNXhJd3d2QVRKVncxTVN2aldncEdYMWRRMktTblBESUtKOEJfYXRNTU5rU0lGRQ?oc=5",
    "published_at": "2025-09-08T17:32:10+00:00",
@@ -6491,6 +6519,21 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e50c5874e4d37813b0e3eaef9ea8b&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2faura-minerals-agrees-acquire-minera-110000961.html&c=16821160229421033576&mkt=en-us",
    "published_at": "2025-06-02T04:01:00+00:00",
    "first_seen": "2026-12-25T11:17:25.345823+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Aura Minerals Agrees to Acquire the Mineração Serra Grande Gold Mine in Goiás, Brazil",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9b1b36be46cca03bde47fd2ebd5e&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2faura-minerals-agrees-acquire-minera-110000961.html&c=16821160229421033576&mkt=en-us",
+   "published_at": "2025-06-02T04:01:00+00:00",
+   "first_seen": "2026-12-26T10:46:52.203319+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,
@@ -12184,6 +12227,21 @@
    "substancias": []
   },
   {
+   "title": "ANM aprova norma de combate à lavagem de dinheiro utilizando gemas, ouro e outros metais preciosos - www.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYU52Zy1EUlJHV2ZFd3pCdnpmQ3NDQU5raHNDNU9pZzVpalBlX3FXS3dkZ2dVZ29pc2VnVm1YRExCd0NuSGc4TXp2a1B6Z1pQZ0FBM3pyMVQ0NjgyZksxeVFuYmZFaWp3UURXSVl0ZUpsNE83NFFHMDc0cXZXUTdGNng2cGNuQ1J2bXVmaEh2amZCR0ZTUzZTb2hkQnEyR3RfQUVNT3lvTmhrdw?oc=5",
+   "published_at": "2023-02-22T08:00:00+00:00",
+   "first_seen": "2026-12-26T10:46:54.503530+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · ANM (site oficial)",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
    "title": "EXCLUSIVE: Brazil plans legislation to crack down on laundering of illegal gold - Reuters",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX2xHV041TW5jeXlKeThXWThWaFB3SkxXTW00WDQ5eFdMTGdZQ1lHZDN3YTRIam5DYWE0eVY1Z1JuWUM4bUV6azdwZ01NX0ZIVVM0elhQZC1jelJwQzlaR0xZQ3VOTURkWEhmTUF1WTNKRXBKeVZLaHctaFhuUm9MMjJMVjh6d2lLVlIzSENIeXZvbWIta1RzUGJybzV6QWFZYm5VV0ZsYWtJU1BlNlc0?oc=5",
    "published_at": "2023-02-16T08:00:00+00:00",
@@ -12962,6 +13020,19 @@
    "setorial": 1,
    "fonte": "Busca · ANM (site oficial)",
    "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "South32, Alcoa to restart Alumar aluminum smelter in Brazil - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNblEweHZlTnB3NGFkNVBELUZPYkxPbXg0dXVqRWNfdDJibUJNOTM2d2E2ZXA1QUJjLTVfaXFGZGZUOFJqZzNabDFXNTJWeVdCSjBzTmRQQVNpd1ozZU9BTXFIaEZldkZTSFJ2bXBfMlJ4b3pkaU9SX0lBQ09lVDU3SHRxZzkzVmZ5aWloQkYxRQ?oc=5",
+   "published_at": "2022-01-05T08:00:00+00:00",
+   "first_seen": "2026-12-26T10:46:55.417992+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
    "tema": "mineracao",
    "substancias": []
   },

@@ -1,6 +1,6 @@
 {
  "mes": "2026-04",
- "materias": 194,
+ "materias": 199,
  "itens": [
   {
    "title": "ANM nega recurso de Abdalla; direito minerário fica com LHG, dos irmãos Batista - Agência iNFRA",
@@ -1327,6 +1327,36 @@
    ]
   },
   {
+   "title": "Serra Verde: entenda tudo sobre a venda da mineradora brasileira de terras raras para os EUA",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9b1b36be46cca03bde47fd2ebd5e&url=https%3a%2f%2fwww.msn.com%2fpt-br%2fnoticias%2fbrasil%2fserra-verde-entenda-tudo-sobre-a-venda-da-mineradora-brasileira-de-terras-raras-para-os-eua%2far-AA21F62j&c=8930522291100895173&mkt=en-us",
+   "published_at": "2026-04-24T12:57:00+00:00",
+   "first_seen": "2026-12-26T10:46:52.199538+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Caiado acusa Lula de \"vender o Brasil\" depois de facilitar entrega de mineradora para os EUA",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9b1b36be46cca03bde47fd2ebd5e&url=https%3a%2f%2fwww.msn.com%2fpt-br%2fnoticias%2fbrasil%2fcaiado-acusa-lula-de-vender-o-brasil-depois-de-facilitar-entrega-de-mineradora-para-os-eua%2far-AA21Fnhh&c=86018891778937815&mkt=en-us",
+   "published_at": "2026-04-24T12:46:00+00:00",
+   "first_seen": "2026-12-26T10:46:52.204113+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
    "title": "Ministro diz que compra dos EUA de mineradora de terras raras em Goiás não deve avançar - OpiniãoCE",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTzh5aTZxWEhfR0ZWUThvQlNQOWxwS0pUMk9JS1V0NmI2QzhmZTFxQzN1bDktN2pLM3lMNGwxZ0ZHUGNtTEJwT1pGZi1HM3BJUTVIRGFBTU9iMFBYZC05WDg0TnhEZ3kxTU4yT0lKdU1TQ2x1YkYzOF9pbUNDcDFZWC1TaktyeEJiZEYyYmpKV1R2aU4yeW1hcTBKZlNtRjFLMDBpREo5ZEZ6RzlNbHhIV2M2TW91eFFQZHR6WXNzZ1NMTWtwM1BGUEYyOXV2Sy0wVFhB?oc=5",
    "published_at": "2026-04-24T07:00:00+00:00",
@@ -1473,6 +1503,21 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6aaed54effa44ed8a7cd8677eb9fc691&url=https%3a%2f%2ftribunahoje.com%2fnoticias%2fpolitica%2f2026%2f04%2f24%2f183352-deputados-do-psol-pedem-a-pgr-anulacao-de-venda-de-terras-raras-em-goias&c=7340897051136479187&mkt=pt-br",
    "published_at": "2026-04-23T17:00:00+00:00",
    "first_seen": "2026-09-19T18:32:47.559427+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Deputados do PSOL pedem à PGR anulação de venda de terras raras em Goiás",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9b1b36be46cca03bde47fd2ebd5e&url=https%3a%2f%2ftribunahoje.com%2fnoticias%2fpolitica%2f2026%2f04%2f24%2f183352-deputados-do-psol-pedem-a-pgr-anulacao-de-venda-de-terras-raras-em-goias&c=7340897051136479187&mkt=en-us",
+   "published_at": "2026-04-23T17:00:00+00:00",
+   "first_seen": "2026-12-26T10:46:52.204702+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,
@@ -1966,6 +2011,21 @@
    "setorial": 1,
    "fonte": "Busca · terras raras",
    "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Empresa americana compra mineradora em Goiás produtora de terras raras",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9b1b36be46cca03bde47fd2ebd5e&url=https%3a%2f%2fwww.correiobraziliense.com.br%2fbrasil%2f2026%2f04%2f7402056-empresa-americana-compra-mineradora-em-goias-produtora-de-terras-raras.html&c=11986235712761353244&mkt=en-us",
+   "published_at": "2026-04-20T10:00:00+00:00",
+   "first_seen": "2026-12-26T10:46:52.200887+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
    "tema": "mineracao",
    "substancias": [
     "terras_raras"
@@ -2627,6 +2687,19 @@
     "litio",
     "terras_raras"
    ]
+  },
+  {
+   "title": "Vale to build iron ore processing plant focused on tailings - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOFAtemNRa2RjblZCdmhhYVJ5bW1BZFVlTGZvZVEwc2hJOHdkcTlGU1hqX0w2S0RJczhySHMyNWs0eklkVkZ5T0pHZVNCRV9QV0M1UzhyNENfa1lUYl9tQ2dxaGItN1VtNlpvRUVzOXZLeTJPYXVOWU41UktlLWVBYVFhX3hsd0ozWVAzVURxRUJJdHBEb2c?oc=5",
+   "published_at": "2026-04-10T07:00:00+00:00",
+   "first_seen": "2026-12-26T10:46:55.416382+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": []
   },
   {
    "title": "1ª turma do STF mantém anulação de \"CPI da Mineração\" no Pará - Migalhas",
