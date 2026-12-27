@@ -23,9 +23,24 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-26T10:46:56.769815+00:00",
+ "atualizado_em": "2026-12-27T10:55:26.309108+00:00",
  "ultima_execucao": "partial",
  "itens": [
+  {
+   "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol com algumas nuvens; não chove",
+   "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-com-algumas-nuvens-nao-chove.ghtml",
+   "published_at": "2026-12-27T05:32:57+00:00",
+   "first_seen": "2026-12-27T10:54:56.429490+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "G1 Goiás",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "ouro"
+   ]
+  },
   {
    "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Dia de sol com aumento de nuvens a partir da tarde; não chove",
    "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-dia-de-sol-com-aumento-de-nuvens-a-partir-da-tarde-nao-chove.ghtml",
@@ -2604,37 +2619,22 @@
    "substancias": [
     "terras_raras"
    ]
-  },
-  {
-   "title": "Goiás envia primeira remessa comercial de terras raras aos EUA em acordo de 15 anos com o Departamento de Guerra - Tribuna do Planalto",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV3VSeG1KQUFLTll6R2VPYmZoM21ISkEwX1k3R2RqOG9lVTQ2a3pyTGNmRENiS05qS3RBTXNVNGluS1p5N21KbC1SVG1VRFVROWswcG5yT08tOGVTdlZFV3VscDRRakVhV2xuQ1o0ZTlfRG5uWTFuUUpEYmpITU1mQ1VlRmczaktqc3lQalREOF9OblhrVjV0Uy10WEJNazliY1hGNTdDRGs0TzRsNk1LNkJValpXbFIwT0Qya0d0V3RDbW1lLUIzVGZXTXNjbEhlMWpvTkJXOFJqZTd4WGpz?oc=5",
-   "published_at": "2026-11-13T20:36:00+00:00",
-   "first_seen": "2026-11-14T11:09:44.739710+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · terras raras",
-   "escopo": "nacional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
   }
  ],
  "tendencias": [],
- "total": 8871,
- "regionais": 1188,
- "setoriais": 8871,
- "regionais_setoriais": 1188,
+ "total": 8902,
+ "regionais": 1196,
+ "setoriais": 8902,
+ "regionais_setoriais": 1196,
  "fontes_vivas": 60,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2768,
-  "ouro": 2009,
-  "cobre": 911,
-  "litio": 623,
-  "niquel": 231,
-  "uranio": 143,
+  "terras_raras": 2775,
+  "ouro": 2017,
+  "cobre": 912,
+  "litio": 625,
+  "niquel": 232,
+  "uranio": 144,
   "niobio": 63,
   "fosfato": 55,
   "energia_eletrica": 13
@@ -2642,24 +2642,24 @@
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 1668,
-   "novas": 13,
-   "regionais": 111,
-   "setoriais": 1668,
-   "regionais_setoriais": 111
+   "materias": 1682,
+   "novas": 14,
+   "regionais": 112,
+   "setoriais": 1682,
+   "regionais_setoriais": 112
   },
   {
    "mes": "2026-11",
-   "materias": 2019,
+   "materias": 2020,
    "novas": 1,
    "regionais": 104,
-   "setoriais": 2019,
+   "setoriais": 2020,
    "regionais_setoriais": 104
   },
   {
    "mes": "2026-10",
    "materias": 1775,
-   "novas": 2,
+   "novas": 0,
    "regionais": 34,
    "setoriais": 1775,
    "regionais_setoriais": 34
@@ -2674,18 +2674,18 @@
   },
   {
    "mes": "2026-08",
-   "materias": 344,
+   "materias": 345,
    "novas": 1,
-   "regionais": 88,
-   "setoriais": 344,
-   "regionais_setoriais": 88
+   "regionais": 89,
+   "setoriais": 345,
+   "regionais_setoriais": 89
   },
   {
    "mes": "2026-07",
-   "materias": 117,
-   "novas": 0,
+   "materias": 118,
+   "novas": 1,
    "regionais": 17,
-   "setoriais": 117,
+   "setoriais": 118,
    "regionais_setoriais": 17
   },
   {
@@ -2698,26 +2698,26 @@
   },
   {
    "mes": "2026-05",
-   "materias": 245,
+   "materias": 247,
    "novas": 2,
-   "regionais": 156,
-   "setoriais": 245,
-   "regionais_setoriais": 156
+   "regionais": 158,
+   "setoriais": 247,
+   "regionais_setoriais": 158
   },
   {
    "mes": "2026-04",
-   "materias": 199,
-   "novas": 5,
+   "materias": 201,
+   "novas": 2,
    "regionais": 58,
-   "setoriais": 199,
+   "setoriais": 201,
    "regionais_setoriais": 58
   },
   {
    "mes": "2026-03",
-   "materias": 63,
+   "materias": 64,
    "novas": 1,
    "regionais": 21,
-   "setoriais": 63,
+   "setoriais": 64,
    "regionais_setoriais": 21
   },
   {
@@ -2738,14 +2738,14 @@
   },
   {
    "mes": "anteriores",
-   "materias": 1053,
-   "novas": 5,
-   "regionais": 533,
-   "setoriais": 1053,
-   "regionais_setoriais": 533
+   "materias": 1062,
+   "novas": 9,
+   "regionais": 537,
+   "setoriais": 1062,
+   "regionais_setoriais": 537
   }
  ],
- "descartadas": 32478,
+ "descartadas": 32724,
  "veiculos": 57,
  "coleta_desde": "2026-09",
  "janela": "2026-01"

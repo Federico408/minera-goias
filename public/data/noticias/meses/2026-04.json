@@ -1,6 +1,6 @@
 {
  "mes": "2026-04",
- "materias": 199,
+ "materias": 201,
  "itens": [
   {
    "title": "ANM nega recurso de Abdalla; direito minerário fica com LHG, dos irmãos Batista - Agência iNFRA",
@@ -1342,6 +1342,21 @@
    ]
   },
   {
+   "title": "Serra Verde: entenda tudo sobre a venda da mineradora brasileira de terras raras para os EUA",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ee99738f440aa8ee60f242da092e&url=https%3a%2f%2fwww.msn.com%2fpt-br%2fnoticias%2fbrasil%2fserra-verde-entenda-tudo-sobre-a-venda-da-mineradora-brasileira-de-terras-raras-para-os-eua%2far-AA21F62j&c=8930522291100895173&mkt=en-us",
+   "published_at": "2026-04-24T12:57:00+00:00",
+   "first_seen": "2026-12-27T10:55:22.188816+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
    "title": "Caiado acusa Lula de \"vender o Brasil\" depois de facilitar entrega de mineradora para os EUA",
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9b1b36be46cca03bde47fd2ebd5e&url=https%3a%2f%2fwww.msn.com%2fpt-br%2fnoticias%2fbrasil%2fcaiado-acusa-lula-de-vender-o-brasil-depois-de-facilitar-entrega-de-mineradora-para-os-eua%2far-AA21Fnhh&c=86018891778937815&mkt=en-us",
    "published_at": "2026-04-24T12:46:00+00:00",
@@ -2562,6 +2577,19 @@
    "substancias": [
     "litio"
    ]
+  },
+  {
+   "title": "Vale books best first-quarter iron ore sales in eight years - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRWVOaE12SGYtTVJGSU9KRGhUVjJlZXBGelMycWpubGpkM1ZQMjRBTTkxT3kzV2x3b2VEUGNZRzNPSW1oQ3JLOWVWN2JZTU1wbl9oN2tYN3ZyRDRJV1dIS0ZEM0VNc2hlanpjZzlVWnRDMHp0X3FLWm4xVFliWUhNeU1zdG8?oc=5",
+   "published_at": "2026-04-16T07:00:00+00:00",
+   "first_seen": "2026-12-27T10:55:25.092211+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": []
   },
   {
    "title": "Mineração em Goiás: Lei usurpa competência da União - Migalhas",

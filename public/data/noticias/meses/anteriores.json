@@ -1,6 +1,6 @@
 {
  "mes": "anteriores",
- "materias": 1053,
+ "materias": 1062,
  "itens": [
   {
    "title": "Royalties da mineração injetam R$ 112 milhões em Estados e Municípios limítrofes e afetados - www.gov.br",
@@ -2227,6 +2227,21 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9b1b36be46cca03bde47fd2ebd5e&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2faura-minerals-closes-acquisition-minera-232700698.html&c=17845271592282636787&mkt=en-us",
    "published_at": "2025-12-01T15:26:00+00:00",
    "first_seen": "2026-12-26T10:46:52.201337+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Aura Minerals Closes the Acquisition of the Mineração Serra Grande Gold Mine in Goias, Brazil (“MSG”)",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ee99738f440aa8ee60f242da092e&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2faura-minerals-closes-acquisition-minera-232700698.html&c=17845271592282636787&mkt=en-us",
+   "published_at": "2025-12-01T15:26:00+00:00",
+   "first_seen": "2026-12-27T10:55:22.187254+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,
@@ -5840,6 +5855,19 @@
    "substancias": []
   },
   {
+   "title": "Brasmin 2025: feira da indústria de mineração contará com palestras e debates em Goiânia",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ee99738f440aa8ee60f242da092e&url=https%3a%2f%2fg1.globo.com%2fgo%2fgoias%2fnoticia%2f2025%2f06%2f03%2fbrasmin-2025-feira-da-industria-de-mineracao-contara-com-palestras-e-debates-em-goiania.ghtml&c=15020072343070365445&mkt=en-us",
+   "published_at": "2025-06-03T06:43:00+00:00",
+   "first_seen": "2026-12-27T10:55:22.191770+00:00",
+   "regional": 1,
+   "regiao_termo": "goiania",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
    "title": "Aura Minerals Agrees to Acquire the Mineração Serra Grande Gold Mine in Goiás, Brazil",
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6aaee72e402a4acfa6f97ce0d1b37450&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2faura-minerals-agrees-acquire-minera-110000961.html&c=16821160229421033576&mkt=en-us",
    "published_at": "2025-06-02T04:01:00+00:00",
@@ -6545,6 +6573,21 @@
    ]
   },
   {
+   "title": "Aura Minerals Agrees to Acquire the Mineração Serra Grande Gold Mine in Goiás, Brazil",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ee99738f440aa8ee60f242da092e&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2faura-minerals-agrees-acquire-minera-110000961.html&c=16821160229421033576&mkt=en-us",
+   "published_at": "2025-06-02T04:01:00+00:00",
+   "first_seen": "2026-12-27T10:55:22.190520+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
    "title": "AngloGold Ashanti Agrees to the Sale of the Mineração Serra Grande Mine",
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cfd0d164a4b27925d8bd177d37688&url=https%3a%2f%2fwww.businesswire.com%2fnews%2fhome%2f20250602105815%2fen%2fAngloGold-Ashanti-Agrees-to-the-Sale-of-the-Minerao-Serra-Grande-Mine&c=1923846645354061380&mkt=en-us",
    "published_at": "2025-06-02T00:10:00+00:00",
@@ -6562,6 +6605,19 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e50c5874e4d37813b0e3eaef9ea8b&url=https%3a%2f%2fwww.businesswire.com%2fnews%2fhome%2f20250602105815%2fen%2fAngloGold-Ashanti-Agrees-to-the-Sale-of-the-Minerao-Serra-Grande-Mine&c=1923846645354061380&mkt=en-us",
    "published_at": "2025-06-02T00:10:00+00:00",
    "first_seen": "2026-12-25T11:17:25.347056+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "AngloGold Ashanti Agrees to the Sale of the Mineração Serra Grande Mine",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ee99738f440aa8ee60f242da092e&url=https%3a%2f%2fwww.businesswire.com%2fnews%2fhome%2f20250602105815%2fen%2fAngloGold-Ashanti-Agrees-to-the-Sale-of-the-Minerao-Serra-Grande-Mine&c=1923846645354061380&mkt=en-us",
+   "published_at": "2025-06-02T00:10:00+00:00",
+   "first_seen": "2026-12-27T10:55:22.192746+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -7340,6 +7396,21 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e50c5874e4d37813b0e3eaef9ea8b&url=https%3a%2f%2fwww.nasdaq.com%2fpress-release%2faura-minerals-agrees-acquire-mineracao-serra-grande-gold-mine-goias-brazil-2025-06-02&c=4849492903426942237&mkt=en-us",
    "published_at": "2025-06-02T00:00:00+00:00",
    "first_seen": "2026-12-25T11:17:25.349209+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Aura Minerals Agrees to Acquire the Mineração Serra Grande Gold Mine in Goiás, Brazil",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ee99738f440aa8ee60f242da092e&url=https%3a%2f%2fwww.nasdaq.com%2fpress-release%2faura-minerals-agrees-acquire-mineracao-serra-grande-gold-mine-goias-brazil-2025-06-02&c=4849492903426942237&mkt=en-us",
+   "published_at": "2025-06-02T00:00:00+00:00",
+   "first_seen": "2026-12-27T10:55:22.195521+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,
@@ -11369,6 +11440,32 @@
    ]
   },
   {
+   "title": "Brazil’s Lula slams miner Vale over 2019 Brumadinho disaster - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ0o1LTNYcC1TOERmYW5Db0lIY3hDU2dGbU5SNTctdUE5ZVM2NjlfSGFTTEctazdpemtGTmtjM1RzWTFVVEJ6WmdBN1h1UU5LZXJfb1ZxaWJTcHlBMkY5N0tYZGYwRFRnLU5JMlZ4UXFjd1MzN1BpQWZ6NGFSUVJsRmVhVjU5U1Y4SHBha0gwaS0?oc=5",
+   "published_at": "2024-01-25T08:00:00+00:00",
+   "first_seen": "2026-12-27T10:55:25.094388+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Brazil judge orders Vale, BHP and Samarco to pay $9.7 billion in damages - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZTZrckVLMHBZd184Ykptc0lzTzg2b1RfQUFZZ3Y3MlFnaWxHNURhSGFGQUZxMDZUQlNXeUUxX25XaEdHNE00TnFXeFl6SUVrOUh3bWE2dDR2TnhWTmFCYUJLS2Y2TmZ5X01TQWFESWZyOENFMHVxTlFSc0ZrcUEtYURDTENHZlJBaUNvTjNlZ2V0V1I1VktjaE5kSzk4UQ?oc=5",
+   "published_at": "2024-01-25T08:00:00+00:00",
+   "first_seen": "2026-12-27T10:55:25.095490+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
    "title": "Mineradoras podem ter sonegado R$ 35 bilhões em CFEM nos últimos cinco anos - Observatório da Mineração",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNXBodWJqU3lEcmxaZGxhN3RtZDBBTFZMeVJ3QkJCS0VqMlNXQmh1VlRSdXhuRm1KbkdOSTlrX1BicHpLSEZUaVlhOGtYdUtUV1RYMXlqMGJBYzI3VzFvc3dGNnBtUElUSDhMLTFqQ2RjdXI2WWY2X0dwWlA2ZUlhdkR5Qkt5LU1EdkNyLTVUVWx5amc3V0Fhd3lTQ3lqMGFOU0pZNW9aY25VQk1LNE0xMGE3Vnk?oc=5",
    "published_at": "2024-01-15T11:35:01+00:00",
@@ -13582,6 +13679,19 @@
    "substancias": []
   },
   {
+   "title": "Vale’s Mangaratiba iron ore terminal in Brazil reopens - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONHBNNFBHRVlfVkY2cVBlX2hSLTVrRmZITlJYT0NiMWNHOEtrVzh5QUJPZUNjZk9ZbHlqRG5DRDNrcmpnTkt6cHNDa0hiWWNsdEg0Z1YzVFA1NW5Xa1FONXloU2hOVG5QRHlQdkNCT0ZaREtWLVpKYjgxWjdYcFNfdG9tTllEZDhh?oc=5",
+   "published_at": "2021-04-22T07:00:00+00:00",
+   "first_seen": "2026-12-27T10:55:25.096619+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
    "title": "Economia Mineral — Agência Nacional de Mineração - www.gov.br",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YMVdjNkZ1bG1EMGI0R0tNcGw3bS1SS0RNT3YtbFBpUGppdFl5Nnd2c3o3Ri1rRWVvR3RmYlhwbkIwWk00QktLOTZ3OGdDaFpWNF92Mlg0aDNDRFhTWVpodVpBc2g?oc=5",
    "published_at": "2021-04-21T04:29:31+00:00",
@@ -13673,6 +13783,19 @@
    "setorial": 1,
    "fonte": "Busca · ANM, lavra e outorga",
    "escopo": "nacional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Landslide at Vale mine in Brazil kills person near location of 2019 dam disaster - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWnJmVkFEUEhFazY5NF9WQ2ZieHFPU1QtNVQwOFpSYmN1U0VWT2NyMzhPUXBXTWRSS3lENm8tS1VmTkUwZWgwY3hDR1Z3dEM3c0tJTXhPZmdyMUlPaTZySV9reXdWQ0NxSHdUbVRUX214ajIyalFvTHl6dlVoZGZLLU1BbWtBaVJVa3VtYTUxVUh0TlY3bzV2ckw5cTAxLWowQVNWVVJGRkF1Z0xx?oc=5",
+   "published_at": "2020-12-20T18:58:59+00:00",
+   "first_seen": "2026-12-27T10:55:25.097665+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
    "tema": "mineracao",
    "substancias": []
   },
