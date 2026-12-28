@@ -1,6 +1,6 @@
 {
  "mes": "2026-11",
- "materias": 2020,
+ "materias": 2052,
  "itens": [
   {
    "title": "From moving rocks to moving ions: Axel REE’s bid to reshape rare earths mining in Brazil - Proactive financial news",
@@ -51,6 +51,19 @@
    "link": "https://mineracaobrasil.com/anm-registra-2-357-alvaras-de-pesquisa-mineral-e-178-portarias-de-lavra-em-tres-meses-veja-os-numeros-da-mineracao-nmb91/?utm_source=rss&utm_medium=rss&utm_campaign=anm-registra-2-357-alvaras-de-pesquisa-mineral-e-178-portarias-de-lavra-em-tres-meses-veja-os-numeros-da-mineracao-nmb91",
    "published_at": "2026-11-30T22:31:55+00:00",
    "first_seen": "2026-12-01T22:09:44.062186+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "ANM registra 2.357 alvarás de pesquisa mineral e 178 portarias de lavra em três meses; veja os números da mineração",
+   "link": "https://mineracaobrasil.com/anm-registra-2-357-alvaras-de-pesquisa-mineral-e-178-portarias-de-lavra-em-tres-meses-veja-os-numeros-da-mineracao-nmb91/",
+   "published_at": "2026-11-30T22:31:55+00:00",
+   "first_seen": "2026-12-28T12:44:42.091650+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -4642,6 +4655,19 @@
    "substancias": []
   },
   {
+   "title": "PF mobiliza 230 policiais em Minas Gerais para investigar esquema suspeito de movimentar 5,74 milhões de toneladas de minério de ferro; Justiça autoriza bloqueio de até R$ 2 bilhões",
+   "link": "https://mineracaobrasil.com/pf-mobiliza-230-policiais-em-minas-gerais-para-investigar-esquema-suspeito-de-movimentar-574-milhoes-de-toneladas-de-minerio-de-ferro-justica-autoriza-bloqueio-de-ate-r-2-bilhoes-fcmo87/",
+   "published_at": "2026-11-25T15:10:45+00:00",
+   "first_seen": "2026-12-28T12:44:42.093148+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
    "title": "New Found Gold intersects 110.47 g/t gold at Queensway",
    "link": "https://www.canadianminingjournal.com/news/new-found-gold-intersects-110-47-g-t-gold-at-queensway/",
    "published_at": "2026-11-25T14:58:04+00:00",
@@ -5472,6 +5498,21 @@
    ]
   },
   {
+   "title": "Mina de cobre no Pará que produziu quase 9 mil toneladas em três meses tem extração interditada e recebe multas de R$ 16,9 milhões após vazamento de efluente industrial ácido",
+   "link": "https://mineracaobrasil.com/mina-de-cobre-no-para-que-produziu-quase-9-mil-toneladas-em-tres-meses-tem-extracao-interditada-e-recebe-multas-de-r-169-milhoes-apos-vazamento-de-efluente-industrial-acido-nmb91/",
+   "published_at": "2026-11-24T23:51:33+00:00",
+   "first_seen": "2026-12-28T12:44:42.094938+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "cobre"
+   ]
+  },
+  {
    "title": "Mining and finance veteran joins Evolution board",
    "link": "https://www.australianmining.com.au/mining-and-finance-veteran-joins-evolution-board/",
    "published_at": "2026-11-24T23:47:38+00:00",
@@ -6011,6 +6052,22 @@
    "link": "https://mineracaobrasil.com/canadense-perfura-solo-de-pernambuco-encontra-mais-de-10-metros-de-rocha-com-impressionantes-1175-de-cobre-alem-de-ouro-e-zinco-e-amplia-pesquisas-em-corredor-mineral-de-3-km-fcmo87/?utm_source=rss&utm_medium=rss&utm_campaign=canadense-perfura-solo-de-pernambuco-encontra-mais-de-10-metros-de-rocha-com-impressionantes-1175-de-cobre-alem-de-ouro-e-zinco-e-amplia-pesquisas-em-corredor-mineral-de-3-km-fcmo87",
    "published_at": "2026-11-24T16:27:18+00:00",
    "first_seen": "2026-11-25T13:47:52.107088+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "cobre",
+    "ouro"
+   ]
+  },
+  {
+   "title": "Canadense perfura solo de Pernambuco, encontra mais de 10 metros de rocha com impressionantes 11,75% de cobre, além de ouro e zinco, e amplia pesquisas em corredor mineral de 3 km",
+   "link": "https://mineracaobrasil.com/canadense-perfura-solo-de-pernambuco-encontra-mais-de-10-metros-de-rocha-com-impressionantes-1175-de-cobre-alem-de-ouro-e-zinco-e-amplia-pesquisas-em-corredor-mineral-de-3-km-fcmo87/",
+   "published_at": "2026-11-24T16:27:18+00:00",
+   "first_seen": "2026-12-28T12:44:42.097015+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -6814,6 +6871,22 @@
    ]
   },
   {
+   "title": "Mina de cobre e ouro em Goiás inicia construção de novo moinho e já concluiu 15% das obras; Lundin projeta aumentar recuperação dos metais e operar equipamento no fim de 2027",
+   "link": "https://mineracaobrasil.com/mina-de-cobre-e-ouro-em-goias-inicia-construcao-de-novo-moinho-e-ja-concluiu-15-das-obras-lundin-projeta-aumentar-recuperacao-dos-metais-e-operar-equipamento-no-fim-de-2027-nmb91/",
+   "published_at": "2026-11-24T00:56:43+00:00",
+   "first_seen": "2026-12-28T12:44:42.099052+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "cobre",
+    "ouro"
+   ]
+  },
+  {
    "title": "Apollo Hill gold project faces delay as approval process lengthens",
    "link": "https://www.australianmining.com.au/apollo-hill-gold-project-faces-delay-as-approval-process-lengthens/",
    "published_at": "2026-11-24T00:49:21+00:00",
@@ -7102,6 +7175,21 @@
    "link": "https://mineracaobrasil.com/bhp-anuncia-plano-de-ate-us-174-bilhoes-para-dobrar-producao-de-cobre-na-australia-ate-2040-e-chegar-a-650-mil-toneladas-anuais-com-megaprojeto-em-olympic-dam-fcmo87/?utm_source=rss&utm_medium=rss&utm_campaign=bhp-anuncia-plano-de-ate-us-174-bilhoes-para-dobrar-producao-de-cobre-na-australia-ate-2040-e-chegar-a-650-mil-toneladas-anuais-com-megaprojeto-em-olympic-dam-fcmo87",
    "published_at": "2026-11-23T19:31:41+00:00",
    "first_seen": "2026-11-24T14:29:25.659902+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "cobre"
+   ]
+  },
+  {
+   "title": "BHP anuncia plano de até US$ 17,4 bilhões para dobrar produção de cobre na Austrália até 2040 e chegar a 650 mil toneladas anuais com megaprojeto em Olympic Dam",
+   "link": "https://mineracaobrasil.com/bhp-anuncia-plano-de-ate-us-174-bilhoes-para-dobrar-producao-de-cobre-na-australia-ate-2040-e-chegar-a-650-mil-toneladas-anuais-com-megaprojeto-em-olympic-dam-fcmo87/",
+   "published_at": "2026-11-23T19:31:41+00:00",
+   "first_seen": "2026-12-28T12:44:42.100681+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -8471,6 +8559,22 @@
    ]
   },
   {
+   "title": "Quênia entrega vantagem a consórcio dos EUA por depósito de terras raras e nióbio avaliado em até US$ 62 bilhões, mas disputa jurídica e floresta sagrada travam o projeto",
+   "link": "https://mineracaobrasil.com/quenia-entrega-vantagem-a-consorcio-dos-eua-por-deposito-de-terras-raras-e-niobio-avaliado-em-ate-us-62-bilhoes-mas-disputa-juridica-e-floresta-sagrada-travam-o-projeto-fcmo87/",
+   "published_at": "2026-11-22T09:14:24+00:00",
+   "first_seen": "2026-12-28T12:44:42.102676+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "niobio",
+    "terras_raras"
+   ]
+  },
+  {
    "title": "A Tailândia planeja proibir a exportação de produtos químicos usados ​​na mineração de terras raras para evitar a poluição. - Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM2MxbHJPSUhMaEM5NW5sS1AwZTdtQTdndFlpR2Y0RnAwSHBlM2R1aXljTWFMdG00eUNUY1JDc1hsdnh3R1Z2ajVJYk1FOVRPUHIwLVVSSDdlRkFGZXl2R2pWaE40YlFmRWhjb2c1MTIzMGVOeGlKMzdaRnBkZ2UxZFNwZ1pUeElPYVAwaXM0NjRBSTJyU240N18xVVdsZUVYd0E?oc=5",
    "published_at": "2026-11-22T09:00:02+00:00",
@@ -8590,10 +8694,41 @@
    ]
   },
   {
+   "title": "Japão vai testar mineração de lama a 6 km de profundidade por 50 dias para buscar terras raras e reduzir a dependência da China, com meta de até 350 toneladas diárias",
+   "link": "https://mineracaobrasil.com/japao-vai-testar-mineracao-de-lama-a-6-km-de-profundidade-por-50-dias-para-buscar-terras-raras-e-reduzir-a-dependencia-da-china-com-meta-de-ate-350-toneladas-diarias-fcmo87/",
+   "published_at": "2026-11-22T01:18:08+00:00",
+   "first_seen": "2026-12-28T12:44:42.106016+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
    "title": "Moradores de Araxá veem a St George marcar para terça (24) o início das obras de um centro de pesquisa de R$ 25 milhões no antigo Cefet-MG, com planta-piloto para até 300 kg de minério de nióbio e terras raras por hora",
    "link": "https://mineracaobrasil.com/st-george-centro-pesquisa-araxa-ufcimg-niobio-terras-raras/?utm_source=rss&utm_medium=rss&utm_campaign=st-george-centro-pesquisa-araxa-ufcimg-niobio-terras-raras",
    "published_at": "2026-11-22T01:00:08+00:00",
    "first_seen": "2026-11-22T12:12:29.207563+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "niobio",
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Moradores de Araxá veem a St George marcar para terça (24) o início das obras de um centro de pesquisa de R$ 25 milhões no antigo Cefet-MG, com planta-piloto para até 300 kg de minério de nióbio e terras raras por hora",
+   "link": "https://mineracaobrasil.com/st-george-centro-pesquisa-araxa-ufcimg-niobio-terras-raras/",
+   "published_at": "2026-11-22T01:00:08+00:00",
+   "first_seen": "2026-12-28T12:44:42.107331+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -8681,10 +8816,38 @@
    ]
   },
   {
+   "title": "Contrato de terras raras extraídas em Goiás reserva produção inicial para comprador ligado aos EUA e exige aval do Pentágono para mudança de controle em empresa do grupo",
+   "link": "https://mineracaobrasil.com/contrato-de-terras-raras-extraidas-em-goias-reserva-producao-inicial-para-comprador-ligado-aos-eua-e-exige-aval-do-pentagono-para-mudanca-de-controle-em-empresa-do-grupo-nmb91/",
+   "published_at": "2026-11-21T22:52:27+00:00",
+   "first_seen": "2026-12-28T12:44:42.108761+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
    "title": "Moradores de Corumbá veem um projeto na Câmara cobrar das mineradoras, donas de 36 concessões de ferro e manganês no entorno da cidade, a conta mensal da CFEM e a situação das barragens, sob multa de até 10 mil UFIC",
    "link": "https://mineracaobrasil.com/projeto-lei-fiscalizacao-mineracao-corumba-cfem-barragens/?utm_source=rss&utm_medium=rss&utm_campaign=projeto-lei-fiscalizacao-mineracao-corumba-cfem-barragens",
    "published_at": "2026-11-21T22:50:07+00:00",
    "first_seen": "2026-11-22T12:12:29.209922+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Moradores de Corumbá veem um projeto na Câmara cobrar das mineradoras, donas de 36 concessões de ferro e manganês no entorno da cidade, a conta mensal da CFEM e a situação das barragens, sob multa de até 10 mil UFIC",
+   "link": "https://mineracaobrasil.com/projeto-lei-fiscalizacao-mineracao-corumba-cfem-barragens/",
+   "published_at": "2026-11-21T22:50:07+00:00",
+   "first_seen": "2026-12-28T12:44:42.109713+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -8709,10 +8872,38 @@
    ]
   },
   {
+   "title": "Quem vive em Itaituba, no oeste do Pará, vê a canadense Cabral Gold elevar para 3,51 milhões de onças, cerca de 109 toneladas, o ouro estimado em Cuiú Cuiú, mina que já vende ouro desde setembro",
+   "link": "https://mineracaobrasil.com/cabral-gold-cuiu-cuiu-ouro-itaituba-109-toneladas/",
+   "published_at": "2026-11-21T21:55:10+00:00",
+   "first_seen": "2026-12-28T12:44:42.111684+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
    "title": "Quem vive em Presidente Figueiredo, a 107 km de Manaus, vê 653 contêineres de minério da Taboca saírem pelo porto rumo à Ásia em 2026, enquanto o Pará produz R$ 104,6 bilhões e tem 64% desse valor em minério bruto",
    "link": "https://mineracaobrasil.com/mineracao-amazonia-taboca-conteineres-minerio-bruto/?utm_source=rss&utm_medium=rss&utm_campaign=mineracao-amazonia-taboca-conteineres-minerio-bruto",
    "published_at": "2026-11-21T18:35:22+00:00",
    "first_seen": "2026-11-22T12:12:29.216377+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Quem vive em Presidente Figueiredo, a 107 km de Manaus, vê 653 contêineres de minério da Taboca saírem pelo porto rumo à Ásia em 2026, enquanto o Pará produz R$ 104,6 bilhões e tem 64% desse valor em minério bruto",
+   "link": "https://mineracaobrasil.com/mineracao-amazonia-taboca-conteineres-minerio-bruto/",
+   "published_at": "2026-11-21T18:35:22+00:00",
+   "first_seen": "2026-12-28T12:44:42.115830+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -8810,6 +9001,19 @@
    "substancias": []
   },
   {
+   "title": "Quem tem de 16 a 21 anos e mora em Itaúna ou Itatiaiuçu tem até 26 de novembro para disputar 35 vagas de aprendiz na mina de Serra Azul, da ArcelorMittal, que triplicou a capacidade de minério de ferro em 2026",
+   "link": "https://mineracaobrasil.com/aprendiz-arcelormittal-2027-serra-azul-itauna-itatiaiucu/",
+   "published_at": "2026-11-21T16:05:18+00:00",
+   "first_seen": "2026-12-28T12:44:42.117706+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
    "title": "Governo dos EUA pode assumir operação da Serra Verde, maior mina de terras raras do Brasil, em Goiás - Jornal Opção",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQm94VUxSTkEwSG05R0x0cmFjcUt2VlI2eEdYbjhrY2R2RWxqTE1TZWNmTTMyM0pNZDFOT1pHbDNqMUJXMHV4T2wtWnRVeHN0eTdUTHY5Z0xaSGdWc1BSTTk4dDRWY1BFTldjdC1hNHpnQlBsemRKOWxTRFFNQktKU0RNY0stcmxkUmdYMVVqYnNVRzZSLWVGWWc1X2ZRVUpDbU1QZTNpSnpCOFpycUNlU2ltMHNBaEdaUnpCTndBWVFlWEtwUDV1TzBGQW8tYTE3OTl6ZG1aQmVEVnVmNEJn?oc=5",
    "published_at": "2026-11-21T14:48:00+00:00",
@@ -8896,6 +9100,19 @@
    "substancias": []
   },
   {
+   "title": "Donos de mineradoras e pedreiras que declararam os royalties de 2025 e não pagaram a guia começaram a receber e-mail da ANM com o CPF ou CNPJ da pendência, um aviso que ainda não é cobrança, mas a declaração já vale como confissão de dívida",
+   "link": "https://mineracaobrasil.com/anm-alerta-dief-cfem-2025-pendencias-titulares/",
+   "published_at": "2026-11-21T13:30:35+00:00",
+   "first_seen": "2026-12-28T12:44:42.119537+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
    "title": "Quase metade dos municípios de Goiás pode receber royalties da mineração",
    "link": "https://aredacao.com.br/quase-metade-dos-municipios-de-goias-pode-receber-royalties-da-mineracao/",
    "published_at": "2026-11-21T11:10:54+00:00",
@@ -8926,6 +9143,19 @@
    "link": "https://mineracaobrasil.com/mina-do-machado-catas-altas-setovi-prad-codema/?utm_source=rss&utm_medium=rss&utm_campaign=mina-do-machado-catas-altas-setovi-prad-codema",
    "published_at": "2026-11-21T10:40:08+00:00",
    "first_seen": "2026-11-21T11:59:11.954342+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Moradores de Catas Altas, ao pé da Serra do Caraça, viram o conselho ambiental da cidade rejeitar por unanimidade o plano da Setovi que movia 3,55 milhões de m³ na antiga Mina do Machado, 781 mil deles de formação ferrífera",
+   "link": "https://mineracaobrasil.com/mina-do-machado-catas-altas-setovi-prad-codema/",
+   "published_at": "2026-11-21T10:40:08+00:00",
+   "first_seen": "2026-12-28T12:44:42.121526+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -8982,6 +9212,19 @@
    "link": "https://mineracaobrasil.com/vagas-ero-brasil-jaguarari-juazeiro-mina-cobre/?utm_source=rss&utm_medium=rss&utm_campaign=vagas-ero-brasil-jaguarari-juazeiro-mina-cobre",
    "published_at": "2026-11-21T01:55:13+00:00",
    "first_seen": "2026-11-21T11:59:11.955825+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Mecânicos, soldadores e operadores de mina subterrânea podem disputar 10 oportunidades efetivas da ERO Brasil em Jaguarari e Juazeiro, na Bahia, e moradores de 3 comunidades vizinhas têm um banco de talentos próprio",
+   "link": "https://mineracaobrasil.com/vagas-ero-brasil-jaguarari-juazeiro-mina-cobre/",
+   "published_at": "2026-11-21T01:55:13+00:00",
+   "first_seen": "2026-12-28T12:44:42.123414+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -9051,6 +9294,21 @@
    ]
   },
   {
+   "title": "Moradores de Novo Mundo e Peixoto de Azevedo, no norte de Mato Grosso, veem uma canadense levar máquinas a uma cava de ouro para uma lavra-teste de até 4 mil toneladas por mês, com 70% do lucro para a sócia que paga a operação",
+   "link": "https://mineracaobrasil.com/resouro-lavra-teste-ouro-novo-mundo-luizao-peixoto/",
+   "published_at": "2026-11-20T22:55:35+00:00",
+   "first_seen": "2026-12-28T12:44:42.127248+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
    "title": "Op-Ed: -Funds dump copper but Shanghai has run out of metal",
    "link": "https://www.mining.com/web/op-ed-funds-dump-copper-but-shanghai-has-run-out-of-metal/",
    "published_at": "2026-11-20T22:53:47+00:00",
@@ -9070,6 +9328,21 @@
    "link": "https://mineracaobrasil.com/mina-ouro-borborema-aura-currais-novos-empregos-iss/?utm_source=rss&utm_medium=rss&utm_campaign=mina-ouro-borborema-aura-currais-novos-empregos-iss",
    "published_at": "2026-11-20T21:25:10+00:00",
    "first_seen": "2026-11-21T11:59:11.960944+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Trabalhadores de Currais Novos, no Seridó potiguar, veem a mina de ouro da Aura somar 6.490 postos e R$ 28 milhões de ISS à prefeitura, enquanto R$ 133 milhões em compras ficam com empresas da cidade",
+   "link": "https://mineracaobrasil.com/mina-ouro-borborema-aura-currais-novos-empregos-iss/",
+   "published_at": "2026-11-20T21:25:10+00:00",
+   "first_seen": "2026-12-28T12:44:42.129534+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -9123,10 +9396,41 @@
    ]
   },
   {
+   "title": "Moradores da Vila Santa Cruz e da Colônia Paulo Fonteles, em Parauapebas, viram a Vale levar ao Ibama a mina subterrânea do Alemão, de 5,45 milhões de toneladas por ano, com decisão de investimento só em 2027",
+   "link": "https://mineracaobrasil.com/mina-do-alemao-audiencia-ibama-parauapebas-vale/",
+   "published_at": "2026-11-20T20:35:35+00:00",
+   "first_seen": "2026-12-28T12:44:42.131644+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "cobre",
+    "ouro"
+   ]
+  },
+  {
    "title": "Brasil identifica 238 locais com rejeitos de garimpos de ouro e ANM alerta que técnicas rudimentares podem deixar de 60% a 70% do metal descartado, junto com mercúrio",
    "link": "https://mineracaobrasil.com/brasil-identifica-238-locais-com-rejeitos-de-garimpos-de-ouro-e-anm-alerta-que-tecnicas-rudimentares-podem-deixar-de-60-a-70-do-metal-descartado-junto-com-mercurio-nmb91/?utm_source=rss&utm_medium=rss&utm_campaign=brasil-identifica-238-locais-com-rejeitos-de-garimpos-de-ouro-e-anm-alerta-que-tecnicas-rudimentares-podem-deixar-de-60-a-70-do-metal-descartado-junto-com-mercurio-nmb91",
    "published_at": "2026-11-20T20:09:39+00:00",
    "first_seen": "2026-11-21T11:59:11.963977+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Brasil identifica 238 locais com rejeitos de garimpos de ouro e ANM alerta que técnicas rudimentares podem deixar de 60% a 70% do metal descartado, junto com mercúrio",
+   "link": "https://mineracaobrasil.com/brasil-identifica-238-locais-com-rejeitos-de-garimpos-de-ouro-e-anm-alerta-que-tecnicas-rudimentares-podem-deixar-de-60-a-70-do-metal-descartado-junto-com-mercurio-nmb91/",
+   "published_at": "2026-11-20T20:09:39+00:00",
+   "first_seen": "2026-12-28T12:44:42.133691+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -9242,6 +9546,22 @@
    ]
   },
   {
+   "title": "Garimpeiros de Roraima perdem 5 pedidos de lavra que somavam 11,3 mil hectares de ouro e cassiterita, um deles colado à Terra Yanomami, no mesmo dia em que a ANM libera 18,6 mil hectares de cobre em Caracaraí",
+   "link": "https://mineracaobrasil.com/lavra-garimpeira-em-roraima-negada-cobre-caracarai/",
+   "published_at": "2026-11-20T17:20:08+00:00",
+   "first_seen": "2026-12-28T12:44:42.137659+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "cobre",
+    "ouro"
+   ]
+  },
+  {
    "title": "Agência de Comunicação - Mineradora pede incentivos para processar terras raras no Brasil - Estadão Blue Studio",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd2hncS10cVdNYmpWd0JxZGxfTFVjS3NNMnQ0aXhXaXd5ZDZQQ0hlNDhVOEpnclFfTnVpVGtabGZQZDh0aVJ3X2tNajQwTjEyc1FpemN5OGN1ckFKdml3aTJKOWxzeVVweGJWODIwRzh0dU1qRHBpNnRXWFpBMjFEMXFrSHl2LXI0blRENV9YZUM5ejBidlJjVzcwZ1NOSm1JNmpQT1ZSVUtzLW1QNnJuajNfdjFmYjd5NTRrUkx3b1RwNnNHb0RlallYR25NN2hYdnZXNGtSREI5UFd6?oc=5",
    "published_at": "2026-11-20T17:15:31+00:00",
@@ -9321,6 +9641,19 @@
    "link": "https://mineracaobrasil.com/cbpm-valobras-cimento-jacobina-varzea-nova/?utm_source=rss&utm_medium=rss&utm_campaign=cbpm-valobras-cimento-jacobina-varzea-nova",
    "published_at": "2026-11-20T15:35:08+00:00",
    "first_seen": "2026-11-21T11:59:11.968496+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Moradores de Jacobina e Várzea Nova, no Piemonte da Diamantina, veem a estatal baiana entregar 5 áreas de mineração por 30 anos, sem licitação, a uma fábrica de cimento, num município onde ela calcula 34 milhões de toneladas de calcário",
+   "link": "https://mineracaobrasil.com/cbpm-valobras-cimento-jacobina-varzea-nova/",
+   "published_at": "2026-11-20T15:35:08+00:00",
+   "first_seen": "2026-12-28T12:44:42.139780+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -9435,6 +9768,21 @@
    "link": "https://mineracaobrasil.com/terras-raras-campo-alegre-sc-acc-alvaras/?utm_source=rss&utm_medium=rss&utm_campaign=terras-raras-campo-alegre-sc-acc-alvaras",
    "published_at": "2026-11-20T14:50:07+00:00",
    "first_seen": "2026-11-21T11:59:11.969928+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Quem vive em Campo Alegre, no Norte de Santa Catarina, vê uma empresa de terraplenagem ganhar 2 alvarás para pesquisar terras raras em 3.942 hectares e somar 20 áreas do minério na divisa com o Paraná",
+   "link": "https://mineracaobrasil.com/terras-raras-campo-alegre-sc-acc-alvaras/",
+   "published_at": "2026-11-20T14:50:07+00:00",
+   "first_seen": "2026-12-28T12:44:42.141666+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -9583,6 +9931,21 @@
    ]
   },
   {
+   "title": "Quem mora em São José da Lagoa Tapada, no sertão da Paraíba, vê a ANM liberar pesquisa de lítio em 2 áreas de 3.871 hectares, e a mesma lista do Diário Oficial abre mais uma área de tungstênio perto de Brejo do Cruz",
+   "link": "https://mineracaobrasil.com/litio-paraiba-sao-jose-da-lagoa-tapada-tungstenio-brejo-do-cruz/",
+   "published_at": "2026-11-20T12:50:09+00:00",
+   "first_seen": "2026-12-28T12:44:42.143073+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "litio"
+   ]
+  },
+  {
    "title": "Brasil e Austrália discutem segurança jurídica e investimentos em minerais críticos",
    "link": "https://minerabrasil.com.br/brasil-e-australia-discutem-seguranca-juridica-e-investimentos-em-minerais-criticos/2026/11/20/",
    "published_at": "2026-11-20T12:47:45+00:00",
@@ -9658,6 +10021,23 @@
    ]
   },
   {
+   "title": "Quem vive em 44 cidades do Piauí, de Picos a Campo Maior, vai ter o subsolo varrido por um avião do Serviço Geológico atrás de terras raras, urânio e fosfato, num levantamento de R$ 13,2 milhões sobre 26 mil km²",
+   "link": "https://mineracaobrasil.com/terras-raras-piaui-sgb-44-municipios/",
+   "published_at": "2026-11-20T12:05:07+00:00",
+   "first_seen": "2026-12-28T12:44:42.144861+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "fosfato",
+    "terras_raras",
+    "uranio"
+   ]
+  },
+  {
    "title": "COP-31 | Terras raras e minerais críticos entraram na discussão da transição energética durante a Cúpula do Clima na Turquia. Mas qual a diferença entre os dois?⁣ ⁣ Acompanhe a cobertura da COP em estadao.com.br - Instagram",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuSFU0TmpTS2dTVmtFNGsxUFIzWlFnSHlqVnZVQnp1WUdYRVhaTGpyQUdEaHVZQlFpZzlKVUFqc2VsTnJrYVVrX2ZFdUVzbVpMamxrNjFB?oc=5",
    "published_at": "2026-11-20T12:02:11+00:00",
@@ -9705,6 +10085,19 @@
    "link": "https://mineracaobrasil.com/mina-do-gama-anm-interdicao-talude-nova-lima/?utm_source=rss&utm_medium=rss&utm_campaign=mina-do-gama-anm-interdicao-talude-nova-lima",
    "published_at": "2026-11-20T10:30:22+00:00",
    "first_seen": "2026-11-20T12:25:12.972144+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Trabalhadores da Mina do Gama, em Nova Lima, veem a ANM interditar parte da cava de uma mina de 4 milhões de toneladas de ferro por ano, depois que um talude voltou a se mexer com as chuvas",
+   "link": "https://mineracaobrasil.com/mina-do-gama-anm-interdicao-talude-nova-lima/",
+   "published_at": "2026-11-20T10:30:22+00:00",
+   "first_seen": "2026-12-28T12:44:42.146147+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -9860,6 +10253,19 @@
    "substancias": []
   },
   {
+   "title": "Moradores de Canaã dos Carajás, Parauapebas e Marabá veem as 3 prefeituras levarem R$ 123,5 milhões dos royalties da mineração em novembro, 32,6% de tudo o que a ANM repassou às cidades produtoras",
+   "link": "https://mineracaobrasil.com/cfem-novembro-canaa-parauapebas-maraba-royalties/",
+   "published_at": "2026-11-20T06:42:29+00:00",
+   "first_seen": "2026-12-28T12:44:42.148066+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
    "title": "Enova Mining (ASX:ENV): What Did September Exploration Reveal Across Its Brazilian Rare Earth Projects? - Kalkine",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR2pOTWRDX25LUUVTSmd6LVAzY3BpRGxFSldxa0VRcFkwVDdVREs5OWJRYzRTandVT1N5c1phY0xHRVNCMERTb0wzU1VIZ3lwOE8wbjNSR0QwQTBpaUdLS3pkY3RsOVhnQ2t6blhwTmJfYjJ2dl9IMzFNRnRfaWpWQnhqSlRuVzRaNGlWQXlWbFJBeUR5RVA3SWZsd3Qxdkg3NUxFNDFpbS1YNEdhTGJHUVFDM28wVjhFVDZjdWVreUZteFZSeE0wTThURlBxRTIwSUliYXdwN0JuZk0?oc=5",
    "published_at": "2026-11-20T06:23:00+00:00",
@@ -9879,6 +10285,21 @@
    "link": "https://mineracaobrasil.com/galvani-irece-fosfato-forno-calcinacao-audiencia-inema/?utm_source=rss&utm_medium=rss&utm_campaign=galvani-irece-fosfato-forno-calcinacao-audiencia-inema",
    "published_at": "2026-11-20T06:12:28+00:00",
    "first_seen": "2026-11-20T12:25:12.975165+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "fosfato"
+   ]
+  },
+  {
+   "title": "Quem vive em Irecê e Lapão, na Bahia, viu a Galvani pedir para extrair 2,5 vezes mais minério de fosfato, de 490 mil para 1,23 milhão de toneladas por ano, com um forno chinês de R$ 160 milhões e sem barragem de rejeitos",
+   "link": "https://mineracaobrasil.com/galvani-irece-fosfato-forno-calcinacao-audiencia-inema/",
+   "published_at": "2026-11-20T06:12:28+00:00",
+   "first_seen": "2026-12-28T12:44:42.149870+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,
@@ -9918,6 +10339,19 @@
    "substancias": []
   },
   {
+   "title": "Mineiros que pagam a dívida de R$ 188 bilhões do estado veem a ANM avaliar em R$ 3,8 bilhões a menos os royalties da mineração que Minas ofereceu à União para abater parte da conta até 2055",
+   "link": "https://mineracaobrasil.com/governo-minas-anm-cfem-propag-divida-r-38-bilhoes/",
+   "published_at": "2026-11-20T05:42:27+00:00",
+   "first_seen": "2026-12-28T12:44:42.151748+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
    "title": "Quem vive em Catolé do Rocha e São José de Piranhas, no sertão da Paraíba, vê a ANM negar 10 relatórios de pesquisa de cobre da Fortescue que somavam 14.580 hectares",
    "link": "https://mineracaobrasil.com/fortescue-cobre-paraiba-anm-nega-10-relatorios/?utm_source=rss&utm_medium=rss&utm_campaign=fortescue-cobre-paraiba-anm-nega-10-relatorios",
    "published_at": "2026-11-20T05:12:27+00:00",
@@ -9933,10 +10367,40 @@
    ]
   },
   {
+   "title": "Quem vive em Catolé do Rocha e São José de Piranhas, no sertão da Paraíba, vê a ANM negar 10 relatórios de pesquisa de cobre da Fortescue que somavam 14.580 hectares",
+   "link": "https://mineracaobrasil.com/fortescue-cobre-paraiba-anm-nega-10-relatorios/",
+   "published_at": "2026-11-20T05:12:27+00:00",
+   "first_seen": "2026-12-28T12:44:42.153546+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "cobre"
+   ]
+  },
+  {
    "title": "Quem mora em Ampére e Francisco Beltrão, no Sudoeste do Paraná, vê o Conselho de Defesa Nacional liberar a análise de 2 pedidos de pesquisa de cobre que somam 2.572 hectares na faixa de fronteira",
    "link": "https://mineracaobrasil.com/verra-vox-cobre-ampere-francisco-beltrao-gsi/?utm_source=rss&utm_medium=rss&utm_campaign=verra-vox-cobre-ampere-francisco-beltrao-gsi",
    "published_at": "2026-11-20T04:42:26+00:00",
    "first_seen": "2026-11-20T12:25:12.980258+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "cobre"
+   ]
+  },
+  {
+   "title": "Quem mora em Ampére e Francisco Beltrão, no Sudoeste do Paraná, vê o Conselho de Defesa Nacional liberar a análise de 2 pedidos de pesquisa de cobre que somam 2.572 hectares na faixa de fronteira",
+   "link": "https://mineracaobrasil.com/verra-vox-cobre-ampere-francisco-beltrao-gsi/",
+   "published_at": "2026-11-20T04:42:26+00:00",
+   "first_seen": "2026-12-28T12:44:42.155457+00:00",
    "regional": 0,
    "regiao_termo": null,
    "setorial": 1,

@@ -23,9 +23,24 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-27T10:55:26.309108+00:00",
+ "atualizado_em": "2026-12-28T12:45:19.764114+00:00",
  "ultima_execucao": "partial",
  "itens": [
+  {
+   "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
+   "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
+   "published_at": "2026-12-28T05:32:43+00:00",
+   "first_seen": "2026-12-28T12:44:44.549616+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "G1 Goiás",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "ouro"
+   ]
+  },
   {
    "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol com algumas nuvens; não chove",
    "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-com-algumas-nuvens-nao-chove.ghtml",
@@ -996,6 +1011,21 @@
    "regiao_termo": "goias",
    "setorial": 1,
    "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Terras raras: mineradora prevê investir R$ 4,17 bilhões na construção de nova planta em Goiás",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3259da173d4315a71371393450e8c0&url=https%3a%2f%2fg1.globo.com%2fgo%2fgoias%2fnoticia%2f2026%2f12%2f13%2fterras-raras-mineradora-preve-investir-r-417-bilhoes-na-construcao-de-nova-planta-em-goias.ghtml&c=6243334969632147006&mkt=en-us",
+   "published_at": "2026-12-13T05:08:00+00:00",
+   "first_seen": "2026-12-28T12:45:14.692114+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
    "escopo": "regional",
    "tema": "mineracao",
    "substancias": [
@@ -2173,6 +2203,22 @@
    ]
   },
   {
+   "title": "Mina de cobre e ouro em Goiás inicia construção de novo moinho e já concluiu 15% das obras; Lundin projeta aumentar recuperação dos metais e operar equipamento no fim de 2027",
+   "link": "https://mineracaobrasil.com/mina-de-cobre-e-ouro-em-goias-inicia-construcao-de-novo-moinho-e-ja-concluiu-15-das-obras-lundin-projeta-aumentar-recuperacao-dos-metais-e-operar-equipamento-no-fim-de-2027-nmb91/",
+   "published_at": "2026-11-24T00:56:43+00:00",
+   "first_seen": "2026-12-28T12:44:42.099052+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "cobre",
+    "ouro"
+   ]
+  },
+  {
    "title": "Cinco cidades do Sudeste Goiano estão em pesquisa sobre terras raras - G1",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdzJpbU9GSFBEbTd5NlZIYzV1Y3IzQjF4QlBrSnprczl0dkdoTllHM0s5QVpsQy16cC1HRTlrWEl2VXQ5amJhZm16T1g0RHFZalNRdGk0QVZYTWVTN1lyNnk2N1dfMkFtWEhmV2NFaGljek1tNnlVVllld08yaW4ycmpaYm5oM0FIcGxqYW1laEM0T2E0Szdnc3cyV3dQT0RYbU5uOW03ZG11bXp5OUJHY1lWNG1YNF9USU05bjFoRnNmNzMwTlhvc2wweHk4RWxfejhGRtIB4wFBVV95cUxNMGxsejhidzhhOXBLV2ZKSXJMRG83eUhvVG1nZ2ZXQ0djYzJFZFZLYVlsRUJibnc5dFd3SWN5T2NoRFBNNjBZUjRZanRTeHlUX2dOWnB6bEZtZS1MQUFCNVNJc1FVVDdfN3IydUJraFJlZWpLVmhlYWk3RllzdFQ0UHZSVjZmeDNtMjNqVlJDaDRGUGJoTFIwUnA0Q2tPVENKVFBQYS11YUczZXdlSHgyQTZhT3BNSC1DRUtrdFo0RmxfX3lLRHZPczdIblppc0t6cWVvalhiVnFmVjRyOHpXaFhEOA?oc=5",
    "published_at": "2026-11-23T22:56:04+00:00",
@@ -2267,6 +2313,21 @@
    "link": "https://mineracaobrasil.com/contrato-de-terras-raras-extraidas-em-goias-reserva-producao-inicial-para-comprador-ligado-aos-eua-e-exige-aval-do-pentagono-para-mudanca-de-controle-em-empresa-do-grupo-nmb91/?utm_source=rss&utm_medium=rss&utm_campaign=contrato-de-terras-raras-extraidas-em-goias-reserva-producao-inicial-para-comprador-ligado-aos-eua-e-exige-aval-do-pentagono-para-mudanca-de-controle-em-empresa-do-grupo-nmb91",
    "published_at": "2026-11-21T22:52:27+00:00",
    "first_seen": "2026-11-22T12:12:29.209005+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Mineração Brasil",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Contrato de terras raras extraídas em Goiás reserva produção inicial para comprador ligado aos EUA e exige aval do Pentágono para mudança de controle em empresa do grupo",
+   "link": "https://mineracaobrasil.com/contrato-de-terras-raras-extraidas-em-goias-reserva-producao-inicial-para-comprador-ligado-aos-eua-e-exige-aval-do-pentagono-para-mudanca-de-controle-em-empresa-do-grupo-nmb91/",
+   "published_at": "2026-11-21T22:52:27+00:00",
+   "first_seen": "2026-12-28T12:44:42.108761+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,
@@ -2561,129 +2622,71 @@
    "substancias": [
     "cobre"
    ]
-  },
-  {
-   "title": "Indicado para chefiar agência de mineração do governo Lula 4 é apadrinhado por senador do PL",
-   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b02dc4a1c564d36805db4c15b3ad6f2&url=https%3a%2f%2fjornaldebrasilia.com.br%2fnoticias%2fpolitica-e-poder%2findicado-para-chefiar-agencia-de-mineracao-do-governo-lula-4-e-apadrinhado-por-senador-do-pl%2f&c=6551244654755334392&mkt=en-us",
-   "published_at": "2026-11-16T07:47:00+00:00",
-   "first_seen": "2026-11-22T12:12:58.304804+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · Bing · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "Anglo American: chinesa MMG eleva para 16 mil toneladas por ano a oferta de ferroníquel à Europa para salvar compra de US$ 500 milhões das minas de níquel em Goiás; UE decide até 21 de dezembro, segundo a Reuters - CPG Click Petróleo e Gás",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONjY0NG00VGRaRUVsdDV2TXFtNDE2eXVIVERlSF9YMERabkQzLUNZQ2RMeldGN2pCSUpGekxlZGhHQzU5U1ZTRjNSclFzUEtta18yTlpfLU0yVVZsaWtQZEdxMHQ1Q3JISEFrdTZVUFVrdW9HOVp4cjFaMXN6UHZnMFJXRQ?oc=5",
-   "published_at": "2026-11-14T22:04:00+00:00",
-   "first_seen": "2026-11-23T13:57:08.260171+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · níquel e nióbio em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "niquel"
-   ]
-  },
-  {
-   "title": "Serra Verde inicia envio de terras raras de Goiás a compradora financiada pelo governo dos EUA - Forças Terrestres",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPXzFRQm1kb25ucVVXM0tRTWU0OGVZRWZsRmlKR040eTgwcHJIRWwzaTgxVXdPSVhhMzZzd09BOF9tMG14NWlnbXZad1BlaUUxOHJMck9LMWJTb0xiZExRamdPaTl3VnhKUnMxY3c2Y2tVdXR1cV9yU1NoNVAwMVpFZUc5THpta01KSjFpSG1HUi1KdDlIYXdFVU50SEQ2TDUwSzl5RXpSZHJfQk9PSnJLVE1rYkRPdGJWVlAtX295SW44enIwN1RYQzFIcw?oc=5",
-   "published_at": "2026-11-14T01:39:05+00:00",
-   "first_seen": "2026-11-14T11:09:43.663147+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · Mara Rosa e Serra Verde",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
-  },
-  {
-   "title": "Mina de terras raras em Goiás começa a exportar produção para os Estados Unidos - GYN Noticias",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSVdtNGVxWDFXSzl1aUZaNnhKLWs4Uk53NS1hU1BiajZEWjE3VmVwLXl3Y0NxVk1UdUNNVWM2eE55LW5WUEU2M0JkOUt5N0tQN0hvdVEzamNWNWtBYkgtMTVlTTR5dlFBQWpCWTlrYzJVVDRtdDJaUWdnQkFzVHAxV0J4NTRqdmNETGFEZm1Nc1c4TE1rMXpkSVpmTWxPdjBKajdCeXBSMmtEN0RHU3EydUIyMlQyV2kyRFl2NFpR?oc=5",
-   "published_at": "2026-11-13T21:03:00+00:00",
-   "first_seen": "2026-11-14T11:09:42.516678+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "terras_raras"
-   ]
   }
  ],
  "tendencias": [],
- "total": 8902,
- "regionais": 1196,
- "setoriais": 8902,
- "regionais_setoriais": 1196,
- "fontes_vivas": 60,
+ "total": 8971,
+ "regionais": 1207,
+ "setoriais": 8971,
+ "regionais_setoriais": 1207,
+ "fontes_vivas": 59,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2775,
-  "ouro": 2017,
-  "cobre": 912,
-  "litio": 625,
-  "niquel": 232,
-  "uranio": 144,
-  "niobio": 63,
-  "fosfato": 55,
+  "terras_raras": 2800,
+  "ouro": 2033,
+  "cobre": 923,
+  "litio": 627,
+  "niquel": 233,
+  "uranio": 145,
+  "niobio": 66,
+  "fosfato": 57,
   "energia_eletrica": 13
  },
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 1682,
-   "novas": 14,
-   "regionais": 112,
-   "setoriais": 1682,
-   "regionais_setoriais": 112
+   "materias": 1708,
+   "novas": 26,
+   "regionais": 114,
+   "setoriais": 1708,
+   "regionais_setoriais": 114
   },
   {
    "mes": "2026-11",
-   "materias": 2020,
-   "novas": 1,
-   "regionais": 104,
-   "setoriais": 2020,
-   "regionais_setoriais": 104
+   "materias": 2052,
+   "novas": 32,
+   "regionais": 106,
+   "setoriais": 2052,
+   "regionais_setoriais": 106
   },
   {
    "mes": "2026-10",
-   "materias": 1775,
-   "novas": 0,
+   "materias": 1776,
+   "novas": 1,
    "regionais": 34,
-   "setoriais": 1775,
+   "setoriais": 1776,
    "regionais_setoriais": 34
   },
   {
    "mes": "2026-09",
-   "materias": 1211,
-   "novas": 0,
-   "regionais": 43,
-   "setoriais": 1211,
-   "regionais_setoriais": 43
+   "materias": 1212,
+   "novas": 1,
+   "regionais": 44,
+   "setoriais": 1212,
+   "regionais_setoriais": 44
   },
   {
    "mes": "2026-08",
-   "materias": 345,
+   "materias": 346,
    "novas": 1,
    "regionais": 89,
-   "setoriais": 345,
+   "setoriais": 346,
    "regionais_setoriais": 89
   },
   {
    "mes": "2026-07",
    "materias": 118,
-   "novas": 1,
+   "novas": 0,
    "regionais": 17,
    "setoriais": 118,
    "regionais_setoriais": 17
@@ -2698,34 +2701,34 @@
   },
   {
    "mes": "2026-05",
-   "materias": 247,
-   "novas": 2,
-   "regionais": 158,
-   "setoriais": 247,
-   "regionais_setoriais": 158
+   "materias": 248,
+   "novas": 1,
+   "regionais": 159,
+   "setoriais": 248,
+   "regionais_setoriais": 159
   },
   {
    "mes": "2026-04",
-   "materias": 201,
-   "novas": 2,
+   "materias": 202,
+   "novas": 1,
    "regionais": 58,
-   "setoriais": 201,
+   "setoriais": 202,
    "regionais_setoriais": 58
   },
   {
    "mes": "2026-03",
    "materias": 64,
-   "novas": 1,
+   "novas": 0,
    "regionais": 21,
    "setoriais": 64,
    "regionais_setoriais": 21
   },
   {
    "mes": "2026-02",
-   "materias": 55,
-   "novas": 0,
+   "materias": 56,
+   "novas": 1,
    "regionais": 6,
-   "setoriais": 55,
+   "setoriais": 56,
    "regionais_setoriais": 6
   },
   {
@@ -2738,14 +2741,14 @@
   },
   {
    "mes": "anteriores",
-   "materias": 1062,
-   "novas": 9,
-   "regionais": 537,
-   "setoriais": 1062,
-   "regionais_setoriais": 537
+   "materias": 1067,
+   "novas": 5,
+   "regionais": 542,
+   "setoriais": 1067,
+   "regionais_setoriais": 542
   }
  ],
- "descartadas": 32724,
+ "descartadas": 32997,
  "veiculos": 57,
  "coleta_desde": "2026-09",
  "janela": "2026-01"

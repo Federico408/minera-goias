@@ -1,6 +1,6 @@
 {
  "mes": "2026-02",
- "materias": 55,
+ "materias": 56,
  "itens": [
   {
    "title": "Influência chinesa continua causando turbulências no segmento de níquel - BNamericas",
@@ -519,6 +519,19 @@
    "substancias": [
     "terras_raras"
    ]
+  },
+  {
+   "title": "Informe Mineral - 2019 2º Semestre — Agência Nacional de Mineração - www.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTWFScVRXOWpnVEh0aU9MQ3Z3b3JMWjI3elZ2RG03alZOQy15eFNHUHh1VjFqRXVyTldTbFBnbFIzZmszRTEtbUtkbmpxS00za3BxRnFMd1E3WXhhNkRELWpQd0lJcXRVay1TNHVwejMxSjdGaGFxUEt4dzZzUk96eXRjWTJ5UFhRYVg3VWJqdlpQM1ZhLXk0a0VJUXhlWE5BVjkw?oc=5",
+   "published_at": "2026-02-05T15:12:01+00:00",
+   "first_seen": "2026-12-28T12:45:17.238033+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · ANM (site oficial)",
+   "escopo": "setorial",
+   "tema": "mineracao",
+   "substancias": []
   },
   {
    "title": "Serra Verde, única que produz terras-raras no Brasil, poderá ter EUA como sócio após empréstimo de R$ 3 bi - O GLOBO",

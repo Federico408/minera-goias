@@ -1,6 +1,6 @@
 {
  "mes": "2026-08",
- "materias": 345,
+ "materias": 346,
  "itens": [
   {
    "title": "Lithium miners post big profits as battery storage demand surges",
@@ -3085,6 +3085,19 @@
    "setorial": 1,
    "fonte": "Busca · mineração em Goiás",
    "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Brazil’s Vibra bets on higher-margin diesel sales to miners after Vale tests - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTU5mYnFTNk94bkVZai0za3RELTJSRDR4U3gyYjFqWE40LWtRdFpKTlRuak9QaGtCcS1YdjhaclhFOXV0QXNRdjdpVmJoOXVYaEFtVkNaSGMzN2dHRzJNbGxJUXJIbGtjV20xb3VXUFdqWklDVXM0bFI1aF9SRVIwWmhDUVVYb0pGRFZKNzZrOURzRTByNTdGbWhxWFUxcEtnZ2x2dDR3?oc=5",
+   "published_at": "2026-08-19T07:00:00+00:00",
+   "first_seen": "2026-12-28T12:45:18.168970+00:00",
+   "regional": 0,
+   "regiao_termo": null,
+   "setorial": 1,
+   "fonte": "Busca · Brazil mining (Reuters)",
+   "escopo": "internacional",
    "tema": "mineracao",
    "substancias": []
   },
