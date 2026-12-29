@@ -23,7 +23,7 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-28T12:45:19.764114+00:00",
+ "atualizado_em": "2026-12-29T11:57:07.049634+00:00",
  "ultima_execucao": "partial",
  "itens": [
   {
@@ -972,6 +972,21 @@
    ]
   },
   {
+   "title": "Perto da Chapada dos Veadeiros e previsão de 2 mil postos de trabalho: veja projeto de mineradora que prevê investir R$ 4,17 bilhões em terras raras",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33a00e46024acbbf10e1af6fa98bdf&url=https%3a%2f%2fg1.globo.com%2fgo%2fgoias%2fnoticia%2f2026%2f12%2f14%2fperto-da-chapada-dos-veadeiros-e-previsao-de-2-mil-postos-de-trabalho-veja-projeto-de-mineradora-que-preve-investir-r-417-bilhoes-em-terras-raras.ghtml&c=930118536506199435&mkt=en-us",
+   "published_at": "2026-12-14T05:28:00+00:00",
+   "first_seen": "2026-12-29T11:57:03.095998+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
    "title": "Mineradora prevê investir R$ 4,17 bilhões em projeto de terras raras em Goiás; veja onde - Mais Goiás",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbm0zSnFPZS1xOHZ0eUZHMXZ6bWJBOGFpN2JiSl9HdnBmNkI3ZnVKQUpZdGVNYy12NWExS05LZlJHM2h5bGdNTUc1akl2VVdVdTZnYnhwODQyS3IxODRzQXpxenRKVnNtOVRxN3drRlNocTEzT3F1cWxGNDIwNXBTR2pxU0tuOHNqQmdoWkcxMUdVOU9IcFdTSVNEYU9ia0ZBRG4yckJ6eE5GSEZaUnc?oc=5",
    "published_at": "2026-12-13T20:51:14+00:00",
@@ -1126,6 +1141,19 @@
    "regiao_termo": "goias",
    "setorial": 1,
    "fonte": "Busca · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
+   "title": "Um garimpo clandestino com estrutura de nível industrial foi descoberto na zona rural de Niquelândia, no Norte de Goiás, após seis meses de investigação da Polícia Militar. No local, os policiais encontraram dois laboratórios que utilizavam mercúrio e cianet - Instagram",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TcXpOYlR4Z0gzUkNORjhIalJubk1ublRlWHh3bFV3SGdNUmxrc3gxbjl3QnlGUkpKUl9qVkt1MExFSU5yTi1CdU5hdWNsT1dZSkhLR0V3?oc=5",
+   "published_at": "2026-12-10T08:00:00+00:00",
+   "first_seen": "2026-12-29T11:57:01.769580+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Niquelândia, Barro Alto e Alto Horizonte",
    "escopo": "regional",
    "tema": "mineracao",
    "substancias": []
@@ -2594,75 +2622,47 @@
    "escopo": "regional",
    "tema": "mineracao",
    "substancias": []
-  },
-  {
-   "title": "PORTAS ABERTAS – Lundin Mining abre 45 vagas para Jovem Aprendiz e Aprendiz PCD em Alto Horizonte - Excelência Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZGZ4Z3NtOVZMdHZjOEVMTjc5SlBmZlctM0RzVVNtNEhmWmZrZjI2V3J3QTExbU9PempsTF9FTklxcTlRb2gtd2hOdm5zU3BMc0tVZHhyc01pTkpGMUgtSE9qNjdWSlJ6UkswS1hFeW1QVTJnb19zTG5yLVdiRmRNYnl2Ym5vY3ZHVllGLXBSLXBVUkxObjQ1RWx4emNoMzdMNUt3WG1aR2RsRlBqVUgxR2JzNUoxVWIxcVZ6N3pmdjYwTDFFamFsUzBqQnF1N3RFRHpVUVhTSWw?oc=5",
-   "published_at": "2026-11-17T03:01:52+00:00",
-   "first_seen": "2026-11-17T12:42:24.019330+00:00",
-   "regional": 1,
-   "regiao_termo": "alto horizonte",
-   "setorial": 1,
-   "fonte": "Busca · Niquelândia, Barro Alto e Alto Horizonte",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "‘Nossa vida não importa?’: vizinhos de mina de cobre relatam contaminação em Goiás - Nexo Jornal",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc0M2cGJ2Q2h4cWNiN1FlaTM4MkwtUVI1SE4zU09taHNwMTVWNjVfeTRvTFpKZmRQZG44RjFBcUZXYkM3TWZ6TDZZeUp3ZjRreXlWOEdiV0VtcTE4WWxpbm9VV3g5bU1vdWZYSmh6cmNmcVBqTENPT1E1ZG5lVmwzd3ZuNTdQc25KM0FLU2pSTXdkQjVUNlZtelVGMGxMWng4MFNFWURUeFVDR2NwQkVya01ybWNMZ1FPMXhLNTNuSzc?oc=5",
-   "published_at": "2026-11-16T22:43:35+00:00",
-   "first_seen": "2026-11-17T12:42:23.312570+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": [
-    "cobre"
-   ]
   }
  ],
  "tendencias": [],
- "total": 8971,
- "regionais": 1207,
- "setoriais": 8971,
- "regionais_setoriais": 1207,
- "fontes_vivas": 59,
+ "total": 9022,
+ "regionais": 1215,
+ "setoriais": 9022,
+ "regionais_setoriais": 1215,
+ "fontes_vivas": 57,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2800,
-  "ouro": 2033,
-  "cobre": 923,
-  "litio": 627,
-  "niquel": 233,
+  "terras_raras": 2815,
+  "ouro": 2049,
+  "cobre": 927,
+  "litio": 628,
+  "niquel": 236,
   "uranio": 145,
-  "niobio": 66,
+  "niobio": 67,
   "fosfato": 57,
   "energia_eletrica": 13
  },
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 1708,
-   "novas": 26,
-   "regionais": 114,
-   "setoriais": 1708,
-   "regionais_setoriais": 114
+   "materias": 1749,
+   "novas": 41,
+   "regionais": 116,
+   "setoriais": 1749,
+   "regionais_setoriais": 116
   },
   {
    "mes": "2026-11",
-   "materias": 2052,
-   "novas": 32,
+   "materias": 2054,
+   "novas": 2,
    "regionais": 106,
-   "setoriais": 2052,
+   "setoriais": 2054,
    "regionais_setoriais": 106
   },
   {
    "mes": "2026-10",
    "materias": 1776,
-   "novas": 1,
+   "novas": 0,
    "regionais": 34,
    "setoriais": 1776,
    "regionais_setoriais": 34
@@ -2670,7 +2670,7 @@
   {
    "mes": "2026-09",
    "materias": 1212,
-   "novas": 1,
+   "novas": 0,
    "regionais": 44,
    "setoriais": 1212,
    "regionais_setoriais": 44
@@ -2678,7 +2678,7 @@
   {
    "mes": "2026-08",
    "materias": 346,
-   "novas": 1,
+   "novas": 0,
    "regionais": 89,
    "setoriais": 346,
    "regionais_setoriais": 89
@@ -2701,18 +2701,18 @@
   },
   {
    "mes": "2026-05",
-   "materias": 248,
+   "materias": 249,
    "novas": 1,
-   "regionais": 159,
-   "setoriais": 248,
-   "regionais_setoriais": 159
+   "regionais": 160,
+   "setoriais": 249,
+   "regionais_setoriais": 160
   },
   {
    "mes": "2026-04",
-   "materias": 202,
+   "materias": 203,
    "novas": 1,
    "regionais": 58,
-   "setoriais": 202,
+   "setoriais": 203,
    "regionais_setoriais": 58
   },
   {
@@ -2726,7 +2726,7 @@
   {
    "mes": "2026-02",
    "materias": 56,
-   "novas": 1,
+   "novas": 0,
    "regionais": 6,
    "setoriais": 56,
    "regionais_setoriais": 6
@@ -2741,14 +2741,14 @@
   },
   {
    "mes": "anteriores",
-   "materias": 1067,
-   "novas": 5,
-   "regionais": 542,
-   "setoriais": 1067,
-   "regionais_setoriais": 542
+   "materias": 1073,
+   "novas": 6,
+   "regionais": 547,
+   "setoriais": 1073,
+   "regionais_setoriais": 547
   }
  ],
- "descartadas": 32997,
+ "descartadas": 33259,
  "veiculos": 57,
  "coleta_desde": "2026-09",
  "janela": "2026-01"
