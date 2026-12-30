@@ -23,7 +23,7 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-29T11:57:07.049634+00:00",
+ "atualizado_em": "2026-12-30T11:29:54.677740+00:00",
  "ultima_execucao": "partial",
  "itens": [
   {
@@ -2625,38 +2625,38 @@
   }
  ],
  "tendencias": [],
- "total": 9022,
- "regionais": 1215,
- "setoriais": 9022,
- "regionais_setoriais": 1215,
- "fontes_vivas": 57,
+ "total": 9059,
+ "regionais": 1222,
+ "setoriais": 9059,
+ "regionais_setoriais": 1222,
+ "fontes_vivas": 59,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2815,
-  "ouro": 2049,
-  "cobre": 927,
+  "terras_raras": 2823,
+  "ouro": 2060,
+  "cobre": 929,
   "litio": 628,
-  "niquel": 236,
+  "niquel": 238,
   "uranio": 145,
-  "niobio": 67,
+  "niobio": 68,
   "fosfato": 57,
   "energia_eletrica": 13
  },
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 1749,
-   "novas": 41,
+   "materias": 1773,
+   "novas": 24,
    "regionais": 116,
-   "setoriais": 1749,
+   "setoriais": 1773,
    "regionais_setoriais": 116
   },
   {
    "mes": "2026-11",
-   "materias": 2054,
-   "novas": 2,
+   "materias": 2055,
+   "novas": 1,
    "regionais": 106,
-   "setoriais": 2054,
+   "setoriais": 2055,
    "regionais_setoriais": 106
   },
   {
@@ -2677,11 +2677,11 @@
   },
   {
    "mes": "2026-08",
-   "materias": 346,
-   "novas": 0,
-   "regionais": 89,
-   "setoriais": 346,
-   "regionais_setoriais": 89
+   "materias": 347,
+   "novas": 1,
+   "regionais": 90,
+   "setoriais": 347,
+   "regionais_setoriais": 90
   },
   {
    "mes": "2026-07",
@@ -2701,18 +2701,18 @@
   },
   {
    "mes": "2026-05",
-   "materias": 249,
-   "novas": 1,
-   "regionais": 160,
-   "setoriais": 249,
-   "regionais_setoriais": 160
+   "materias": 251,
+   "novas": 2,
+   "regionais": 162,
+   "setoriais": 251,
+   "regionais_setoriais": 162
   },
   {
    "mes": "2026-04",
-   "materias": 203,
-   "novas": 1,
+   "materias": 205,
+   "novas": 2,
    "regionais": 58,
-   "setoriais": 203,
+   "setoriais": 205,
    "regionais_setoriais": 58
   },
   {
@@ -2741,14 +2741,14 @@
   },
   {
    "mes": "anteriores",
-   "materias": 1073,
-   "novas": 6,
-   "regionais": 547,
-   "setoriais": 1073,
-   "regionais_setoriais": 547
+   "materias": 1080,
+   "novas": 7,
+   "regionais": 551,
+   "setoriais": 1080,
+   "regionais_setoriais": 551
   }
  ],
- "descartadas": 33259,
+ "descartadas": 33587,
  "veiculos": 57,
  "coleta_desde": "2026-09",
  "janela": "2026-01"
