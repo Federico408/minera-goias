@@ -23,9 +23,24 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-30T11:29:54.677740+00:00",
+ "atualizado_em": "2026-12-31T11:51:48.750465+00:00",
  "ultima_execucao": "partial",
  "itens": [
+  {
+   "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "published_at": "2026-12-31T05:33:06+00:00",
+   "first_seen": "2026-12-31T11:51:15.082591+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "G1 Goiás",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "ouro"
+   ]
+  },
   {
    "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
    "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
@@ -2609,35 +2624,22 @@
    "escopo": "regional",
    "tema": "mineracao",
    "substancias": []
-  },
-  {
-   "title": "Mineração e proteção às mulheres entram no novo desenho do governo goiano - O Hoje",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN2ZIZlpvdEF4WGQzVjJxV09Wemt6OTFnZVRmODlNOXhha0JEYXF2blhqTVF2eHFFaFJZSFluMlViRkViOF9jT0FIZnRWNTVZcWVSeEhsOVZjcEdpT1hJRTdUX2lTOWVINmY1Umt6M0VLMkhZWVdYYnFlbklZZzR2akFleDBWYkxVbTFTWG5nVjNZMklJWVBDODhBNjRVcFhJcm1MdDN3?oc=5",
-   "published_at": "2026-11-17T11:55:00+00:00",
-   "first_seen": "2026-11-17T12:42:23.314061+00:00",
-   "regional": 1,
-   "regiao_termo": "goiano",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
   }
  ],
  "tendencias": [],
- "total": 9059,
- "regionais": 1222,
- "setoriais": 9059,
- "regionais_setoriais": 1222,
- "fontes_vivas": 59,
+ "total": 9113,
+ "regionais": 1230,
+ "setoriais": 9113,
+ "regionais_setoriais": 1230,
+ "fontes_vivas": 60,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2823,
-  "ouro": 2060,
-  "cobre": 929,
-  "litio": 628,
+  "terras_raras": 2836,
+  "ouro": 2076,
+  "cobre": 932,
+  "litio": 631,
   "niquel": 238,
-  "uranio": 145,
+  "uranio": 146,
   "niobio": 68,
   "fosfato": 57,
   "energia_eletrica": 13
@@ -2645,16 +2647,16 @@
  "meses": [
   {
    "mes": "2026-12",
-   "materias": 1773,
-   "novas": 24,
-   "regionais": 116,
-   "setoriais": 1773,
-   "regionais_setoriais": 116
+   "materias": 1816,
+   "novas": 43,
+   "regionais": 117,
+   "setoriais": 1816,
+   "regionais_setoriais": 117
   },
   {
    "mes": "2026-11",
    "materias": 2055,
-   "novas": 1,
+   "novas": 0,
    "regionais": 106,
    "setoriais": 2055,
    "regionais_setoriais": 106
@@ -2669,27 +2671,27 @@
   },
   {
    "mes": "2026-09",
-   "materias": 1212,
-   "novas": 0,
+   "materias": 1213,
+   "novas": 1,
    "regionais": 44,
-   "setoriais": 1212,
+   "setoriais": 1213,
    "regionais_setoriais": 44
   },
   {
    "mes": "2026-08",
    "materias": 347,
-   "novas": 1,
+   "novas": 0,
    "regionais": 90,
    "setoriais": 347,
    "regionais_setoriais": 90
   },
   {
    "mes": "2026-07",
-   "materias": 118,
-   "novas": 0,
-   "regionais": 17,
-   "setoriais": 118,
-   "regionais_setoriais": 17
+   "materias": 119,
+   "novas": 1,
+   "regionais": 18,
+   "setoriais": 119,
+   "regionais_setoriais": 18
   },
   {
    "mes": "2026-06",
@@ -2701,18 +2703,18 @@
   },
   {
    "mes": "2026-05",
-   "materias": 251,
-   "novas": 2,
-   "regionais": 162,
-   "setoriais": 251,
-   "regionais_setoriais": 162
+   "materias": 252,
+   "novas": 1,
+   "regionais": 163,
+   "setoriais": 252,
+   "regionais_setoriais": 163
   },
   {
    "mes": "2026-04",
-   "materias": 205,
-   "novas": 2,
+   "materias": 206,
+   "novas": 1,
    "regionais": 58,
-   "setoriais": 205,
+   "setoriais": 206,
    "regionais_setoriais": 58
   },
   {
@@ -2741,14 +2743,14 @@
   },
   {
    "mes": "anteriores",
-   "materias": 1080,
+   "materias": 1087,
    "novas": 7,
-   "regionais": 551,
-   "setoriais": 1080,
-   "regionais_setoriais": 551
+   "regionais": 556,
+   "setoriais": 1087,
+   "regionais_setoriais": 556
   }
  ],
- "descartadas": 33587,
+ "descartadas": 33917,
  "veiculos": 57,
  "coleta_desde": "2026-09",
  "janela": "2026-01"
