@@ -23,9 +23,39 @@
   "itumbiara": "Itumbiara",
   "quirinopolis": "Quirinópolis"
  },
- "atualizado_em": "2026-12-31T11:51:48.750465+00:00",
+ "atualizado_em": "2027-01-01T12:04:08.060819+00:00",
  "ultima_execucao": "partial",
  "itens": [
+  {
+   "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+   "published_at": "2027-01-01T05:32:25+00:00",
+   "first_seen": "2027-01-01T12:03:33.375934+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "G1 Goiás",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "ouro"
+   ]
+  },
+  {
+   "title": "Calor extremo devasta soja em Goiás e produtor relata prejuízos: “Não cobre nem os custos”",
+   "link": "https://diariodegoias.com.br/calor-extremo-devasta-soja-em-goias-e-produtor-relata-prejuizos-nao-cobre-nem-os-custos/561135/",
+   "published_at": "2026-12-31T20:15:00+00:00",
+   "first_seen": "2027-01-01T12:03:38.175926+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Diário de Goiás",
+   "escopo": "regional",
+   "tema": "geral",
+   "substancias": [
+    "cobre"
+   ]
+  },
   {
    "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
    "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
@@ -637,6 +667,19 @@
    "substancias": []
   },
   {
+   "title": "Mineradora em GO tem vazamento de cianeto e funcionários são hospitalizados",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37963321de4748aba7e8b33067452b&url=https%3a%2f%2fwww.metropoles.com%2fbrasil%2fmineradora-em-go-tem-vazamento-de-cianeto-e-funcionarios-sao-hospitalizados&c=13411888760575397851&mkt=en-us",
+   "published_at": "2026-12-18T09:27:00+00:00",
+   "first_seen": "2027-01-01T12:04:03.209291+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": []
+  },
+  {
    "title": "Previsão do tempo hoje para Ouro Verde de Goiás (GO): Sol com algumas nuvens; chove rápido durante o dia e à noite",
    "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-ouro-verde-de-goias-go-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
    "published_at": "2026-12-18T05:31:23+00:00",
@@ -772,6 +815,21 @@
    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e50c5874e4d37813b0e3eaef9ea8b&url=https%3a%2f%2fg1.globo.com%2fgo%2fgoias%2fnoticia%2f2026%2f12%2f16%2fterras-raras-mineradora-que-preve-investir-r-4-bilhoes-em-nova-planta-e-autuada-por-irregularidades-em-pesquisa-em-goias.ghtml&c=2942052879745490530&mkt=en-us",
    "published_at": "2026-12-16T14:57:00+00:00",
    "first_seen": "2026-12-25T11:17:25.341825+00:00",
+   "regional": 1,
+   "regiao_termo": "goias",
+   "setorial": 1,
+   "fonte": "Busca · Bing · mineração em Goiás",
+   "escopo": "regional",
+   "tema": "mineracao",
+   "substancias": [
+    "terras_raras"
+   ]
+  },
+  {
+   "title": "Terras raras: mineradora que prevê investir R$ 4 bilhões em nova planta é autuada por irregularidades em pesquisa em Goiás",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37963321de4748aba7e8b33067452b&url=https%3a%2f%2fg1.globo.com%2fgo%2fgoias%2fnoticia%2f2026%2f12%2f16%2fterras-raras-mineradora-que-preve-investir-r-4-bilhoes-em-nova-planta-e-autuada-por-irregularidades-em-pesquisa-em-goias.ghtml&c=2942052879745490530&mkt=en-us",
+   "published_at": "2026-12-16T14:57:00+00:00",
+   "first_seen": "2027-01-01T12:04:03.206825+00:00",
    "regional": 1,
    "regiao_termo": "goias",
    "setorial": 1,
@@ -2572,86 +2630,42 @@
    "substancias": [
     "terras_raras"
    ]
-  },
-  {
-   "title": "45 vagas para Jovem Aprendiz e Aprendiz PCD são ofertadas na mineradora Lundin Mining em Alto Horizonte - Portal SR",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVW8zQTFMWUhqVUI5d3NqbFRzdUtqbzdxQTk2YUN4WXdKMGZIbUtWQ1YyV05kbWdhZ1dKLTJRLTJWVHVpNldyU0syYjY5bHNkV3VXVXhjQ0E5UWFJSk9GQnZSd2c2QlhMazNXUW01OHNxSmd0dlpPR2o4TmpJbWtlNnVYQTh6OGVnb283cnRRMzBoS0dnQzhZNlBKeGN2YjA5bkItMHl2TWNQWDBYRUxxbFhRS0MyS3VPeEdDV3BSVG9VRHViNmFV?oc=5",
-   "published_at": "2026-11-18T14:18:38+00:00",
-   "first_seen": "2026-11-26T13:28:08.913008+00:00",
-   "regional": 1,
-   "regiao_termo": "alto horizonte",
-   "setorial": 1,
-   "fonte": "Busca · Niquelândia, Barro Alto e Alto Horizonte",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "Governo Lula pode indicar goiano para comandar agência de mineração - Poder Goiás",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRldyQ3VOUWdKalBWcWRYWk5qc1ZpMGh3a0ZZRWFUdW9BWHZBSnllaE9ESHMxeXVURVlFckY3Y1ZXZ0FiNWVFVlJvcGdBOHhpcjhhcmRLQWVCWUJGeHlnRjdFdEpybERkWkJrY1JDZVI3RVh2VFhQQlBWRjR0QlNkS2h4MkpDMDdzM0RmRlBhdURBZG5BN3d4S0pUakN2ZjVTV1o1VUxmVWN5WVdFZmFIbA?oc=5",
-   "published_at": "2026-11-18T14:06:00+00:00",
-   "first_seen": "2026-11-19T12:25:08.160860+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "Lundin Mining em Alto Horizonte (GO) abre vagas para Jovem Aprendiz e Aprendiz PCD - STG News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzlZR0hVZ1JGei1Yb1hjYTM4TnBFNGJIb3cyeVVpQUZkRUtieXJkYmYzbl9uY1gwNDdHZWdrSWtCZWtXVkpFVi05MEVjY3ZkZGw2Nk1yTWgyVUVlQms2TFVrUWJUZUMzQTlJU0N0UEJzUDExdURjaWo5LTlUS2c0dmZ1RXBmakpoc3NsX2p0dWdwRGliOTRvcVRPRjhpUEw4QVZyeFZjSQ?oc=5",
-   "published_at": "2026-11-18T11:01:55+00:00",
-   "first_seen": "2026-11-20T12:25:54.846321+00:00",
-   "regional": 1,
-   "regiao_termo": "alto horizonte",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
-  },
-  {
-   "title": "Goiano ligado a Wilder é cotado para comando da Agência Nacional de Mineração - Mais Goiás",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUDV2ZFBDakhDRlZDa1B5a0h6NkVEWnpTZ0UwZmZKS3N3SjQyMEVoNVU1UGZhZmI5T1cxb2dfamtDWGotcW1YUWR4YkluMEl1QUc4a0libFpNUHVQcTFJcGJYLVZ0aHRCZEZQd1BPSXFMNmNjcUI0V1FRRlRtdGdiTkthQlB5RHdjR3o4cnp5WGM3d3hPNDVYZ2NOZmdpeEhMbDF2NjlpcnlGVWthSi15Z0RKWnVscV9NdVZLUFRXNmJnalVwdEE?oc=5",
-   "published_at": "2026-11-17T16:44:25+00:00",
-   "first_seen": "2026-11-18T12:35:24.539101+00:00",
-   "regional": 1,
-   "regiao_termo": "goias",
-   "setorial": 1,
-   "fonte": "Busca · mineração em Goiás",
-   "escopo": "regional",
-   "tema": "mineracao",
-   "substancias": []
   }
  ],
  "tendencias": [],
- "total": 9113,
- "regionais": 1230,
- "setoriais": 9113,
- "regionais_setoriais": 1230,
+ "total": 9152,
+ "regionais": 1241,
+ "setoriais": 9152,
+ "regionais_setoriais": 1241,
  "fontes_vivas": 60,
  "fontes": 63,
  "substancias": {
-  "terras_raras": 2836,
-  "ouro": 2076,
-  "cobre": 932,
-  "litio": 631,
-  "niquel": 238,
+  "terras_raras": 2849,
+  "ouro": 2088,
+  "cobre": 937,
+  "litio": 633,
+  "niquel": 239,
   "uranio": 146,
-  "niobio": 68,
+  "niobio": 69,
   "fosfato": 57,
   "energia_eletrica": 13
  },
  "meses": [
   {
+   "mes": "2027-01",
+   "materias": 5,
+   "novas": 5,
+   "regionais": 1,
+   "setoriais": 5,
+   "regionais_setoriais": 1
+  },
+  {
    "mes": "2026-12",
-   "materias": 1816,
-   "novas": 43,
-   "regionais": 117,
-   "setoriais": 1816,
-   "regionais_setoriais": 117
+   "materias": 1840,
+   "novas": 24,
+   "regionais": 120,
+   "setoriais": 1840,
+   "regionais_setoriais": 120
   },
   {
    "mes": "2026-11",
@@ -2672,7 +2686,7 @@
   {
    "mes": "2026-09",
    "materias": 1213,
-   "novas": 1,
+   "novas": 0,
    "regionais": 44,
    "setoriais": 1213,
    "regionais_setoriais": 44
@@ -2688,33 +2702,33 @@
   {
    "mes": "2026-07",
    "materias": 119,
-   "novas": 1,
+   "novas": 0,
    "regionais": 18,
    "setoriais": 119,
    "regionais_setoriais": 18
   },
   {
    "mes": "2026-06",
-   "materias": 87,
-   "novas": 0,
-   "regionais": 16,
-   "setoriais": 87,
-   "regionais_setoriais": 16
+   "materias": 88,
+   "novas": 1,
+   "regionais": 17,
+   "setoriais": 88,
+   "regionais_setoriais": 17
   },
   {
    "mes": "2026-05",
-   "materias": 252,
+   "materias": 253,
    "novas": 1,
-   "regionais": 163,
-   "setoriais": 252,
-   "regionais_setoriais": 163
+   "regionais": 164,
+   "setoriais": 253,
+   "regionais_setoriais": 164
   },
   {
    "mes": "2026-04",
-   "materias": 206,
+   "materias": 207,
    "novas": 1,
    "regionais": 58,
-   "setoriais": 206,
+   "setoriais": 207,
    "regionais_setoriais": 58
   },
   {
@@ -2734,24 +2748,16 @@
    "regionais_setoriais": 6
   },
   {
-   "mes": "2026-01",
-   "materias": 35,
-   "novas": 0,
-   "regionais": 1,
-   "setoriais": 35,
-   "regionais_setoriais": 1
-  },
-  {
    "mes": "anteriores",
-   "materias": 1087,
+   "materias": 1129,
    "novas": 7,
-   "regionais": 556,
-   "setoriais": 1087,
-   "regionais_setoriais": 556
+   "regionais": 562,
+   "setoriais": 1129,
+   "regionais_setoriais": 562
   }
  ],
- "descartadas": 33917,
+ "descartadas": 34202,
  "veiculos": 57,
  "coleta_desde": "2026-09",
- "janela": "2026-01"
+ "janela": "2026-02"
 }
